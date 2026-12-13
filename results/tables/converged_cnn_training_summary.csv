@@ -1,0 +1,36 @@
+design,held_out_state,seed,fold,selected_learning_rate,selected_epoch,inner_validation_pr_auc,fit_n,validation_n,validation_positive_n,test_n,test_positive_n
+tamil_nadu_spatial_blocks,Tamil Nadu,11,0,0.001,7,0.7618167304061718,377,233,125,26,0
+tamil_nadu_spatial_blocks,Tamil Nadu,11,1,0.0003,9,0.3923992673992674,271,66,4,299,136
+tamil_nadu_spatial_blocks,Tamil Nadu,11,2,0.001,12,0.6256027000789774,92,233,125,311,23
+tamil_nadu_spatial_blocks,Tamil Nadu,29,0,0.001,6,0.695360727258013,353,233,125,50,11
+tamil_nadu_spatial_blocks,Tamil Nadu,29,1,0.001,1,0.7143941661978026,66,233,125,337,23
+tamil_nadu_spatial_blocks,Tamil Nadu,29,2,0.0003,12,0.061405820312273054,77,310,23,249,125
+tamil_nadu_spatial_blocks,Tamil Nadu,47,0,0.0003,10,0.7735362863141536,402,233,125,1,0
+tamil_nadu_spatial_blocks,Tamil Nadu,47,1,0.0003,11,0.71382885351101,311,233,125,92,11
+tamil_nadu_spatial_blocks,Tamil Nadu,47,2,0.0003,4,0.6428571428571428,75,18,2,543,148
+tamil_nadu_spatial_blocks,Tamil Nadu,71,0,0.001,8,0.7732921316476324,387,233,125,16,0
+tamil_nadu_spatial_blocks,Tamil Nadu,71,1,0.0003,11,0.4166666666666667,263,64,4,309,136
+tamil_nadu_spatial_blocks,Tamil Nadu,71,2,0.001,1,0.6439860382583589,92,233,125,311,23
+tamil_nadu_spatial_blocks,Tamil Nadu,101,0,0.001,7,0.773639163657654,402,233,125,1,0
+tamil_nadu_spatial_blocks,Tamil Nadu,101,1,0.001,1,1.0,62,15,2,559,148
+tamil_nadu_spatial_blocks,Tamil Nadu,101,2,0.001,7,0.6451272640883824,327,233,125,76,11
+leave_one_state_out,Andhra Pradesh,11,0,0.001,6,0.7474713734959166,447,233,125,16,4
+leave_one_state_out,Karnataka,11,0,0.0003,1,0.7545583037304664,436,240,128,20,5
+leave_one_state_out,Kerala,11,0,0.001,1,0.7286853166016883,432,240,128,24,6
+leave_one_state_out,Tamil Nadu,11,0,0.0003,1,1.0,48,12,4,636,159
+leave_one_state_out,Andhra Pradesh,29,0,0.001,1,0.7258011205913117,447,233,125,16,4
+leave_one_state_out,Karnataka,29,0,0.001,7,0.7329603240350888,436,240,128,20,5
+leave_one_state_out,Kerala,29,0,0.0003,12,0.6886034384534461,432,240,128,24,6
+leave_one_state_out,Tamil Nadu,29,0,0.0003,1,1.0,48,12,4,636,159
+leave_one_state_out,Andhra Pradesh,47,0,0.0003,12,0.7454973094035677,447,233,125,16,4
+leave_one_state_out,Karnataka,47,0,0.001,1,0.6749537399383362,436,240,128,20,5
+leave_one_state_out,Kerala,47,0,0.001,8,0.7282998084054553,432,240,128,24,6
+leave_one_state_out,Tamil Nadu,47,0,0.0003,7,0.8928571428571428,48,12,4,636,159
+leave_one_state_out,Andhra Pradesh,71,0,0.001,7,0.7201889524859264,447,233,125,16,4
+leave_one_state_out,Karnataka,71,0,0.001,5,0.6917042937489004,436,240,128,20,5
+leave_one_state_out,Kerala,71,0,0.001,7,0.6928005102473918,432,240,128,24,6
+leave_one_state_out,Tamil Nadu,71,0,0.0003,1,1.0,48,12,4,636,159
+leave_one_state_out,Andhra Pradesh,101,0,0.0003,12,0.7165857013513279,447,233,125,16,4
+leave_one_state_out,Karnataka,101,0,0.001,7,0.7092960905423363,436,240,128,20,5
+leave_one_state_out,Kerala,101,0,0.001,6,0.7133653038412043,432,240,128,24,6
+leave_one_state_out,Tamil Nadu,101,0,0.001,2,1.0,48,12,4,636,159

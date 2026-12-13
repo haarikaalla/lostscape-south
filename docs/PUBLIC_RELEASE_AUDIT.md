@@ -26,8 +26,8 @@ It is not a complete archaeological discovery system. It has not prospectively d
 | Real-data provenance and licences | Present | `docs/DATA_SOURCES.md`, `DATASHEET.md`; item-specific restrictions retained |
 | Four-state evidence | Present | Per-state inventory and broad-cell counts; megalith-only imbalance is not hidden |
 | Spatial validation and leakage controls | Strong | Random, grouped, buffered, state and cluster holdouts; coordinate/proximity controls |
-| Model breadth | Strong for classical/PU comparison | LR, RF, gradient boosting, PU bagging, limited CNN and nnPU |
-| Fine-resolution EO features | Partial | Existing narrow 10-m patch archive and 30-m terrain; no broad-task matched patch archive |
+| Model breadth | Strong for classical/PU comparison; narrow CNN is a negative result | LR, RF, gradient boosting, PU bagging and nnPU, plus an early-stopped five-seed PyTorch CNN. Strict Tamil Nadu spatial PR-AUC is 0.2159 versus 0.25 prevalence; other state-transfer tests are underpowered. |
+| Fine-resolution EO features | Partial | Existing narrow 10-m patch archive and 30-m terrain were evaluated; no broad-task matched patch archive exists |
 | Foundation-model comparison | Unavailable | Prithvi-EO/DINOv2/TerraTorch inputs and approved reproducible weights were not established |
 | Water detection | Pilot present | Multi-source centroid-reference model; not polygon segmentation and not evidence of age |
 | Calibration and conformal inference | Present, with failures reported | Nominal coverage shortfalls and large sets are retained |

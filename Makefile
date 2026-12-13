@@ -1,4 +1,4 @@
-.PHONY: inventory gee-submit gee-status simulation test privacy all
+.PHONY: inventory gee-submit gee-status simulation cnn-converged release-assets test privacy all
 
 inventory:
 	python -m src.data.build_inventory
@@ -14,6 +14,12 @@ privacy:
 
 simulation:
 	python -m src.eval.simulation_study --config config/simulation_study.yaml
+
+cnn-converged:
+	python -m src.models.converged_cnn_experiment
+
+release-assets:
+	python -m src.viz.public_release_assets
 
 test:
 	pytest -q

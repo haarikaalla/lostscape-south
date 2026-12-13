@@ -209,3 +209,9 @@
 - All v3 aggregate outputs go to `results/tables_v3/`; v1/v2 outputs are not overwritten.
 - Before v3 experiments, the matched contrast was amended to require both 50-km and 225-km block geometries; neither geometry may be selected post hoc.
 
+## D020 — Keep four-state tasks separate and report the CNN null result
+
+**Date:** 2026-12-13
+**Decision:** Display broad archaeology, mapped-water screening and narrow-patch CNN evidence for all four states in one dashboard, but never combine their scores or imply that they share labels. Treat the early-stopped CNN as a negative/underpowered experiment.
+**Reason:** The tasks have different observability and reference construction. Combining them would create a misleading four-state headline. The strict spatial CNN result is below prevalence and the state-transfer patch tests do not meet adequate positive-count support.
+

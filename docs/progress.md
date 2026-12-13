@@ -225,3 +225,10 @@
 - Froze the v3 metrics, models, split geometries, block sizes, buffers, control ratios, seeds, spatial-block bootstrap, source-removal tests, extended simulation and decision rules before running any v3 experiment.
 - Created an isolated `results/tables_v3/` area. Existing v1/v2 results and the manuscript remain unchanged during Phases 0--4.
 
+## 2026-12-13 — Four-state public evidence and convergence-controlled CNN audit
+
+- Added a public-safe four-state dashboard spanning broad documented-site transfer, water-reference transfer and the narrow patch CNN; the panels remain explicitly separate tasks.
+- Trained a small PyTorch CNN with learning-rate selection and early stopping on inner spatial validation, deterministic augmentation and five fixed seeds. Test folds were never used for tuning.
+- The strict Tamil Nadu spatial result was negative (mean PR-AUC 0.21592 versus 0.25 prevalence). Andhra Pradesh, Karnataka and Kerala state holdouts contain only 4, 5 and 6 positive patches; the Tamil Nadu holdout trains on only 15 positives. These results do not establish deep-learning transfer.
+- Added a complete public results index, executable architecture/algorithm diagrams and explicit unavailable status for foundation encoders and water segmentation.
+

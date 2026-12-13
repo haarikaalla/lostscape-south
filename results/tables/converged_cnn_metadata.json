@@ -1,0 +1,19 @@
+{
+  "seeds": [
+    11,
+    29,
+    47,
+    71,
+    101
+  ],
+  "learning_rates": [
+    0.0003,
+    0.001
+  ],
+  "max_epochs": 12,
+  "patience": 3,
+  "augmentation": [
+    "horizontal_flip",
+    "vertical_flip"
+  ]
+}

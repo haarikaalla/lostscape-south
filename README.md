@@ -1,10 +1,24 @@
 # LostScape-South
 
+[![CI](https://github.com/haarikaalla/lostscape-south/actions/workflows/ci.yml/badge.svg)](https://github.com/haarikaalla/lostscape-south/actions/workflows/ci.yml)
+[![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB.svg?logo=python&logoColor=white)](requirements.txt)
+[![License: MIT](https://img.shields.io/badge/code%20license-MIT-green.svg)](LICENSE)
+[![Privacy scan](https://img.shields.io/badge/privacy%20scan-passing-0f766e.svg)](tests/test_privacy.py)
+[![Evidence level](https://img.shields.io/badge/archaeological%20candidates-field%20verification%20required-orange.svg)](docs/ETHICS.md)
+
+**Navigate:** [Results](#current-preregistered-v3-result) · [Datasets](#real-world-datasets-used) · [Completion](#completion-audit) · [Algorithms](#training-and-evaluation-algorithms) · [Figures and tables](#key-outputs) · [Run locally](#setup) · [Ethics](#data-and-ethics)
+
 ![LostScape-South architecture](results/figures/integrated_architecture.png)
 
 LostScape-South is a public-safe, reproducible GeoAI research system for evaluating and ranking **generalized candidates for archaeological field verification** and for screening documented heritage landscapes for modern pressure across Andhra Pradesh, Karnataka, Kerala and Tamil Nadu. Its central finding is methodological: random validation can make archaeological models look much stronger than geographically separated validation, and the size of that effect depends on the task.
 
 The repository contains executable pipelines, aggregate result tables, publication-quality figures, architecture diagrams, tests, provenance and responsible-release controls. The journal manuscript and compiled submission PDFs are deliberately kept local and are not part of the public repository.
+
+| System architecture | Four-state evidence |
+|---|---|
+| ![Implemented model stack](results/figures/model_stack_architecture.png) | ![Four-state evidence dashboard](results/figures/four_state_evidence_dashboard.png) |
+
+Detailed executable algorithm flows—including the implemented PyTorch CNN/nnPU path and explicitly blocked foundation/segmentation paths—are documented in [`docs/ALGORITHM_FLOW.md`](docs/ALGORITHM_FLOW.md).
 
 ## Current preregistered V3 result
 
@@ -46,6 +60,7 @@ The public-safe four-state pilot, fine-resolution benchmark and synthetic valida
 | Four-state inventory, provenance and label gate | Complete for the approved sources | `results/tables/label_counts.csv`, `results/tables_v3/phase2_assignment_counts.csv` |
 | Spatial leakage/reality-check benchmark | Complete | `results/tables_v3/phase1_model_runs.csv`, `results/figures/v3_split_inflation.png` |
 | Equal-evidence broad four-state experiment | Complete | `results/tables_v3/phase2_model_runs.csv`, `results/figures/v3_broad_equal_n.png` |
+| Early-stopped 10-m patch CNN | Complete for the narrow archive; negative/underpowered | `results/tables/converged_cnn_spatial_cv_summary.csv`; strict Tamil Nadu spatial PR-AUC 0.2159 versus 0.25 prevalence |
 | Matched archaeology–water contrast at 50 and 225 km | Complete, with failed 225-km archaeology gate reported | `results/tables_v3/phase3_matched_contrast_summary.csv`, `results/figures/v3_matched_task_contrast.png` |
 | Calibration, conformal uncertainty, ablations and sanity controls | Complete for implemented models | `results/tables/`, `results/RESULTS_SUMMARY.md` |
 | Construction-pressure forecast and survey blind spots | Implemented but provisional | Backtesting shows weak/partial skill; see the forecast and survey-bias tables |
@@ -99,6 +114,17 @@ Documented historical landscapes—including Vijayanagara/Hampi, the Chola monum
 | Leakage mechanisms | Coordinates-only and nearest-training-positive models; train–test distance diagnostics | Detect geographic memorization and quantify why random splits look optimistic |
 | Synthetic stress test | Seeded Gaussian random fields with controlled autocorrelation, prevalence and road-recording bias | Test whether proposed mechanisms reproduce the real split inflation |
 
+```mermaid
+flowchart LR
+    A[Real open inventories] --> B[EO + terrain + context features]
+    B --> C1[LR / RF / gradient boosting]
+    B --> C2[PU bagging]
+    B --> C3[PyTorch CNN / nnPU]
+    C1 & C2 & C3 --> D[Random vs buffered/state/cluster validation]
+    D --> E[Calibration + uncertainty + block bootstrap]
+    E --> F[Generalized verification and monitoring priorities]
+```
+
 ## Modern AI, geospatial and reproducibility stack
 
 | Layer | Implemented technology | Role and evidence boundary |
@@ -107,7 +133,7 @@ Documented historical landscapes—including Vijayanagara/Hampi, the Chola monum
 | Geospatial engineering | GeoPandas, Shapely, PyArrow, Mercantile and vector-tile parsing | State joins, grids, blocks, distance features and compact cached data |
 | Classical ML | scikit-learn logistic regression, random forest and histogram gradient boosting | Strong, interpretable baselines under identical splits |
 | Incomplete-label ML | PU bagging and PyTorch nnPU | Avoid assuming that every unrecorded location is a true absence |
-| Patch learning | PyTorch CNN on 10-m optical/SAR patches | Limited-budget comparison; spatial performance remained near prevalence |
+| Patch learning | PyTorch early-stopped CNN on 10-m optical/SAR patches; inner spatial validation, five seeds and fixed augmentation | Strict Tamil Nadu spatial PR-AUC was 0.2159 versus 0.25 prevalence. AP/KA/KL held-state tests have only 4/5/6 positives; the Tamil Nadu held-state model trained on only 15 positives. These runs are not evidence of robust state transfer. |
 | Reliability | Seed ensembles, bootstrap intervals, ECE and spatial/block-wise conformal prediction | Quantify sampling uncertainty and expose calibration failures |
 | Simulation | NumPy/SciPy Gaussian random fields with fixed seeds and saved configurations | Controlled mechanism tests, not synthetic evidence of archaeological sites |
 | Water-network pilot | NetworkX plus DEM-derived flow proxies | Evidence-Level-1 cascade screening; no claim of antiquity or engineered connectivity |
@@ -178,6 +204,9 @@ Set `gee.project` in `config.yaml` to a registered noncommercial Earth Engine pr
 ## Key outputs
 
 - Generalized probability, uncertainty and provisional risk maps: `results/maps/`
+- Complete public artifact catalogue: `results/RESULTS_INDEX.md`
+- Implemented-model and evidence-flow diagrams: `results/figures/model_stack_architecture.*`, `docs/ALGORITHM_FLOW.md`
+- Four-state archaeology, water and CNN dashboard: `results/figures/four_state_evidence_dashboard.*`
 - Five-seed spatial/state evaluation tables: `results/tables/`
 - Result-led state profiles and negative findings: `results/state_profiles/HEADLINE_FINDINGS_ATLAS.md`
 - Generalized candidate and conservation portfolios: `results/tables/high_value_candidate_portfolio.csv`, `results/tables/high_value_conservation_portfolio.csv`
