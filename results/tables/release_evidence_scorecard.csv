@@ -1,0 +1,12 @@
+module,status,evidence_strength_0_to_3,evidence_boundary,audit_date
+Four-state archaeological ranking,implemented,3,"Equal-n, macro/state transfer and buffered spatial validation; ranks documented-site susceptibility, not archaeological identity.",2026-12-13
+Spatial-validation reality check,implemented,3,"Random, blocks, buffers, states, clusters, proximity controls and synthetic mechanism tests.",2026-12-13
+Survey blind spots,provisional,2,Documentation propensity is a proxy; measured survey coverage is unavailable.,2026-12-13
+2025–2030 pressure ranking,provisional,2,Ranking is backtested; magnitude does not beat persistence and is not actual damage probability.,2026-12-13
+Water-reference screening,implemented,2,Detects mapped/image-visible water references; does not date tanks.,2026-12-13
+DEM cascade proxy,evidence_level_1,1,Flow-direction connectivity proxy without gauge or field validation.,2026-12-13
+Water segmentation,input_ready_partial,1,"28,019 ways/relations are candidates for geometry retrieval; no verified masks or IoU.",2026-12-13
+Retrospective cluster recovery,implemented,2,Twelve known dense clusters withheld; not prospective discovery.,2026-12-13
+Trade/paleo-river reconstruction,unavailable,0,No independent verified route or paleo-channel layer ingested.,2026-12-13
+Burial cluster-size modelling,unavailable,0,No reliable cluster-size labels.,2026-12-13
+Prospective discovery verification,unavailable,0,"No field, expert or independent high-resolution confirmation.",2026-12-13

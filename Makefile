@@ -1,4 +1,4 @@
-.PHONY: inventory gee-submit gee-status simulation cnn-converged water-segmentation-readiness release-assets test privacy all
+.PHONY: inventory gee-submit gee-status simulation cnn-converged water-segmentation-readiness release-assets release-check test privacy all
 
 inventory:
 	python -m src.data.build_inventory
@@ -23,6 +23,9 @@ water-segmentation-readiness:
 
 release-assets:
 	python -m src.viz.public_release_assets
+
+release-check:
+	bash scripts/release_check.sh
 
 test:
 	pytest -q

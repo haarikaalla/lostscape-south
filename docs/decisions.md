@@ -221,3 +221,9 @@
 **Decision:** Treat OSM ways and relations only as candidates for boundary retrieval. Do not infer polygon masks from centroids or report U-Net/SegFormer/IoU results before geometry validation and spatially disjoint mask construction.
 **Reason:** Centroid classification measures reference-level discrimination, not boundary delineation. Converting it into a segmentation claim would fabricate pixel labels and overstate the evidence.
 
+## D022 — Release readiness is a tested output
+
+**Date:** 2026-12-13
+**Decision:** Require the public release workflow to verify four-state coverage, result-file integrity, tests and privacy in one command. Grade evidence separately from software completion.
+**Reason:** A pipeline can be technically complete while field verification or required labels remain unavailable. Conflating those conditions would overstate scientific readiness.
+

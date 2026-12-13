@@ -20,6 +20,8 @@ The repository contains executable pipelines, aggregate result tables, publicati
 
 Detailed executable algorithm flows—including the implemented PyTorch CNN/nnPU path and explicitly blocked foundation/segmentation paths—are documented in [`docs/ALGORITHM_FLOW.md`](docs/ALGORITHM_FLOW.md).
 
+The lightweight end-to-end release gate is `make release-check`. It rebuilds the evidence audit, verifies that archaeology and water transfer results contain all four states, hashes every result artifact, runs the test suite and performs the coordinate/privacy scan. Heavier model and Earth Engine stages remain separately resumable.
+
 ## Current preregistered V3 result
 
 The strongest supported result is methodological: validation inflation depends on the task and scale. In a matched 50-km experiment with 174 positives per task, 1:3 controls and 100 draws, logistic-regression random-minus-buffered PR-AUC was 0.2869 for archaeological ranking but 0.0328 for water-reference screening. A broad equal-evidence archaeological benchmark used 126 positive 5-km cells per state and showed a smaller gradient-boosting decrease, from 0.5981 to 0.5001. At 225 km, only 7% of archaeological draws met the minimum-positive-per-fold rule, so that magnitude is explicitly unreliable. See [`results/tables_v3/PHASE_LOG.md`](results/tables_v3/PHASE_LOG.md) and [`results/RESULTS_SUMMARY.md`](results/RESULTS_SUMMARY.md).
@@ -209,6 +211,8 @@ Set `gee.project` in `config.yaml` to a registered noncommercial Earth Engine pr
 - Implemented-model and evidence-flow diagrams: `results/figures/model_stack_architecture.*`, `docs/ALGORITHM_FLOW.md`
 - Four-state archaeology, water and CNN dashboard: `results/figures/four_state_evidence_dashboard.*`
 - Water-segmentation geometry audit: `results/figures/water_segmentation_readiness.*`, `docs/WATER_SEGMENTATION_PROTOCOL.md`
+- Decision-grade evidence scorecard: `results/figures/release_evidence_scorecard.*`, `results/tables/release_evidence_scorecard.csv`
+- Reproducibility manifest with SHA-256 hashes: `results/RESULT_INTEGRITY_MANIFEST.json`
 - Five-seed spatial/state evaluation tables: `results/tables/`
 - Result-led state profiles and negative findings: `results/state_profiles/HEADLINE_FINDINGS_ATLAS.md`
 - Generalized candidate and conservation portfolios: `results/tables/high_value_candidate_portfolio.csv`, `results/tables/high_value_conservation_portfolio.csv`

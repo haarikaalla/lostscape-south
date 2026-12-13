@@ -238,3 +238,9 @@
 - Found 28,019 way/relation objects potentially eligible for boundary retrieval across all four states, but the stored archive contains centroids only.
 - Added a coordinate-free readiness table, publication-quality figure and a leakage-safe polygon-to-mask/U-Net protocol. Pixel-level IoU remains unavailable until real closed geometries and matched raster masks exist.
 
+## 2026-12-13 — End-to-end public release gate
+
+- Added a lightweight `make release-check` workflow that rebuilds the evidence audit, enforces four-state archaeology and water-transfer coverage, runs 21 tests and executes the privacy scan.
+- Added an evidence-strength scorecard that separates internally validated, provisional, Evidence-Level-1 and unavailable capabilities.
+- Added a SHA-256 integrity manifest covering 239 public result artifacts so figures and tables can be checked against the released files.
+

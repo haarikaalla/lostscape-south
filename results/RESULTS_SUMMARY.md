@@ -2,6 +2,8 @@
 
 Every numeric statement below points to a tracked file in `results/`. These are coarse pilot findings, not a manuscript and not claims of archaeological discovery.
 
+The automated release gate confirms that both the broad archaeological benchmark and water state-transfer table contain Andhra Pradesh, Karnataka, Kerala and Tamil Nadu. The evidence scorecard distinguishes internally validated modules from provisional and unavailable claims; the integrity manifest records SHA-256 hashes for public result artifacts. Sources: `tables/release_evidence_scorecard.csv`, `RESULT_INTEGRITY_MANIFEST.json`.
+
 ## V3 preregistered revision (current paper evidence)
 
 - Deduplication audit: the preregistered 250 m plus normalized-name-similarity rule retained all 1,465 already consolidated inventory records. The validation gap therefore did not disappear under this additional audit. Source: `tables_v3/phase1_dedup_summary.csv`.
