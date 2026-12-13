@@ -120,3 +120,18 @@ results/tables_v3/phase3_matched_contrast_summary.csv,Project-produced aggregate
 results/tables_v3/phase4_dl_feasibility.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
 results/tables_v3/phase4_phase3_draw_intervals.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
 results/tables_v3/phase4_spatial_block_bootstrap_cis.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/item01_model_buffer_sweep.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/item02_stratified_inflation.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/item03_buffer_control_sweeps.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/item04_basin_ecoregion_holdouts.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/item05_ranking_stability.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/item06_water_segmentation.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables_v4/item07_broad_patches_embeddings.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/item08_temporal_holdout.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/item09_derived_burial_cluster_size.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/item10_local_geology.csv,Upstream dataset-specific terms; no additional data licence asserted,See docs/DATA_SOURCES.md
+results/tables_v4/item11_routes_paleorivers.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/item12_inflation_regression.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/item13_adversarial_area_applicability.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/item14_weighted_conformal.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/item15_budgeted_survey_selection.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted

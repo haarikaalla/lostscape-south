@@ -239,3 +239,9 @@
 **Decision:** Release environmental features and the observed primary presence/unlabelled indicator with opaque fixed split IDs, but no coordinates, geometry, names or source-record identifiers.
 **Reason:** This permits exact split reuse and model benchmarking without publishing reconstructable archaeological locations. The random fold remains diagnostic; spatial/state splits remain the evidentiary standard.
 
+## D025 — V4 reports coverage, not artificial completion
+
+**Date:** 2026-12-13
+**Decision:** Generate a traceable artifact for every requested V4 item, but mark analyses partial or unavailable when approved inputs do not support the requested comparison.
+**Reason:** Reusing non-comparable predictions or inventing basin, mask, year, route, embedding or subtype labels would violate the project’s evidence and privacy rules.
+

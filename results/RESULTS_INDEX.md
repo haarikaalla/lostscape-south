@@ -21,7 +21,7 @@ Generated from tracked public-safe artifacts. Exact archaeological coordinates a
 - [`risk_priority_map.png`](maps/risk_priority_map.png)
 - [`uncertainty_map.png`](maps/uncertainty_map.png)
 
-## Aggregate tables (119 CSV files)
+## Aggregate tables (136 CSV files)
 
 ### V3 preregistered tables
 
@@ -38,6 +38,24 @@ Generated from tracked public-safe artifacts. Exact archaeological coordinates a
 - [`phase4_dl_feasibility.csv`](tables_v3/phase4_dl_feasibility.csv)
 - [`phase4_phase3_draw_intervals.csv`](tables_v3/phase4_phase3_draw_intervals.csv)
 - [`phase4_spatial_block_bootstrap_cis.csv`](tables_v3/phase4_spatial_block_bootstrap_cis.csv)
+
+### V4 extension tables
+
+- [`item01_model_buffer_sweep.csv`](tables_v4/item01_model_buffer_sweep.csv)
+- [`item02_stratified_inflation.csv`](tables_v4/item02_stratified_inflation.csv)
+- [`item03_buffer_control_sweeps.csv`](tables_v4/item03_buffer_control_sweeps.csv)
+- [`item04_basin_ecoregion_holdouts.csv`](tables_v4/item04_basin_ecoregion_holdouts.csv)
+- [`item05_ranking_stability.csv`](tables_v4/item05_ranking_stability.csv)
+- [`item06_water_segmentation.csv`](tables_v4/item06_water_segmentation.csv)
+- [`item07_broad_patches_embeddings.csv`](tables_v4/item07_broad_patches_embeddings.csv)
+- [`item08_temporal_holdout.csv`](tables_v4/item08_temporal_holdout.csv)
+- [`item09_derived_burial_cluster_size.csv`](tables_v4/item09_derived_burial_cluster_size.csv)
+- [`item10_local_geology.csv`](tables_v4/item10_local_geology.csv)
+- [`item11_routes_paleorivers.csv`](tables_v4/item11_routes_paleorivers.csv)
+- [`item12_inflation_regression.csv`](tables_v4/item12_inflation_regression.csv)
+- [`item13_adversarial_area_applicability.csv`](tables_v4/item13_adversarial_area_applicability.csv)
+- [`item14_weighted_conformal.csv`](tables_v4/item14_weighted_conformal.csv)
+- [`item15_budgeted_survey_selection.csv`](tables_v4/item15_budgeted_survey_selection.csv)
 
 ### Other experiment tables
 
@@ -61,6 +79,7 @@ Generated from tracked public-safe artifacts. Exact archaeological coordinates a
 - [`fine_spatial_conformal_summary.csv`](tables/fine_spatial_conformal_summary.csv)
 - [`fine_terrain_model_comparison.csv`](tables/fine_terrain_model_comparison.csv)
 - [`gee_dataset_probe.csv`](tables/gee_dataset_probe.csv)
+- [`gee_feature_qa_by_state.csv`](tables/gee_feature_qa_by_state.csv)
 - [`gee_observation_qa.csv`](tables/gee_observation_qa.csv)
 - [`geology_increment.csv`](tables/geology_increment.csv)
 - [`geology_proxy_checks.csv`](tables/geology_proxy_checks.csv)
@@ -111,6 +130,7 @@ Generated from tracked public-safe artifacts. Exact archaeological coordinates a
 - [`real_mechanism_baselines.csv`](tables/real_mechanism_baselines.csv)
 - [`real_mechanism_summary.csv`](tables/real_mechanism_summary.csv)
 - [`reality_check_model_summary.csv`](tables/reality_check_model_summary.csv)
+- [`release_evidence_scorecard.csv`](tables/release_evidence_scorecard.csv)
 - [`sanity_checks.csv`](tables/sanity_checks.csv)
 - [`significance_tests.csv`](tables/significance_tests.csv)
 - [`simulation_inflation_regression.csv`](tables/simulation_inflation_regression.csv)
@@ -148,7 +168,7 @@ Generated from tracked public-safe artifacts. Exact archaeological coordinates a
 - [`unavailable_experiments.csv`](tables/unavailable_experiments.csv)
 - [`water_segmentation_readiness.csv`](tables/water_segmentation_readiness.csv)
 
-## Figure inventory (40 PNG previews)
+## Figure inventory (56 PNG previews)
 
 - [`ablations.png`](figures/ablations.png)
 - [`buffer_distance_sweep.png`](figures/buffer_distance_sweep.png)
@@ -171,6 +191,7 @@ Generated from tracked public-safe artifacts. Exact archaeological coordinates a
 - [`q1_state_class_evidence.png`](figures/q1_state_class_evidence.png)
 - [`q1_validation_task_contrast.png`](figures/q1_validation_task_contrast.png)
 - [`reality_check_lift_forest.png`](figures/reality_check_lift_forest.png)
+- [`release_evidence_scorecard.png`](figures/release_evidence_scorecard.png)
 - [`simulation_inflation_by_positive_n.png`](figures/simulation_inflation_by_positive_n.png)
 - [`simulation_inflation_heatmap.png`](figures/simulation_inflation_heatmap.png)
 - [`simulation_inflation_vs_distance.png`](figures/simulation_inflation_vs_distance.png)
@@ -188,5 +209,20 @@ Generated from tracked public-safe artifacts. Exact archaeological coordinates a
 - [`v3_matched_task_contrast.png`](figures/v3_matched_task_contrast.png)
 - [`v3_split_inflation.png`](figures/v3_split_inflation.png)
 - [`v3_state_transfer.png`](figures/v3_state_transfer.png)
+- [`v4_item01_model_buffer_sweep.png`](figures/v4_item01_model_buffer_sweep.png)
+- [`v4_item02_stratified_inflation.png`](figures/v4_item02_stratified_inflation.png)
+- [`v4_item03_buffer_control_sweeps.png`](figures/v4_item03_buffer_control_sweeps.png)
+- [`v4_item04_basin_ecoregion_holdouts.png`](figures/v4_item04_basin_ecoregion_holdouts.png)
+- [`v4_item05_ranking_stability.png`](figures/v4_item05_ranking_stability.png)
+- [`v4_item06_water_segmentation.png`](figures/v4_item06_water_segmentation.png)
+- [`v4_item07_broad_patches_embeddings.png`](figures/v4_item07_broad_patches_embeddings.png)
+- [`v4_item08_temporal_holdout.png`](figures/v4_item08_temporal_holdout.png)
+- [`v4_item09_derived_burial_clusters.png`](figures/v4_item09_derived_burial_clusters.png)
+- [`v4_item10_local_geology.png`](figures/v4_item10_local_geology.png)
+- [`v4_item11_routes_paleorivers.png`](figures/v4_item11_routes_paleorivers.png)
+- [`v4_item12_inflation_regression.png`](figures/v4_item12_inflation_regression.png)
+- [`v4_item13_adversarial_aoa.png`](figures/v4_item13_adversarial_aoa.png)
+- [`v4_item14_weighted_conformal.png`](figures/v4_item14_weighted_conformal.png)
+- [`v4_item15_budgeted_survey.png`](figures/v4_item15_budgeted_survey.png)
 - [`validation_scheme.png`](figures/validation_scheme.png)
 - [`water_segmentation_readiness.png`](figures/water_segmentation_readiness.png)

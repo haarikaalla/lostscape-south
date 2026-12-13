@@ -62,4 +62,6 @@ It is not a complete archaeological discovery system. It has not prospectively d
 
 ## Submission-readiness conclusion
 
+V4 status is recorded item-by-item in `results/tables_v4/PHASE_LOG.md`. New completed evidence is limited to derived burial-cluster sensitivity and state-transfer adversarial/area-of-applicability diagnostics. Other V4 requests are marked partially solved or unavailable when common predictions, verified masks, years, licensed layers or approved weights do not exist.
+
 The repository supports a credible methods/reality-check paper and a reusable public benchmark release. Its strongest defensible contribution is not an archaeological discovery claim; it is evidence that validation geometry, label provenance and task observability materially change GeoAI conclusions. A stronger applied archaeology or operational conservation claim still requires independent labels, human review and prospective field or planning-record validation.

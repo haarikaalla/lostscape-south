@@ -20,7 +20,7 @@ This audit evaluates whether the repository supports a strong remote-sensing/ML 
 
 | Gap | Why it matters | Minimum completion standard |
 |---|---|---|
-| Fine 10-m patches and CNN/nnPU comparison | Coarse cells cannot resolve archaeological morphology | Leakage-safe patch export, identical splits, at least five seeds, full baseline comparison |
+| Broad-task 10-m patches and pretrained embeddings | Narrow megalith patches exist, but no broad-task export or Satellite Embedding export exists | Matched broad labels/patches and licensed weights or approved Earth Engine embedding export |
 | Independent expert review | Model rank is not archaeological identification | Blinded review of real chips, controls, inter-rater agreement and precision at k |
 | Prospective field validation | Retrospective recovery can overestimate operational value | Freeze candidates before permitted survey; report every visited cell and outcome |
 | Validated quarry-change labels | Bare ground is not equivalent to quarrying or damage | At least 100 independently checked cells and temporal backtest |
@@ -28,6 +28,28 @@ This audit evaluates whether the repository supports a strong remote-sensing/ML 
 | Geology transfer | Lithology may dominate megalith preservation/detectability | Licensed lithology layer and leave-one-geology-out evaluation |
 | Historical/CORONA convergence | Independent historical support is absent | Authenticated acquisition, georeferencing residuals, blinded feature protocol |
 | Discovery-year temporal holdout | Current labels have no defensible dates | Source-backed documentation years with adequate pre/post sample size |
+
+## V4 completion audit
+
+| Requested gap | Status | Evidence |
+|---|---|---|
+| Multi-buffer four-model rerun | Partially solved | Existing logistic 0–100 km sweep retained; comparable four-model 225-km metrics are unavailable (`results/tables_v4/item01_model_buffer_sweep.csv`) |
+| State/source/land-cover/subtype inflation | Partially solved | State/source counts available; common land-cover/subtype predictions unavailable (`item02_stratified_inflation.csv`) |
+| Buffer and control-ratio sweeps | Partially solved | Buffer and 1:1/1:3 rows exist; 1:10 unavailable (`item03_buffer_control_sweeps.csv`) |
+| Basin/ecoregion holdouts | Still unavailable | No approved assignment layers (`item04_basin_ecoregion_holdouts.csv`) |
+| Ranking stability | Partially solved | Top-50 seed stability exists; cross-model/buffer archive absent (`item05_ranking_stability.csv`) |
+| Water segmentation | Still unavailable | Zero verified masks (`item06_water_segmentation.csv`) |
+| Broad patches/embeddings | Still unavailable | No broad patch/embedding export (`item07_broad_patches_embeddings.csv`) |
+| Temporal holdout | Still unavailable | Zero verified years (`item08_temporal_holdout.csv`) |
+| Burial cluster size | Solved as derived sensitivity | DBSCAN at 5/10/25 km, explicitly not recorded size (`item09_derived_burial_cluster_size.csv`) |
+| Local geology | Partially solved/null retained | Macrostrat null; no approved finer layer (`item10_local_geology.csv`) |
+| Routes/paleo-rivers | Still unavailable | No approved independent layer (`item11_routes_paleorivers.csv`) |
+| Inflation regression | Partially solved | Existing range/bias regression; requested joint predictors unavailable (`item12_inflation_regression.csv`) |
+| Adversarial validation/AOA | Solved | Four-state adversarial ROC-AUC and outside-AOA fractions (`item13_adversarial_area_applicability.csv`) |
+| Weighted conformal | Still unavailable | Existing conformal is unweighted; weighting scheme not preregistered (`item14_weighted_conformal.csv`) |
+| Budgeted survey selection | Partially solved | LostScape/random/road/settlement comparisons; common nearest-site row absent (`item15_budgeted_survey_selection.csv`) |
+
+The item-by-item log is `results/tables_v4/PHASE_LOG.md`. “Solved” means computable from approved evidence, not externally or field validated.
 
 ## Defensible contribution now
 

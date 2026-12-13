@@ -1,0 +1,2 @@
+item,status,reason
+14,unavailable,Existing conformal results are unweighted; no validated covariate-shift weighting scheme was preregistered for these folds.

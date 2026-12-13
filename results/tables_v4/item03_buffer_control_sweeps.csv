@@ -1,0 +1,10 @@
+component,setting,value,status
+buffer,0,0.3203613912573392,complete_existing
+buffer,5,0.3197313757955324,complete_existing
+buffer,10,0.319409841204354,complete_existing
+buffer,25,0.3363259557767956,complete_existing
+buffer,50,0.3336343080186632,complete_existing
+buffer,100,0.3449397271477669,complete_existing
+control_ratio,1:1,0.535998009388596,complete_existing
+control_ratio,1:3,0.3363259557767956,complete_existing
+control_ratio,1:10,,unavailable

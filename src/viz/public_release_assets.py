@@ -83,7 +83,7 @@ def four_state_dashboard() -> None:
 
 def results_index() -> None:
     figures = sorted((ROOT/"results/figures").glob("*.png")); maps = sorted((ROOT/"results/maps").glob("*.png"))
-    tables = sorted((ROOT/"results/tables").glob("*.csv")); v3 = sorted((ROOT/"results/tables_v3").glob("*.csv"))
+    tables = sorted((ROOT/"results/tables").glob("*.csv")); v3 = sorted((ROOT/"results/tables_v3").glob("*.csv")); v4 = sorted((ROOT/"results/tables_v4").glob("*.csv"))
     key_figures = ["integrated_architecture.png","model_stack_architecture.png","four_state_evidence_dashboard.png",
                    "v3_matched_task_contrast.png","v3_split_inflation.png","v3_broad_equal_n.png","v3_state_transfer.png",
                    "tank_detector_and_agreement.png","tank_cascade_robustness.png","site_damage_forecast_backtest.png"]
@@ -92,8 +92,9 @@ def results_index() -> None:
     for name in key_figures:
         if (ROOT/"results/figures"/name).exists(): lines.append(f"- [`{name}`](figures/{name})")
     lines += ["","## Public maps",""]+[f"- [`{p.name}`](maps/{p.name})" for p in maps]
-    lines += ["",f"## Aggregate tables ({len(tables) + len(v3)} CSV files)","",
+    lines += ["",f"## Aggregate tables ({len(tables) + len(v3) + len(v4)} CSV files)","",
               "### V3 preregistered tables",""]+[f"- [`{p.name}`](tables_v3/{p.name})" for p in v3]
+    lines += ["","### V4 extension tables",""]+[f"- [`{p.name}`](tables_v4/{p.name})" for p in v4]
     lines += ["","### Other experiment tables",""]+[f"- [`{p.name}`](tables/{p.name})" for p in tables]
     lines += ["",f"## Figure inventory ({len(figures)} PNG previews)",""]+[f"- [`{p.name}`](figures/{p.name})" for p in figures]
     (ROOT/"results/RESULTS_INDEX.md").write_text("\n".join(lines)+"\n")

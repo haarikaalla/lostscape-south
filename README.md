@@ -55,6 +55,8 @@ Full results, including negative findings and reliability flags, are in [`result
 | PU learning improves over gradient boosting | Not supported | PU bagging did not win the tested benchmark | [`significance_tests.csv`](results/tables/significance_tests.csv) |
 | Survey blind spots can be prioritized | Provisional | Documentation propensity is not measured survey effort | [`survey_effort_model_cv.csv`](results/tables/survey_effort_model_cv.csv) |
 | Known-site pressure can be ranked for 2025–2030 review | Provisional | Not a probability of physical damage | [`site_damage_forecast_selection.csv`](results/tables/site_damage_forecast_selection.csv) |
+| State-transfer features show strong covariate shift | Supported diagnostic | Adversarial ROC-AUC is 0.847–0.978; this measures separability, not archaeological skill | [`item13_adversarial_area_applicability.csv`](results/tables_v4/item13_adversarial_area_applicability.csv) |
+| Burial/megalith cluster size can be derived | Sensitivity analysis only | DBSCAN sizes change strongly with radius and are not recorded archaeological attributes | [`item09_derived_burial_cluster_size.csv`](results/tables_v4/item09_derived_burial_cluster_size.csv) |
 | Ancient tanks/cascades were detected | Not supported | Water presence and DEM connectivity cannot establish antiquity | [`candidate_claims_register.csv`](results/tables/candidate_claims_register.csv) |
 | New archaeological sites were discovered | Not supported | Requires independent review and field verification | [`candidate_claims_register.csv`](results/tables/candidate_claims_register.csv) |
 

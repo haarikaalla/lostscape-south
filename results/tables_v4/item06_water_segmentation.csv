@@ -1,0 +1,2 @@
+item,status,reason
+6,unavailable,"28,019 ways/relations are candidates, but zero verified closed geometries or raster masks exist; Overpass pilot timed out."

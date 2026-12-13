@@ -7,7 +7,7 @@
     "Kerala",
     "Tamil Nadu"
   ],
-  "file_n": 249,
+  "file_n": 310,
   "files": [
     {
       "path": "data/processed/.gitkeep",
@@ -538,6 +538,231 @@
       "path": "results/figures/v3_state_transfer.png",
       "bytes": 74623,
       "sha256": "dc41a39eb725bdcb6b80d052226574f2254315c6ebd778bd72caa281eb66b2e4"
+    },
+    {
+      "path": "results/figures/v4_item01_model_buffer_sweep.pdf",
+      "bytes": 17002,
+      "sha256": "805c43511edec507d6bee5442547ee2ba3070936fb948341af0b43a063ef6ae1"
+    },
+    {
+      "path": "results/figures/v4_item01_model_buffer_sweep.png",
+      "bytes": 66569,
+      "sha256": "0a2d0a5570dd3f2aa411d516ba9b5e80c1604202ed0363182165527cd75ac1d5"
+    },
+    {
+      "path": "results/figures/v4_item01_model_buffer_sweep.svg",
+      "bytes": 35116,
+      "sha256": "091d69852c8b3e6ef8138ecae4dc4f4a8d3b436972bf72bd4a44893aa4150292"
+    },
+    {
+      "path": "results/figures/v4_item02_stratified_inflation.pdf",
+      "bytes": 15255,
+      "sha256": "ec17daca04a25cb6c8b35c3791c7e4b09cecb75f79508ce90dc5dee2ad1cd0df"
+    },
+    {
+      "path": "results/figures/v4_item02_stratified_inflation.png",
+      "bytes": 184146,
+      "sha256": "c70a3e96dbc7fd241900f2c2a81793dfd7fb959baa715aeb8fa21bdb36aaaf9d"
+    },
+    {
+      "path": "results/figures/v4_item02_stratified_inflation.svg",
+      "bytes": 40703,
+      "sha256": "9a6c9542bf104a2eb474b278ad7fa275d3b5be2d4c429a060dd658df7ef56172"
+    },
+    {
+      "path": "results/figures/v4_item03_buffer_control_sweeps.pdf",
+      "bytes": 15516,
+      "sha256": "13df3b7ef168b5b7ed85e11d408f4f1aad1605c9695b00151618d3ea256173a0"
+    },
+    {
+      "path": "results/figures/v4_item03_buffer_control_sweeps.png",
+      "bytes": 109676,
+      "sha256": "97f16fda3ec06404a8b8eed7958c0713b5b89c3ea9420bc12aeb2cc009923d96"
+    },
+    {
+      "path": "results/figures/v4_item03_buffer_control_sweeps.svg",
+      "bytes": 38474,
+      "sha256": "85d5c0ce785945fc63284a36425671d7c1bc77384aafeec3e414602426425e61"
+    },
+    {
+      "path": "results/figures/v4_item04_basin_ecoregion_holdouts.pdf",
+      "bytes": 14414,
+      "sha256": "d5107d31ad7f73130992924dec2f6a9d71f4d94ef687486fec8a1cd78b7d52d3"
+    },
+    {
+      "path": "results/figures/v4_item04_basin_ecoregion_holdouts.png",
+      "bytes": 34511,
+      "sha256": "ce49d6a8c73c715ae92580acf53a2584f7f03872ea6dc94e02b2cf71020ed91b"
+    },
+    {
+      "path": "results/figures/v4_item04_basin_ecoregion_holdouts.svg",
+      "bytes": 21079,
+      "sha256": "d67ab05b8d6df73ac85f62ce6b075fa2b36c3198bcc3472b45d41d71a7813cb8"
+    },
+    {
+      "path": "results/figures/v4_item05_ranking_stability.pdf",
+      "bytes": 14671,
+      "sha256": "9d0f87182662ec77be462242c64bc4c918ff4329c6930c7cc4069ab1e4ab4ba2"
+    },
+    {
+      "path": "results/figures/v4_item05_ranking_stability.png",
+      "bytes": 93491,
+      "sha256": "8c41af703251dbde0805c37e5989e21b6d7e5e19aeb37b8e79d3ab273e69ce63"
+    },
+    {
+      "path": "results/figures/v4_item05_ranking_stability.svg",
+      "bytes": 31236,
+      "sha256": "f49a86e5a073b3e1c5f3e7c4156062b67407a6572e7fbd4e4936064d028d5e90"
+    },
+    {
+      "path": "results/figures/v4_item06_water_segmentation.pdf",
+      "bytes": 18164,
+      "sha256": "82e833dd78517cd93b2a65725c00cc4d25581ff1f17b8da8e11a51b62541626e"
+    },
+    {
+      "path": "results/figures/v4_item06_water_segmentation.png",
+      "bytes": 49611,
+      "sha256": "a8bba504aeaf72ee25ff8e5beb6698f266578ff3135706d8d473f0b8c2bbfe33"
+    },
+    {
+      "path": "results/figures/v4_item06_water_segmentation.svg",
+      "bytes": 29837,
+      "sha256": "a17e39eb8d66393bd3bd5642d98576329a5e67d69d6e4d3fe9e1da576b0fa79c"
+    },
+    {
+      "path": "results/figures/v4_item07_broad_patches_embeddings.pdf",
+      "bytes": 15692,
+      "sha256": "d6ee678d622a97f9aa439081c526e41ed96a39d813cd4a425235361315c3247b"
+    },
+    {
+      "path": "results/figures/v4_item07_broad_patches_embeddings.png",
+      "bytes": 47483,
+      "sha256": "5f13f421c4766eb42bb2bf03ee819d1d3f86d2dfcfde36a54420421209e67bc9"
+    },
+    {
+      "path": "results/figures/v4_item07_broad_patches_embeddings.svg",
+      "bytes": 25568,
+      "sha256": "a1406cc9fd6ee03f7f4141d4243ff28e8ca9d945eef7d6c4944c4e5492ac7d0c"
+    },
+    {
+      "path": "results/figures/v4_item08_temporal_holdout.pdf",
+      "bytes": 16082,
+      "sha256": "35ffc67662cd35fcb923688117c389c8d847b61d040e9fc5cd3b7b7fa7564ee3"
+    },
+    {
+      "path": "results/figures/v4_item08_temporal_holdout.png",
+      "bytes": 42424,
+      "sha256": "aa6a1ac992021bb6cc87fd0ffd399ae7d23c905631b7592975897d2bab7427c0"
+    },
+    {
+      "path": "results/figures/v4_item08_temporal_holdout.svg",
+      "bytes": 25605,
+      "sha256": "80e0b9f26dd0f934686fb3805fd452da5efdc635ef95405f1153a77b94a23a78"
+    },
+    {
+      "path": "results/figures/v4_item09_derived_burial_clusters.pdf",
+      "bytes": 16846,
+      "sha256": "f14e929e88ab3866464f9739464497ebc828ae2871bdca470a3f60bc657949a2"
+    },
+    {
+      "path": "results/figures/v4_item09_derived_burial_clusters.png",
+      "bytes": 119731,
+      "sha256": "8cb90c255f2c5e415062cd062f1670a58ea5a865ecce7d67b430b9c6dcf2b6fa"
+    },
+    {
+      "path": "results/figures/v4_item09_derived_burial_clusters.svg",
+      "bytes": 40748,
+      "sha256": "e9843dc7c54cb44ba22dd8415412b66eb1cdbfa8694de24f97ede274b00e7383"
+    },
+    {
+      "path": "results/figures/v4_item10_local_geology.pdf",
+      "bytes": 16464,
+      "sha256": "a6a359a47f60d56f2823b744263b467dc2d18863d720d20776e28b92cf9ae801"
+    },
+    {
+      "path": "results/figures/v4_item10_local_geology.png",
+      "bytes": 43442,
+      "sha256": "923119853ea98d403a9cfcb210712f1926aa041214bac1c46ef5d9c8ffdba1cb"
+    },
+    {
+      "path": "results/figures/v4_item10_local_geology.svg",
+      "bytes": 26843,
+      "sha256": "3a5ac6d28ed78408fa26fd33a47b58190e6cba19e0827199ef02a09d87870998"
+    },
+    {
+      "path": "results/figures/v4_item11_routes_paleorivers.pdf",
+      "bytes": 13837,
+      "sha256": "f30ed8d7c8720297c162c5300ec67e24738908ebee455f6659b054bfca104a0a"
+    },
+    {
+      "path": "results/figures/v4_item11_routes_paleorivers.png",
+      "bytes": 36145,
+      "sha256": "0809d60c2a7e19296c4fc9692e89fb93da6ce2c189c652c6bf221ef8a831605a"
+    },
+    {
+      "path": "results/figures/v4_item11_routes_paleorivers.svg",
+      "bytes": 21449,
+      "sha256": "d17f53ca45618168dd96704cf9fe0891f149ede97b6d438f4bfbe18a80c4b7e7"
+    },
+    {
+      "path": "results/figures/v4_item12_inflation_regression.pdf",
+      "bytes": 16982,
+      "sha256": "1d10318d0bb6328df49a889c3cf8ff8c1fd29343cd50952ed31ea58f95f95cd0"
+    },
+    {
+      "path": "results/figures/v4_item12_inflation_regression.png",
+      "bytes": 58360,
+      "sha256": "988083c33ecb0222f5b9ecf0c0e6e880164f09e2dec82aa6a1c21aa59f48f41d"
+    },
+    {
+      "path": "results/figures/v4_item12_inflation_regression.svg",
+      "bytes": 30342,
+      "sha256": "a68b9e62beb2bc6227d9fba75365ff18c08a40ee2246eb050c4260dd09de22ec"
+    },
+    {
+      "path": "results/figures/v4_item13_adversarial_aoa.pdf",
+      "bytes": 16522,
+      "sha256": "88443566e4527086c8d42ab81e6959c834877dd5215be2ac47a8f42d52175822"
+    },
+    {
+      "path": "results/figures/v4_item13_adversarial_aoa.png",
+      "bytes": 125962,
+      "sha256": "3ecdc017f327760d04ac82350ddab0508d3a0f1bf0b13e7cb4b1e97f5f41122b"
+    },
+    {
+      "path": "results/figures/v4_item13_adversarial_aoa.svg",
+      "bytes": 44600,
+      "sha256": "c7cba755bd6dd6fcae1012267cb7614c6a250911884f5efee1b9398153fd1d8d"
+    },
+    {
+      "path": "results/figures/v4_item14_weighted_conformal.pdf",
+      "bytes": 15282,
+      "sha256": "a227934f91a4da5fba41415f601c182c75d8766c59e47a1e8d0988dceca9f1d2"
+    },
+    {
+      "path": "results/figures/v4_item14_weighted_conformal.png",
+      "bytes": 48369,
+      "sha256": "a7637651ae38acc76e72f30abab589eb322f2f6d7fcbb1e34f6622de922b2be2"
+    },
+    {
+      "path": "results/figures/v4_item14_weighted_conformal.svg",
+      "bytes": 25993,
+      "sha256": "91b9cc18427af04fe7eb1670eee48f2d1544f1d5fbbdfcc82a3adcc5ada05827"
+    },
+    {
+      "path": "results/figures/v4_item15_budgeted_survey.pdf",
+      "bytes": 19167,
+      "sha256": "34cc3978b29bce362edc069e71e872c8cb083853e5b6c1335b30d44941a08c19"
+    },
+    {
+      "path": "results/figures/v4_item15_budgeted_survey.png",
+      "bytes": 159740,
+      "sha256": "98bae831460c53919bf2ef3e86f7fa13d5d29eeefdea452b3708d185ab6f6df4"
+    },
+    {
+      "path": "results/figures/v4_item15_budgeted_survey.svg",
+      "bytes": 47000,
+      "sha256": "4d2bb08e7a7b010137397c1633611e079cfe583df21b97619eca1ebeeea13bd3"
     },
     {
       "path": "results/figures/validation_scheme.pdf",
@@ -1253,6 +1478,86 @@
       "path": "results/tables_v3/phase4_spatial_block_bootstrap_cis.csv",
       "bytes": 10984,
       "sha256": "f1250f0c8c91a723c6f3bd4dfd3bbb4a8dcfbfb9c4b3a48dc92ba2f7def5febf"
+    },
+    {
+      "path": "results/tables_v4/PHASE_LOG.md",
+      "bytes": 2447,
+      "sha256": "02fe1777bcb4e57fb9e5c680239dda82d5d6fc37a577a1f0d7f847502de5dee5"
+    },
+    {
+      "path": "results/tables_v4/item01_model_buffer_sweep.csv",
+      "bytes": 1027,
+      "sha256": "0de20a1dd5c8e1979c00bb35dd824ffed0673be4d7a0ccfd424a247935be3c7a"
+    },
+    {
+      "path": "results/tables_v4/item02_stratified_inflation.csv",
+      "bytes": 519,
+      "sha256": "127aa09f3c217226d3171df548736a337492bbea511c867e9c5261565e221295"
+    },
+    {
+      "path": "results/tables_v4/item03_buffer_control_sweeps.csv",
+      "bytes": 452,
+      "sha256": "139e16231dbab313b93fa5e9870b2116ee2b1df8481cf5930f3fabd45a8abe2c"
+    },
+    {
+      "path": "results/tables_v4/item04_basin_ecoregion_holdouts.csv",
+      "bytes": 105,
+      "sha256": "16010a4839b5eb5e4eaf7ad9cad88aa81c8d5bd80fe597095cd5b5ef4ffe9315"
+    },
+    {
+      "path": "results/tables_v4/item05_ranking_stability.csv",
+      "bytes": 573,
+      "sha256": "f1589316cad2c9bddbc439473a6d5517bdfd8ec1952eeea26515821c1d2d7545"
+    },
+    {
+      "path": "results/tables_v4/item06_water_segmentation.csv",
+      "bytes": 158,
+      "sha256": "cd228792d34877e3ae75a3afee7bf69fffddb4c7357e7c2fdf4ff60541d20863"
+    },
+    {
+      "path": "results/tables_v4/item07_broad_patches_embeddings.csv",
+      "bytes": 147,
+      "sha256": "ea3f16834fdb71eaccfa877f5752bd04c92ea78bf50a0dd722de90e53f116dc9"
+    },
+    {
+      "path": "results/tables_v4/item08_temporal_holdout.csv",
+      "bytes": 136,
+      "sha256": "bf5af687bd70a6f51e830298bd5d7c2c8092f7447cc568691367e5d6abc0c978"
+    },
+    {
+      "path": "results/tables_v4/item09_derived_burial_cluster_size.csv",
+      "bytes": 683,
+      "sha256": "da503ec848c6249f185d72592642addf72d12ab449686b7cf6ec118df9498a6c"
+    },
+    {
+      "path": "results/tables_v4/item10_local_geology.csv",
+      "bytes": 2872,
+      "sha256": "198dd393d9eb4799ec0f4ea6d406233d8f4fad08e1b0257a6beb8cc9010b4144"
+    },
+    {
+      "path": "results/tables_v4/item11_routes_paleorivers.csv",
+      "bytes": 126,
+      "sha256": "0e4c4c118391fe047a71edd14aa1228a861a86fd9eb2b8270e207a9835ed779b"
+    },
+    {
+      "path": "results/tables_v4/item12_inflation_regression.csv",
+      "bytes": 470,
+      "sha256": "604cba607da5471feccc2180f18aa77ad6945eb969464048308020b1a3f5ce83"
+    },
+    {
+      "path": "results/tables_v4/item13_adversarial_area_applicability.csv",
+      "bytes": 390,
+      "sha256": "cf38a5b042199a5c0e9095e9c6b88dd1a5167521f8fffceb39a94d7cf46a88f1"
+    },
+    {
+      "path": "results/tables_v4/item14_weighted_conformal.csv",
+      "bytes": 158,
+      "sha256": "f31e3967bcc4369cdb48bcc153b2fdfa89c1e36b22b6997aa510532b7842fd77"
+    },
+    {
+      "path": "results/tables_v4/item15_budgeted_survey_selection.csv",
+      "bytes": 10708,
+      "sha256": "bf8ee1cc3956a8a9a45bbd480a11403044de1886ac34c7876047b64fa0202c66"
     }
   ]
 }

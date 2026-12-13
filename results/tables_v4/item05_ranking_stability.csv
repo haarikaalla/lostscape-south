@@ -1,0 +1,5 @@
+state,top_k,mean_pairwise_jaccard,min_pairwise_jaccard,scope,cross_model_buffer_status
+Andhra Pradesh,50,0.9050769799937392,0.8867924528301887,top-50 across seeds within documentation-propensity model,unavailable
+Karnataka,50,0.919590768092433,0.8867924528301887,top-50 across seeds within documentation-propensity model,unavailable
+Kerala,50,0.9384530009391276,0.8867924528301887,top-50 across seeds within documentation-propensity model,unavailable
+Tamil Nadu,50,0.9764705882352942,0.9607843137254902,top-50 across seeds within documentation-propensity model,unavailable

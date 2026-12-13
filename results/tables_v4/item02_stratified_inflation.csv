@@ -1,0 +1,10 @@
+stratum,level,positive_n,status
+source,ASI-Bhuvan-WLM2018,163.0,reported_where_available
+source,OpenStreetMap,4.0,reported_where_available
+source,Wikidata,7.0,reported_where_available
+state,Andhra Pradesh,4.0,reported_where_available
+state,Karnataka,5.0,reported_where_available
+state,Kerala,6.0,reported_where_available
+state,Tamil Nadu,159.0,reported_where_available
+land_cover,all,,unavailable: no common prediction archive for all buffers
+subtype,all,,unavailable: subtype not linked to the balanced patch controls

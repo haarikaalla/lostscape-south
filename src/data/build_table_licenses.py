@@ -18,7 +18,9 @@ def classify(name: str) -> tuple[str, str]:
 
 
 def main() -> None:
-    paths = sorted((ROOT / "results/tables").glob("*.csv")) + sorted((ROOT / "results/tables_v3").glob("*.csv"))
+    paths = (sorted((ROOT / "results/tables").glob("*.csv"))
+             + sorted((ROOT / "results/tables_v3").glob("*.csv"))
+             + sorted((ROOT / "results/tables_v4").glob("*.csv")))
     rows = []
     for path in paths:
         licence, note = classify(path.name)

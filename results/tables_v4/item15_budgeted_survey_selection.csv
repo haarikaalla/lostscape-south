@@ -1,0 +1,81 @@
+held_out,strategy,budget_pct,mean_sites_per_100km2,ci_low,ci_high,positive_cells,statistically_reliable,nearest_known_site_status
+features_5km_andhra_pradesh.csv,LostScape-PU,1,0.0,0.0,0.1481481481481481,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,LostScape-PU,2,0.0058394160583941,0.0,0.1096465178656958,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,LostScape-PU,5,0.0116959064327485,0.0,0.0688344248874334,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,LostScape-PU,10,0.0070278184480234,0.0,0.0495026528059353,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,LostScape-PU,20,0.0076190476190476,0.0,0.0328774636247527,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,major-road proximity,1,0.0,0.0,0.0,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,major-road proximity,2,0.0,0.0,0.0396239623962396,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,major-road proximity,5,0.0116959064327485,0.0,0.0519536984754376,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,major-road proximity,10,0.0058565153733528,0.0,0.0241037320011754,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,major-road proximity,20,0.0058608058608058,0.0,0.0249759511147218,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,settlement proximity,1,0.0,0.0,0.0,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,settlement proximity,2,0.0,0.0,0.0,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,settlement proximity,5,0.0116959064327485,0.0,0.0449565883554647,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,settlement proximity,10,0.0058565153733528,0.0,0.0292015474095185,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,settlement proximity,20,0.0087912087912087,0.0,0.0323115405756347,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,random,1,0.0,0.0,0.0571848739495798,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,random,2,0.0,0.0,0.0425646305193319,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,random,5,0.0046783625730994,0.0,0.0220525750571975,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,random,10,0.0035139092240117,0.0,0.0216816896429833,6,False,unavailable in common accessibility summary
+features_5km_andhra_pradesh.csv,random,20,0.0035164835164835,0.0,0.0163842188794786,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,LostScape-PU,1,0.0,0.0,0.0450397369142229,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,LostScape-PU,2,0.01,0.0,0.0517468239564428,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,LostScape-PU,5,0.0040100250626566,0.0,0.0247706907924829,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,LostScape-PU,10,0.0040100250626566,0.0,0.0134544297660889,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,LostScape-PU,20,0.0030094043887147,0.0,0.0075050430955437,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,major-road proximity,1,0.05,0.0,0.1428571428571428,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,major-road proximity,2,0.025,0.0,0.0718616820413227,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,major-road proximity,5,0.0100250626566416,0.0,0.0288887717726422,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,major-road proximity,10,0.0050125313283208,0.0,0.0187165716489024,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,major-road proximity,20,0.0050156739811912,0.0,0.0129307749158295,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,settlement proximity,1,0.0,0.0,0.0,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,settlement proximity,2,0.0,0.0,0.0,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,settlement proximity,5,0.0,0.0,0.0,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,settlement proximity,10,0.0,0.0,0.0,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,settlement proximity,20,0.0025078369905956,0.0,0.0101298279779292,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,random,1,0.01,0.0,0.0470728291316526,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,random,2,0.0,0.0,0.0341954022988505,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,random,5,0.0040100250626566,0.0,0.0198094432558833,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,random,10,0.0040100250626566,0.0,0.0127024957893125,6,False,unavailable in common accessibility summary
+features_5km_karnataka.csv,random,20,0.0020062695924764,0.0,0.0102710215115326,6,False,unavailable in common accessibility summary
+features_5km_kerala.csv,LostScape-PU,1,0.0,0.0,0.0,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,LostScape-PU,2,0.0,0.0,0.0,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,LostScape-PU,5,0.01,0.0,0.2469135802469135,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,LostScape-PU,10,0.035,0.0,0.24,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,LostScape-PU,20,0.0476489028213166,0.0,0.1608040201005025,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,major-road proximity,1,0.0,0.0,0.0,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,major-road proximity,2,0.0,0.0,0.0,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,major-road proximity,5,0.05,0.0,0.1454545454545454,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,major-road proximity,10,0.025,0.0,0.073394495412844,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,major-road proximity,20,0.012539184952978,0.0,0.0424028268551236,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,settlement proximity,1,0.0,0.0,0.0,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,settlement proximity,2,0.0,0.0,0.0,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,settlement proximity,5,0.0,0.0,0.0,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,settlement proximity,10,0.025,0.0,0.073394495412844,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,settlement proximity,20,0.0250783699059561,0.0,0.0485188331917303,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,random,1,0.05,0.0,0.2857142857142857,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,random,2,0.025,0.0,0.1907142857142854,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,random,5,0.04,0.0,0.1194029850746268,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,random,10,0.025,0.0,0.0902255639097744,8,False,unavailable in common accessibility summary
+features_5km_kerala.csv,random,20,0.0250783699059561,0.0,0.0727272727272727,8,False,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,LostScape-PU,1,0.2518518518518518,0.0,1.3559322033898304,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,LostScape-PU,2,0.2467289719626168,0.0,1.2593567251461988,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,LostScape-PU,5,0.2208955223880597,0.0,0.9711451335728792,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,LostScape-PU,10,0.1839252336448598,0.0,0.7479612375754807,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,LostScape-PU,20,0.1444340505144995,0.0,0.5170166964191955,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,major-road proximity,1,0.074074074074074,0.0,0.2501329787234041,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,major-road proximity,2,0.0373831775700934,0.0,0.2255154113084301,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,major-road proximity,5,0.0895522388059701,0.0,0.3373493975903614,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,major-road proximity,10,0.1121495327102803,0.0078596471061555,0.3200568720379146,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,major-road proximity,20,0.1234798877455566,0.0093861434502971,0.3599148256587702,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,settlement proximity,1,0.1481481481481481,0.0,0.3557575757575756,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,settlement proximity,2,0.1869158878504673,0.0,0.4151065915216859,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,settlement proximity,5,0.1492537313432836,0.0184331797235023,0.3559325153374232,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,settlement proximity,10,0.1271028037383177,0.0095465393794749,0.3316132098157541,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,settlement proximity,20,0.1197380729653882,0.0193715186547556,0.3094728756940359,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,random,1,0.1333333333333333,0.0,0.3555952380952381,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,random,2,0.0448598130841121,0.0,0.2962962962962963,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,random,5,0.0597014925373134,0.0,0.2470152505446622,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,random,10,0.0897196261682242,0.0,0.2459962886104238,120,True,unavailable in common accessibility summary
+features_5km_tamil_nadu.csv,random,20,0.0965388213283442,0.0044102323824975,0.2341365307014161,120,True,unavailable in common accessibility summary

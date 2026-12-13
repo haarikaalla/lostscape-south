@@ -1,0 +1,2 @@
+item,status,reason
+7,unavailable,No broad-site patch export or Satellite Embedding export exists; pretrained weights were not approved/downloaded.

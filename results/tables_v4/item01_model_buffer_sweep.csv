@@ -1,0 +1,7 @@
+buffer_km,pr_auc_mean,pr_auc_sd,train_n_mean,test_positive_n,model,status,missing_requested_metrics
+0,0.3203613912573392,0.2822516675817463,464.0,870,logistic_regression,partial_existing_evidence,"ROC-AUC, recall@10%, full four-model 225-km sweep"
+5,0.3197313757955324,0.282401929176414,461.3333333333333,870,logistic_regression,partial_existing_evidence,"ROC-AUC, recall@10%, full four-model 225-km sweep"
+10,0.319409841204354,0.2829081711971857,458.0,870,logistic_regression,partial_existing_evidence,"ROC-AUC, recall@10%, full four-model 225-km sweep"
+25,0.3363259557767956,0.3022468114866854,441.0,870,logistic_regression,partial_existing_evidence,"ROC-AUC, recall@10%, full four-model 225-km sweep"
+50,0.3336343080186632,0.3110216924899733,403.6666666666667,870,logistic_regression,partial_existing_evidence,"ROC-AUC, recall@10%, full four-model 225-km sweep"
+100,0.3449397271477669,0.2865470358932364,280.6666666666667,870,logistic_regression,partial_existing_evidence,"ROC-AUC, recall@10%, full four-model 225-km sweep"

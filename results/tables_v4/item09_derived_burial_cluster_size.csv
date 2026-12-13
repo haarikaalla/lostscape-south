@@ -1,0 +1,13 @@
+state,eps_km,point_n,cluster_n,clustered_point_n,median_cluster_size,max_cluster_size,status
+Andhra Pradesh,5,7,1,2,2.0,2,derived_not_recorded
+Karnataka,5,40,4,28,5.0,16,derived_not_recorded
+Kerala,5,30,3,8,2.0,4,derived_not_recorded
+Tamil Nadu,5,181,24,157,3.0,32,derived_not_recorded
+Andhra Pradesh,10,7,1,2,2.0,2,derived_not_recorded
+Karnataka,10,40,4,28,5.0,16,derived_not_recorded
+Kerala,10,30,3,10,3.0,5,derived_not_recorded
+Tamil Nadu,10,181,15,169,3.0,107,derived_not_recorded
+Andhra Pradesh,25,7,1,3,3.0,3,derived_not_recorded
+Karnataka,25,40,7,34,2.0,16,derived_not_recorded
+Kerala,25,30,7,22,2.0,7,derived_not_recorded
+Tamil Nadu,25,181,8,174,5.5,121,derived_not_recorded

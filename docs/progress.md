@@ -256,3 +256,10 @@
 - Published a coordinate-free 21,732-row 5-km benchmark with fixed random, 50-km, 100-km, 225-km and state split IDs only after the privacy scan passed.
 - Added a data dictionary, complete Earth Engine asset catalogue, per-table terms register, changelog, security and contribution guidance.
 
+## 2026-12-13 — V4 existing-evidence extension
+
+- Produced a table, PNG/PDF/SVG figure and phase-log status for each of 15 requested V4 items.
+- Added real four-state adversarial validation and area-of-applicability diagnostics. Adversarial ROC-AUC ranges from 0.847 to 0.978, confirming substantial state covariate shift; Kerala has the largest outside-AOA fraction (0.290).
+- Added DBSCAN burial/megalith cluster-size sensitivity at 5, 10 and 25 km. Values are explicitly derived and highly radius-dependent, not recorded archaeological cluster sizes.
+- Retained existing buffer, control-ratio, source, stability, geology, inflation-regression and survey-budget evidence. Missing common predictions, masks, years, layers, embedding exports and weighted-conformal design are marked partial or unavailable.
+

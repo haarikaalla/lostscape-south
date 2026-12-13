@@ -66,7 +66,7 @@ def main() -> None:
     table.to_csv(RESULTS / "tables/release_evidence_scorecard.csv", index=False)
 
     public_files = sorted(
-        path for folder in (ROOT / "data/processed", RESULTS / "tables", RESULTS / "tables_v3", RESULTS / "figures", RESULTS / "maps")
+        path for folder in (ROOT / "data/processed", RESULTS / "tables", RESULTS / "tables_v3", RESULTS / "tables_v4", RESULTS / "figures", RESULTS / "maps")
         for path in folder.glob("*") if path.is_file()
     )
     manifest = {
