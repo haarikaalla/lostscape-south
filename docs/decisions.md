@@ -251,3 +251,9 @@
 
 **Reason:** this adds a real modern remote-sensing representation without downloading third-party model weights or manufacturing patch labels. The experiment is explicitly narrow and unbuffered within existing 225-km groups; it does not close the broad-task or segmentation gaps.
 
+## 2026-12-13 — Limit water segmentation to verified OSM polygons
+
+**Decision:** train only after confirming closed OSM way geometries and raster-mask quality. Use a small early-stopped U-Net and validation-tuned NDWI comparator under leave-one-state-out testing.
+
+**Reason:** genuine polygon masks make pixel IoU measurable, but OSM-derived labels remain source-dependent and cannot date water structures. The single-seed run is a limited-budget pilot; Kerala's 14 patches are explicitly unreliable.
+

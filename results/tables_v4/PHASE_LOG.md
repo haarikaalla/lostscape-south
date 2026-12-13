@@ -7,7 +7,7 @@
 | 3 | partially solved | `item03_buffer_control_sweeps.csv` | Buffer curve and 1:1/1:3 exist; 1:10 was not run. |
 | 4 | unavailable | `item04_basin_ecoregion_holdouts.csv` | No approved basin or ecoregion assignment exists in the current inputs. |
 | 5 | partially solved | `item05_ranking_stability.csv` | Top-50 seed stability exists; common cross-model/buffer cell predictions do not. |
-| 6 | unavailable | `item06_water_segmentation.csv` | 28,019 ways/relations are candidates, but zero verified closed geometries or raster masks exist; Overpass pilot timed out. |
+| 6 | solved as limited pilot | `water_segmentation_geometry_audit.csv`, `water_segmentation_loso_summary.csv` | 798/800 sampled OSM ways closed; 302 masks retained. Single-seed small U-Net generally did not beat validation-tuned NDWI; Kerala n=14 unreliable. |
 | 7 | partially solved | `item07_broad_patches_embeddings.csv`, `alphaearth_probe_summary.csv` | Real 2024 AlphaEarth embeddings evaluated on the narrow sample. Broad-site patches and licensed Prithvi/Clay comparisons remain unavailable. |
 | 7a | completed with weak result | `alphaearth_probe_runs.csv` | AlphaEarth probes used five seeds and existing 225-km groups; large variability and unbuffered folds limit inference. |
 | 8 | unavailable | `item08_temporal_holdout.csv` | Zero primary labels have a verified discovery/documentation year; OSM edit time is not discovery time. |

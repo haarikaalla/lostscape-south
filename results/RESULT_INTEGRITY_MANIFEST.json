@@ -7,7 +7,7 @@
     "Kerala",
     "Tamil Nadu"
   ],
-  "file_n": 315,
+  "file_n": 321,
   "files": [
     {
       "path": "data/processed/.gitkeep",
@@ -101,8 +101,8 @@
     },
     {
       "path": "results/figures/fine_scale_model_comparison.svg",
-      "bytes": 48687,
-      "sha256": "f9be83f723a2332f839c01bfb0350a62931b56a942707734c0d633a5ba08b537"
+      "bytes": 47821,
+      "sha256": "bf841001eac4f7edf47d30cadfe5e318f2c276b90eac8351a8c19d8ca79cecb3"
     },
     {
       "path": "results/figures/fine_spatial_conformal.pdf",
@@ -116,13 +116,13 @@
     },
     {
       "path": "results/figures/fine_spatial_conformal.svg",
-      "bytes": 34126,
-      "sha256": "203f3f4e4bb72568f69c4c7c21ae32be59bfff6a0abcf553a66fb1deec6e385e"
+      "bytes": 33406,
+      "sha256": "03216a0e8bb52f585cd8914b394130908f2ff713335a95c4be43519a8f5a5575"
     },
     {
       "path": "results/figures/four_state_evidence_dashboard.pdf",
       "bytes": 28083,
-      "sha256": "e487336a4d8622aff95ed1cb46e71a21ad27535094e9258b7906ad030b9c791d"
+      "sha256": "b37e3813d3ff52c06ce198ed7ae0b81e358601a3ae1fe8469204c118dac83734"
     },
     {
       "path": "results/figures/four_state_evidence_dashboard.png",
@@ -131,8 +131,8 @@
     },
     {
       "path": "results/figures/four_state_evidence_dashboard.svg",
-      "bytes": 78413,
-      "sha256": "55836ad9eafdef9a0633225fdfba69b34dd3fef30bd8af108627103b32545ec8"
+      "bytes": 79807,
+      "sha256": "a0f2ed17bcc6e635ad1b9254686a13bb14f1892c7a41017a186f1434adbe3902"
     },
     {
       "path": "results/figures/geology_sensitivity.pdf",
@@ -216,18 +216,18 @@
     },
     {
       "path": "results/figures/model_stack_architecture.pdf",
-      "bytes": 28578,
-      "sha256": "736936101ec0d514fe96fd462fa3ea3a27083c7b3e0c76eb8efe5559e1988945"
+      "bytes": 27395,
+      "sha256": "c1771a5de2f46a6e5e5dfe32b796037be487c144b1e668c83afda5e37f0f2a1c"
     },
     {
       "path": "results/figures/model_stack_architecture.png",
-      "bytes": 239655,
-      "sha256": "3642a51abb9829acf8352e32b40e54c3d4cf4baf90b6ac3006f97bbf6e57d1d2"
+      "bytes": 243513,
+      "sha256": "765f8f5d12cc29fbe4e584d72cca10b6c1ca71490925e33d7018822be05352f6"
     },
     {
       "path": "results/figures/model_stack_architecture.svg",
-      "bytes": 79092,
-      "sha256": "d828272fdb6d77eb3259cee2e93c6ad810b85d8673ef2c35afbd9feea0944941"
+      "bytes": 80682,
+      "sha256": "7619db68a00956fc5170a490e4c1edd86afa3c9646aadb20d7c7066e88902787"
     },
     {
       "path": "results/figures/negative_results_summary.pdf",
@@ -241,8 +241,8 @@
     },
     {
       "path": "results/figures/negative_results_summary.svg",
-      "bytes": 65768,
-      "sha256": "3949d539437a1cab9ae4754fc3882339c920a7013fcb7ce3db4b48ef3535e2d0"
+      "bytes": 65038,
+      "sha256": "0c21911b8edad603d02a7604c4d469cfeeb79961aebeffa4aacfbf35067271b2"
     },
     {
       "path": "results/figures/pseudo_discovery_tests.pdf",
@@ -311,8 +311,8 @@
     },
     {
       "path": "results/figures/reality_check_lift_forest.svg",
-      "bytes": 34043,
-      "sha256": "d45bbc469c85752cab42f358cee2bf4901615fed78d564eb5b7155cb9c03987f"
+      "bytes": 33385,
+      "sha256": "1ac5a7af27e9e1ee6cd1dca757069cbccafc4e82a355dfc6f60fd353fc49a893"
     },
     {
       "path": "results/figures/release_evidence_scorecard.pdf",
@@ -396,8 +396,8 @@
     },
     {
       "path": "results/figures/source_bias.svg",
-      "bytes": 36658,
-      "sha256": "b2e833e370f9a9e056c2a6ca1cd7fb9362e2da7a54758ff88c83a04e3188e8ff"
+      "bytes": 35888,
+      "sha256": "fc7952acca301a4b0735e1ef4de6d3afe81cbea03b15f725ffa74604a40b1f8a"
     },
     {
       "path": "results/figures/split_inflation.pdf",
@@ -411,8 +411,8 @@
     },
     {
       "path": "results/figures/split_inflation.svg",
-      "bytes": 35201,
-      "sha256": "f36778aab484e9c7bc00a5d9288ea81812b919d988e00ccc13a74a6e6b68b8bd"
+      "bytes": 34542,
+      "sha256": "0e53fe4867b08019c25007df8ffbf791f493c8f3353faf4286ca48d88d6270a1"
     },
     {
       "path": "results/figures/survey_blind_spots.pdf",
@@ -446,8 +446,8 @@
     },
     {
       "path": "results/figures/survey_efficiency_accessibility.svg",
-      "bytes": 46737,
-      "sha256": "e3a3fc3296d57817cee362255d094e8a0babc8069da1fcc9996c0f741fbf1bcd"
+      "bytes": 45862,
+      "sha256": "6c74644384cd44c8667fc7978abd8c848eb37613c3fa16b19964db4600b78a2a"
     },
     {
       "path": "results/figures/survey_effort_model_transfer.pdf",
@@ -551,8 +551,8 @@
     },
     {
       "path": "results/figures/v4_alphaearth_probe.svg",
-      "bytes": 38068,
-      "sha256": "43218510a7549bc5fe677706184bbfa1d3f09fd836aab85c3eb5959c43139054"
+      "bytes": 37235,
+      "sha256": "7b0639249f5991b9e508f87d04bb6f9368e3e4afc8b9f49251e6db8de1df3dc5"
     },
     {
       "path": "results/figures/v4_item01_model_buffer_sweep.pdf",
@@ -780,6 +780,21 @@
       "sha256": "997f7bbbce9b6800cecef24c31dd841c82c99fb6d5d7d2774b6029ad5daf4894"
     },
     {
+      "path": "results/figures/v4_water_segmentation.pdf",
+      "bytes": 38800,
+      "sha256": "3e3e447c6f4e7621b311c26df22abc2dc98412c3d95c46947336f5787bf22fce"
+    },
+    {
+      "path": "results/figures/v4_water_segmentation.png",
+      "bytes": 186769,
+      "sha256": "b813f754b7a3432da030e051e11838e54d964aceeef7edc642e0e7b7cee659d8"
+    },
+    {
+      "path": "results/figures/v4_water_segmentation.svg",
+      "bytes": 74224,
+      "sha256": "c5dc318461fa61c8e37648c37f79741f729475dd9b03c30b80b921d3f7bfe018"
+    },
+    {
       "path": "results/figures/validation_scheme.pdf",
       "bytes": 12566,
       "sha256": "b38df5558cf3c02b480a9946c634950b6edbc89c82f4a85a8aec87834cc25ae5"
@@ -791,23 +806,23 @@
     },
     {
       "path": "results/figures/validation_scheme.svg",
-      "bytes": 28209,
-      "sha256": "048207e56751ab639e10a3d1dbf40057b46a2c5286dce9a9f03b3121b58e6f8f"
+      "bytes": 27600,
+      "sha256": "a6dedd748a598475ce9730829ec26752bcac7b0379e4725c38cee0cd1400a7db"
     },
     {
       "path": "results/figures/water_segmentation_readiness.pdf",
-      "bytes": 18346,
-      "sha256": "fdb0283a51eb42b96d37a88e7eff684062f203191e0e940aa5e6f85a67740d68"
+      "bytes": 19163,
+      "sha256": "463fdb99063090a078bc9893536761483a235cdc30a2f48948fb98a693bd99db"
     },
     {
       "path": "results/figures/water_segmentation_readiness.png",
-      "bytes": 168728,
-      "sha256": "bd4bb50abe716f93a768661f0a5b1095b3cc295873722dca6ee95adca5f1613e"
+      "bytes": 182807,
+      "sha256": "3e5e27708289513457397f5e2be61342e3d47be93837e6d77cbb53787181d7e8"
     },
     {
       "path": "results/figures/water_segmentation_readiness.svg",
-      "bytes": 59727,
-      "sha256": "3d2f3840ab6f1aa791ec5a303f3fb2a9261debd3ab0ff6dcbadce091b474dda8"
+      "bytes": 62595,
+      "sha256": "8f3fbf8dfbe51dd0f924f3a5f11fcc9ee89c9c775ba6491f3016d4e1a83bb154"
     },
     {
       "path": "results/maps/probability_map.pdf",
@@ -1216,8 +1231,8 @@
     },
     {
       "path": "results/tables/release_evidence_scorecard.csv",
-      "bytes": 1516,
-      "sha256": "b39ce465825bd07ff222b46402236645f9933e575b8387602330959791a8d9b9"
+      "bytes": 1526,
+      "sha256": "0344d834c6bf70f88fa22bc2568bd4aabb8f631af527153607cde4b0e2a165e6"
     },
     {
       "path": "results/tables/sanity_checks.csv",
@@ -1396,8 +1411,8 @@
     },
     {
       "path": "results/tables/water_segmentation_readiness.csv",
-      "bytes": 1123,
-      "sha256": "17018291ced64820c0af7be2b150bebdb18be8b2a9d3db3370754a2fe18f94fc"
+      "bytes": 896,
+      "sha256": "3dacb2a465362041f8fa99511ae08f6334c704006e5038e4da3292b282c6f9a1"
     },
     {
       "path": "results/tables_v3/.gitkeep",
@@ -1496,8 +1511,8 @@
     },
     {
       "path": "results/tables_v4/PHASE_LOG.md",
-      "bytes": 2697,
-      "sha256": "b0ab2ec8d6d11429962018f88d64a785b4dc59a7f27afb55d6ad72f5a278afca"
+      "bytes": 2780,
+      "sha256": "3a741a0bf0c61a5e62eb623f9b05bbf3f15c9900b1c23219e65ba7adf4f57ac9"
     },
     {
       "path": "results/tables_v4/alphaearth_probe_runs.csv",
@@ -1536,8 +1551,8 @@
     },
     {
       "path": "results/tables_v4/item06_water_segmentation.csv",
-      "bytes": 158,
-      "sha256": "cd228792d34877e3ae75a3afee7bf69fffddb4c7357e7c2fdf4ff60541d20863"
+      "bytes": 321,
+      "sha256": "44d1b2e31585c745c14c4b4b43d1e5f5e15cfdb42c72047dd3cf81c5fb74e925"
     },
     {
       "path": "results/tables_v4/item07_broad_patches_embeddings.csv",
@@ -1583,6 +1598,21 @@
       "path": "results/tables_v4/item15_budgeted_survey_selection.csv",
       "bytes": 10708,
       "sha256": "bf8ee1cc3956a8a9a45bbd480a11403044de1886ac34c7876047b64fa0202c66"
+    },
+    {
+      "path": "results/tables_v4/water_segmentation_geometry_audit.csv",
+      "bytes": 896,
+      "sha256": "3dacb2a465362041f8fa99511ae08f6334c704006e5038e4da3292b282c6f9a1"
+    },
+    {
+      "path": "results/tables_v4/water_segmentation_loso.csv",
+      "bytes": 1380,
+      "sha256": "4bc0f609f56244291a587ca39ffec3dcb83da9129f0f09e6a2804c3a800f036f"
+    },
+    {
+      "path": "results/tables_v4/water_segmentation_loso_summary.csv",
+      "bytes": 1346,
+      "sha256": "2a83eb72457ab8ce6f488d3826284e1ae92b66ed41563fcad944e833152bdc8f"
     }
   ]
 }

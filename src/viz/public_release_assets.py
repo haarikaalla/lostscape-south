@@ -45,7 +45,7 @@ def model_stack() -> None:
     for y in [4.97,3.87,2.77]: arrow(ax,(4.9,4.05),(5.5,y))
     for y in [4.97,3.87,2.77]: arrow(ax,(7.6,y),(8.25,4.1))
     arrow(ax,(10.05,4.1),(10.55,4.57)); arrow(ax,(11.18,4.15),(11.18,3.6))
-    ax.text(6.55,1.25,"Blocked—not claimed: Prithvi-EO/DINOv2 broad comparison and U-Net/SegFormer water segmentation\n(matched broad patches or polygon masks are unavailable)",ha="center",va="center",fontsize=8,color="#7f1d1d",
+    ax.text(6.55,1.25,"Limited pilots: AlphaEarth narrow benchmark and OSM-derived small U-Net water segmentation\nBlocked: broad Prithvi/Clay comparison and independently validated water masks",ha="center",va="center",fontsize=8,color="#7f1d1d",
             bbox=dict(boxstyle="round,pad=.4",fc="#f3f4f6",ec="#9ca3af",linestyle="--"))
     ax.set_title("LostScape-South: implemented GeoAI and validation architecture", fontsize=15, weight="bold")
     save(fig,"model_stack_architecture")

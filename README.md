@@ -25,7 +25,7 @@ LostScape-South is a public-safe GeoAI benchmark for ranking generalized archaeo
 - Water-reference models identify mapped/image-visible water, not antiquity. The cascade output is a DEM proxy, not verified engineered connectivity.
 - Construction-pressure ranking is provisional: magnitude does not beat persistence, and actual damage/quarry outcomes are unavailable.
 - Temporal discovery holdout, protected-site polygons, expert/field results, verified water masks and burial cluster-size labels are unavailable.
-- AlphaEarth embeddings were tested only on the narrow benchmark; broad foundation encoders, water segmentation, CORONA/historical-map reconstruction and independent paleo-route layers are **Planned, not executed**.
+- AlphaEarth embeddings were tested only on the narrow benchmark. Water segmentation is a limited OSM-derived pilot, not independent validation. Broad foundation encoders, CORONA/historical-map reconstruction and independent paleo-route layers are **Planned, not executed**.
 
 ## Headline results
 
@@ -58,6 +58,7 @@ Full results, including negative findings and reliability flags, are in [`result
 | State-transfer features show strong covariate shift | Supported diagnostic | Adversarial ROC-AUC is 0.847–0.978; this measures separability, not archaeological skill | [`item13_adversarial_area_applicability.csv`](results/tables_v4/item13_adversarial_area_applicability.csv) |
 | Burial/megalith cluster size can be derived | Sensitivity analysis only | DBSCAN sizes change strongly with radius and are not recorded archaeological attributes | [`item09_derived_burial_cluster_size.csv`](results/tables_v4/item09_derived_burial_cluster_size.csv) |
 | AlphaEarth embeddings add a usable narrow-benchmark representation | Weak/partial | Gradient boosting mean PR-AUC 0.3148; large fold variability and unbuffered groups prevent a broad or buffered claim | [`alphaearth_probe_summary.csv`](results/tables_v4/alphaearth_probe_summary.csv), [`v4_alphaearth_probe.png`](results/figures/v4_alphaearth_probe.png) |
+| OSM water boundaries can support a segmentation pilot | Limited, source-dependent | 798/800 sampled ways closed and 302 masks passed gates. U-Net usually did not beat NDWI; Kerala has only 14 test patches. Water presence is not antiquity. | [`water_segmentation_loso_summary.csv`](results/tables_v4/water_segmentation_loso_summary.csv), [`v4_water_segmentation.png`](results/figures/v4_water_segmentation.png) |
 | Ancient tanks/cascades were detected | Not supported | Water presence and DEM connectivity cannot establish antiquity | [`candidate_claims_register.csv`](results/tables/candidate_claims_register.csv) |
 | New archaeological sites were discovered | Not supported | Requires independent review and field verification | [`candidate_claims_register.csv`](results/tables/candidate_claims_register.csv) |
 

@@ -38,7 +38,7 @@ This audit evaluates whether the repository supports a strong remote-sensing/ML 
 | Buffer and control-ratio sweeps | Partially solved | Buffer and 1:1/1:3 rows exist; 1:10 unavailable (`item03_buffer_control_sweeps.csv`) |
 | Basin/ecoregion holdouts | Still unavailable | No approved assignment layers (`item04_basin_ecoregion_holdouts.csv`) |
 | Ranking stability | Partially solved | Top-50 seed stability exists; cross-model/buffer archive absent (`item05_ranking_stability.csv`) |
-| Water segmentation | Still unavailable | Zero verified masks (`item06_water_segmentation.csv`) |
+| Water segmentation | Limited pilot complete | 302 verified OSM-derived masks; single-seed LOSO U-Net mostly did not beat NDWI; Kerala n=14 unreliable (`water_segmentation_loso_summary.csv`) |
 | Broad patches/embeddings | Partially solved | Narrow AlphaEarth probe executed; broad matched experiment remains unavailable (`alphaearth_probe_summary.csv`) |
 | Temporal holdout | Still unavailable | Zero verified years (`item08_temporal_holdout.csv`) |
 | Burial cluster size | Solved as derived sensitivity | DBSCAN at 5/10/25 km, explicitly not recorded size (`item09_derived_burial_cluster_size.csv`) |

@@ -63,3 +63,7 @@ The automated release gate confirms that both the broad archaeological benchmark
 - Field-verify candidates and record outcomes.
 - Approve and ingest a licensed protected-area polygon layer and an open lithology layer.
 - Archive a reviewed public release on Zenodo and update `CITATION.cff` with the real DOI.
+
+## Water-boundary segmentation pilot
+
+A deterministic four-state sample produced 798 valid closed OSM reservoir polygons from 800 requested ways. After Sentinel-2 availability and mask-quality gates, 302 private 64×64 patches remained (Andhra Pradesh 98, Karnataka 96, Kerala 14, Tamil Nadu 94). In leave-one-state-out testing, the small single-seed U-Net exceeded the validation-tuned NDWI baseline only in Tamil Nadu (mean image IoU 0.2279 versus 0.1877); it was worse in the other states. Kerala results are statistically unreliable (`n=14`). See `results/tables_v4/water_segmentation_loso_summary.csv` and `results/figures/v4_water_segmentation.png`. These results concern agreement with OSM-derived mapped-water boundaries, not tank antiquity, engineering or independent ground truth.

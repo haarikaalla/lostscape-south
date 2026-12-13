@@ -1,5 +1,5 @@
-state,node,way,relation,total_objects,potential_polygon_objects,potential_polygon_share,closed_geometry_verified_n,raster_mask_n,segmentation_status,required_next_gate
-Andhra Pradesh,31,3523,138,3692,3661,0.9916034669555797,0,0,blocked: centroid archive has no boundary geometry,retrieve approved OSM geometries; validate closed polygons; remove overlaps; create spatially separated train/validation/test masks
-Karnataka,28,4399,545,4972,4944,0.9943684633950121,0,0,blocked: centroid archive has no boundary geometry,retrieve approved OSM geometries; validate closed polygons; remove overlaps; create spatially separated train/validation/test masks
-Kerala,69,14751,54,14874,14805,0.9953610326744655,0,0,blocked: centroid archive has no boundary geometry,retrieve approved OSM geometries; validate closed polygons; remove overlaps; create spatially separated train/validation/test masks
-Tamil Nadu,9,4179,430,4618,4609,0.998051104374188,0,0,blocked: centroid archive has no boundary geometry,retrieve approved OSM geometries; validate closed polygons; remove overlaps; create spatially separated train/validation/test masks
+state,node,way,relation,total_objects,potential_polygon_objects,potential_polygon_share,geometry_pilot_n,closed_geometry_verified_n,raster_mask_n,segmentation_status,required_next_gate
+Andhra Pradesh,31,3523,138,3692,3661,0.9916034669555797,200,200,98,pilot executed; mapped-water boundaries only,independent non-OSM polygon labels and more cloud-free Kerala patches
+Karnataka,28,4399,545,4972,4944,0.9943684633950121,200,198,96,pilot executed; mapped-water boundaries only,independent non-OSM polygon labels and more cloud-free Kerala patches
+Kerala,69,14751,54,14874,14805,0.9953610326744655,200,200,14,pilot executed; mapped-water boundaries only,independent non-OSM polygon labels and more cloud-free Kerala patches
+Tamil Nadu,9,4179,430,4618,4609,0.998051104374188,200,200,94,pilot executed; mapped-water boundaries only,independent non-OSM polygon labels and more cloud-free Kerala patches

@@ -269,3 +269,10 @@
 - Ran five-seed linear and gradient-boosting probes with the existing 225-km spatial groups and produced public aggregate tables and a three-format figure.
 - Marked the result partial: the broad-site patch task and genuinely buffered foundation-encoder comparison remain unavailable.
 
+## 2026-12-13 — Water-boundary segmentation pilot
+
+- Retrieved a deterministic four-state pilot of 800 already approved OSM reservoir ways through the read-only API; 798 were valid closed polygons.
+- Built 302 usable private 64×64 Sentinel-2/mask pairs after imagery and mask gates (AP 98, KA 96, KL 14, TN 94).
+- Evaluated a small early-stopped U-Net against a validation-tuned NDWI baseline using leave-one-state-out tests. The U-Net generally did not beat NDWI; Kerala is unreliable at n=14.
+- Public results contain aggregate metrics and a non-geolocated example only. They establish mapped-water boundary screening, not antiquity or archaeological identity.
+

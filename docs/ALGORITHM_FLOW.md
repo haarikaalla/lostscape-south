@@ -75,7 +75,8 @@ flowchart LR
 |---|---|---|
 | Prithvi-EO/TerraTorch broad-site encoder | Blocked | Matched broad-site multispectral patch archive and verified weight/licence workflow |
 | DINOv2/timm broad-site encoder | Blocked | Approved RGB band mapping and matched broad-site patches |
-| U-Net/SegFormer tank segmentation | Blocked | Reference polygons/masks; current water labels are centroids |
+| Small U-Net water segmentation | Limited pilot complete | 302 OSM-derived masks; leave-one-state-out; not independent validation or evidence of age |
+| SegFormer / independently validated tank segmentation | Blocked | Independent documentary polygon masks and sufficient Kerala imagery |
 | Foundation-model claim | Not made | No comparable executed result under identical spatial splits |
 
 Adding a framework dependency without the required labels would not constitute a scientific experiment. These components remain in the feasibility audit rather than the result ledger.

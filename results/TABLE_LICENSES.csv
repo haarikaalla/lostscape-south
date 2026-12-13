@@ -137,3 +137,6 @@ results/tables_v4/item12_inflation_regression.csv,Project-produced aggregate; MI
 results/tables_v4/item13_adversarial_area_applicability.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
 results/tables_v4/item14_weighted_conformal.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
 results/tables_v4/item15_budgeted_survey_selection.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/water_segmentation_geometry_audit.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables_v4/water_segmentation_loso.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables_v4/water_segmentation_loso_summary.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content

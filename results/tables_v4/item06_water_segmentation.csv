@@ -1,2 +1,2 @@
-item,status,reason
-6,unavailable,"28,019 ways/relations are candidates, but zero verified closed geometries or raster masks exist; Overpass pilot timed out."
+item,status,reason,evidence
+6,solved as limited pilot,"798/800 sampled OSM ways were verified closed; 302 Sentinel-2/mask patches passed gates. A small single-seed U-Net was evaluated leave-one-state-out. Labels remain OSM-derived water of unknown age, and Kerala n=14 is unreliable.",water_segmentation_loso_summary.csv
