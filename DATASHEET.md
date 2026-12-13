@@ -22,6 +22,8 @@ Documentation reflects survey history, accessibility, settlement/road proximity,
 
 ## Distribution
 
+The repository includes a coordinate-free derived Earth Engine feature table for all four states in `data/processed/gee_features_four_states_public.csv.gz`. It is suitable for feature-distribution and reproducibility checks, not spatial reconstruction: coordinates, geometries, archaeological labels, source identifiers and predictions are intentionally excluded. Upstream Earth Engine dataset licences and attribution requirements remain applicable.
+
 Only coarse cells and derived non-sensitive products may be public. Precise locations, raw API responses, imagery chips revealing vulnerable sites, and private review materials remain excluded.
 
 ## Current sample sizes

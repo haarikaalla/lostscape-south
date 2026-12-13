@@ -1,0 +1,5 @@
+state,cell_n,feature_n,overall_valid_fraction,dry_valid_observation_median,post_valid_observation_median
+Andhra Pradesh,6822,24,1.0,138.0,98.0
+Karnataka,7975,24,1.0,144.0,98.0
+Kerala,1594,24,1.0,127.0,76.5
+Tamil Nadu,5341,24,1.0,117.0,57.0

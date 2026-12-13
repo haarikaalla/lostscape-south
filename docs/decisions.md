@@ -227,3 +227,9 @@
 **Decision:** Require the public release workflow to verify four-state coverage, result-file integrity, tests and privacy in one command. Grade evidence separately from software completion.
 **Reason:** A pipeline can be technically complete while field verification or required labels remain unavailable. Conflating those conditions would overstate scientific readiness.
 
+## D023 — Release Earth Engine features without spatial or archaeological linkage
+
+**Date:** 2026-12-13
+**Decision:** Publish a coordinate-free four-state environmental feature table and retain raw exports, geometry and all site-linked rows privately.
+**Reason:** This supports reproducibility and feature-distribution analysis while preventing reconstruction of sensitive archaeological locations. Upstream licences remain attached to each source dataset.
+

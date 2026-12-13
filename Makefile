@@ -1,4 +1,4 @@
-.PHONY: inventory gee-submit gee-status simulation cnn-converged water-segmentation-readiness release-assets release-check test privacy all
+.PHONY: inventory gee-submit gee-status gee-public-dataset simulation cnn-converged water-segmentation-readiness release-assets release-check test privacy all
 
 inventory:
 	python -m src.data.build_inventory
@@ -8,6 +8,9 @@ gee-submit:
 
 gee-status:
 	python scripts/gee_task_status.py
+
+gee-public-dataset:
+	python -m src.data.publish_gee_features
 
 privacy:
 	python scripts/privacy_scan.py

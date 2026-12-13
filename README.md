@@ -51,6 +51,8 @@ Only documented open or approved sources are used. Exact identifiers, date windo
 
 Raw downloads, exact archaeological coordinates and private patch tensors are excluded from Git. Public tables and maps contain generalized cells or aggregate statistics.
 
+A coordinate-free four-state Earth Engine feature table is released at `data/processed/gee_features_four_states_public.csv.gz`. It contains environmental features for 21,732 grid samples but deliberately excludes coordinates, archaeological labels, source records and predictions. Metadata and upstream dataset identifiers are in `data/processed/gee_features_four_states_metadata.json`; regenerate it with `make gee-public-dataset` when the private exports are available.
+
 ## Current status
 
 The public-safe four-state pilot, fine-resolution benchmark and synthetic validation study are complete. The coarse analysis contains 21,732 generalized 5-km cells and 140 observed-positive cells. A separate fine benchmark contains 696 private samples (174 positives and 522 unlabeled controls), 10-m optical/SAR patches and 30-m terrain features. Random splits inflated PR-AUC by 0.3000–0.6285 relative to buffered spatial evaluation. Yet 1,080 seeded synthetic landscapes produced mean inflation of only 0.0170–0.0243; every real-model value exceeded its corresponding simulated 97.5th percentile. The declared autocorrelation and road-recording-bias mechanisms therefore do **not** explain the real magnitude. These are recovery and validation results for documented cells, not evidence of discoveries. See `results/RESULTS_SUMMARY.md` and `docs/progress.md`.

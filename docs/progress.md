@@ -244,3 +244,9 @@
 - Added an evidence-strength scorecard that separates internally validated, provisional, Evidence-Level-1 and unavailable capabilities.
 - Added a SHA-256 integrity manifest covering 239 public result artifacts so figures and tables can be checked against the released files.
 
+## 2026-12-13 — Public four-state Earth Engine feature dataset
+
+- Released 21,732 coordinate-free environmental feature rows: Andhra Pradesh 6,822, Karnataka 7,975, Kerala 1,594 and Tamil Nadu 5,341.
+- Included 24 derived optical, SAR, terrain, rainfall, built-context and land-cover attributes per row with source identifiers and regeneration code.
+- Excluded coordinates, geometries, archaeological labels, source records and predictions. Added automated state/count/privacy tests.
+

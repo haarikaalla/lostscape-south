@@ -34,5 +34,9 @@ Access date for Phase 1 sources: **2026-11-10**.
 | Sentinel-2 SR Harmonized — tank pilot | Earth Engine `COPERNICUS/S2_SR_HARMONIZED` | 2019-01-01 to 2026-11-10; dry and post-monsoon statistics at 30 m sample scale | Copernicus Sentinel data terms | Seasonal NDWI/MNDWI/NDVI and water-frequency features |
 | Sentinel-1 GRD — tank pilot | Earth Engine `COPERNICUS/S1_GRD` | 2019-01-01 to 2026-11-10; VV/VH median and variability | Copernicus Sentinel data terms | Radar water/context features |
 
+## Public derived four-state feature table
+
+`data/processed/gee_features_four_states_public.csv.gz` contains 21,732 coordinate-free environmental rows derived from the core Sentinel-2, Sentinel-1, SRTM, CHIRPS and WorldCover exports. It contains no coordinates, geometry, archaeological labels, source identifiers or predictions. Dataset-specific upstream licences and attribution requirements listed above continue to apply; metadata are in `data/processed/gee_features_four_states_metadata.json`.
+
 Raw API responses and exact queries are cached locally. Precise point data are placed only in gitignored `data/private/`. Public releases use aggregated 10 km cells.
 

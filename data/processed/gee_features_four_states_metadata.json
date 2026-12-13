@@ -1,0 +1,50 @@
+{
+  "title": "LostScape-South coordinate-free four-state Earth Engine feature table",
+  "access_date": "2026-12-13",
+  "states": [
+    "Andhra Pradesh",
+    "Karnataka",
+    "Kerala",
+    "Tamil Nadu"
+  ],
+  "rows": 21732,
+  "columns": [
+    "public_cell_id",
+    "state",
+    "aspect",
+    "built_probability",
+    "dry_evi_med",
+    "dry_evi_sd",
+    "dry_ndvi_med",
+    "dry_ndvi_sd",
+    "dry_ndwi_med",
+    "dry_ndwi_sd",
+    "dry_valid_n",
+    "elevation_m",
+    "post_evi_med",
+    "post_evi_sd",
+    "post_ndvi_med",
+    "post_ndvi_sd",
+    "post_ndwi_med",
+    "post_ndwi_sd",
+    "post_valid_n",
+    "rain_daily_mean_mm",
+    "slope",
+    "vh_med",
+    "vh_sd",
+    "vv_med",
+    "vv_sd",
+    "worldcover"
+  ],
+  "spatial_coordinates": "not released",
+  "archaeological_labels": "not included",
+  "source_identifiers": [
+    "COPERNICUS/S2_SR_HARMONIZED",
+    "COPERNICUS/S1_GRD",
+    "USGS/SRTMGL1_003",
+    "UCSB-CHG/CHIRPS/DAILY",
+    "ESA/WorldCover/v200"
+  ],
+  "licensing": "Derived features; upstream dataset terms and attribution remain applicable. See docs/DATA_SOURCES.md.",
+  "regeneration": "python -m src.data.publish_gee_features"
+}

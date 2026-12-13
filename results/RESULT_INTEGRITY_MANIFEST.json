@@ -7,8 +7,28 @@
     "Kerala",
     "Tamil Nadu"
   ],
-  "file_n": 242,
+  "file_n": 247,
   "files": [
+    {
+      "path": "data/processed/.gitkeep",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "data/processed/gee_features_four_states_metadata.json",
+      "bytes": 1157,
+      "sha256": "291e4254fd0b8390c8aa6ce238df6f6d3538ad5e10ad5d0605da69aad86bf191"
+    },
+    {
+      "path": "data/processed/gee_features_four_states_public.csv.gz",
+      "bytes": 1774590,
+      "sha256": "03fbf979a58115c3327b9683cd5f4cedb49b282ef1d41a69016b2c346034b8b7"
+    },
+    {
+      "path": "data/processed/inventory_coarse_10km.csv",
+      "bytes": 75064,
+      "sha256": "c484ce3d9bb9a21f9b633d6e05a2f13b1c2e92d10db85e67fe47759dbb942ba6"
+    },
     {
       "path": "results/figures/ablations.pdf",
       "bytes": 14694,
@@ -296,8 +316,8 @@
     },
     {
       "path": "results/figures/release_evidence_scorecard.svg",
-      "bytes": 62687,
-      "sha256": "04130396d45134062fc085d11e10d95d0ef82c7965e627ea2fd9baf3e5818e4d"
+      "bytes": 61860,
+      "sha256": "df25c1810b187473295a2705da27539fe0cd72179fb06e2243b995401b03eccd"
     },
     {
       "path": "results/figures/simulation_inflation_by_positive_n.pdf",
@@ -678,6 +698,11 @@
       "path": "results/tables/gee_dataset_probe.csv",
       "bytes": 360,
       "sha256": "d51eae19d63102c7755fa062013cbe15eae24f95ccff81142664e153f751f7cb"
+    },
+    {
+      "path": "results/tables/gee_feature_qa_by_state.csv",
+      "bytes": 240,
+      "sha256": "ce299d470cae3f57c0bf1a8bdcf2af6211dd57996cbdbd82fa39d4a02738d4d8"
     },
     {
       "path": "results/tables/gee_observation_qa.csv",
