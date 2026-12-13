@@ -1,0 +1,5 @@
+state,rows,complete,file
+Andhra Pradesh,603,True,tank_features_30m_andhra_pradesh.csv
+Karnataka,609,True,tank_features_30m_karnataka.csv
+Kerala,601,True,tank_features_30m_kerala_corrected.csv
+Tamil Nadu,605,True,tank_features_30m_tamil_nadu.csv

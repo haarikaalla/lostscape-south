@@ -142,3 +142,70 @@
 **Evidence:** `results/tables/historical_context_scope.csv` records the authority, URL and permitted role of each reference case.
 **Reason:** Remote-sensing similarity cannot establish chronology, function or affiliation. Source-free “lost empire” language would be scientifically invalid and conflict with the project's discovery-claim policy.
 
+## D023 — Report PR-AUC with test prevalence and lift
+
+**Date:** 2026-11-11
+**Decision:** Every model comparison must report the positive prevalence (the theoretical random-ranking PR-AUC) and lift over prevalence for its own test set.
+**Reason:** The statewide tests are extremely sparse, while the withheld-cluster tests are deliberately enriched around dense known clusters. Raw PR-AUC values across those designs are not directly comparable.
+
+## D024 — Treat Macrostrat as sensitivity, not local geology
+
+**Date:** 2026-11-11
+**Decision:** Use Macrostrat source 154 only as an openly licensed coarse sensitivity layer and do not interpret its null result as evidence against local geological controls.
+**Evidence:** `results/tables/macrostrat_polygon_resolution.csv` shows only three broad classes and median state-intersection polygon areas of thousands of square kilometres. All paired incremental intervals in `results/tables/geology_increment.csv` include zero for the full remote-sensing comparisons.
+**Reason:** GSI 1:50,000 remains registration-gated. Macrostrat cannot resolve laterite, local contacts, stone availability or fine substrate differences relevant to archaeological preservation and construction.
+
+## D025 — Treat fine patch models as negative pilot evidence
+
+**Date:** 2026-11-12
+**Decision:** Retain the CNN, nnPU and fine PU outputs, but do not claim improvement because strict spatial-block PR-AUC is close to the 0.25 test prevalence and bootstrap intervals are wide.
+**Evidence:** `results/tables/cnn_patch_model_comparison.csv` and `results/tables/fine_pu_model_comparison.csv`.
+**Reason:** Random or weakly separated evaluations would overstate image-model performance under strong spatial and source dependence.
+
+## D026 — Keep expert chips and accessibility geometry private
+
+**Date:** 2026-11-12
+**Decision:** Publish reproducible generators, aggregate manifests and performance tables, but retain exact OSM-derived distances, patch imagery, reviewer blinding keys and sample locations in `data/private/`.
+**Reason:** Fine candidate imagery can disclose sensitive locations, while the scientific comparisons do not require publication of precise coordinates.
+
+## D027 — Make buffered spatial evaluation the primary reality check
+
+**Date:** 2026-11-12
+**Decision:** Treat random-point results as an inflation demonstration, not primary evidence. Use 225-km geographic groups plus a 25-km training exclusion buffer for the principal fine-scale benchmark.
+**Evidence:** `results/tables/split_inflation.csv` shows random-minus-buffered-spatial PR-AUC inflation of 0.3000–0.6285 for logistic regression, random forest, gradient boosting, PU bagging and CNN.
+**Reason:** Nearby samples and source-concentrated landscapes share environmental and imaging characteristics that violate independent random-split assumptions.
+
+## D028 — Single-rater validation is not expert validation
+
+**Date:** 2026-11-12
+**Decision:** Future tank review outputs will be described as author-labeled, single-rater, with a blinded repeated subset for intra-rater consistency. No output will be called expert-validated.
+**Reason:** The user explicitly excluded outside experts and organizations; independent public references, multi-source agreement, temporal persistence and sensitivity analysis are the permitted validation routes.
+
+## D029 — Separate water-body detection from antiquity
+
+**Date:** 2026-11-12
+**Decision:** Treat OSM/JRC/Sentinel outputs as tank or reservoir candidates of unknown age. Only the 18 pre-existing inventory records retain documented historic context.
+**Evidence:** `results/tables/tank_reference_coverage_unique.csv` and `results/tables/tank_sample_counts.csv`.
+
+## D020 — Restrict cascade claims to a DEM topology proxy
+
+**Decision:** Report the tank network as an Evidence-Level-1 vulnerability proxy only. Do not call its links documented cascades and do not interpret its storage proxy as volume.
+
+**Reason:** MERIT D8 direction sampled at reference centroids, a 30-km nearest-downstream rule and incomplete OSM references cannot reproduce engineered channels, operating rules or measured capacity. Public node IDs are hashed and precise edges remain private.
+**Reason:** 10–30 m imagery can indicate water, embankments and persistence but cannot date construction or establish cultural function.
+
+## D030 — Do not attribute real inflation to autocorrelation alone
+
+**Date:** 2026-12-11
+**Decision:** Retain the observed split-inflation result but describe feature autocorrelation, road-biased recording and spatial proximity as candidate mechanisms rather than established causes.
+**Evidence:** Across 1,080 synthetic landscapes, mean inflation was 0.0170-0.0243 and all four real values exceeded their corresponding synthetic 97.5th percentile. Range/block ratio plus recording-bias strength explained at most 2.76% of replicate-level variance. The real nearest-positive baseline nevertheless fell from PR-AUC 0.9546 to 0.2156 under buffered evaluation.
+**Reason:** The simulation failed to reproduce the real magnitude. Honest mechanism bounds are stronger evidence than a post-hoc causal narrative.
+
+# 2026-12-12 — v3 preregistration and manuscript freeze
+
+- The v3 primary metric is pooled out-of-fold PR-AUC; unweighted mean-of-fold PR-AUC is always reported alongside it.
+- Spatial-block bootstrap replaces point bootstrap for v3 headline intervals.
+- The manuscript is frozen until the user approves Phase 1--4 v3 numbers.
+- All v3 aggregate outputs go to `results/tables_v3/`; v1/v2 outputs are not overwritten.
+- Before v3 experiments, the matched contrast was amended to require both 50-km and 225-km block geometries; neither geometry may be selected post hoc.
+

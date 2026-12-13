@@ -1,0 +1,10 @@
+requested_item,status,reason,next_required_action
+Thirty megalithic positives per state,unavailable,"Current verified counts are 4 Andhra Pradesh, 5 Karnataka, 6 Kerala and 159 Tamil Nadu",Approve and acquire additional item-level inventories with reusable coordinates
+Equal-evidence 10 m deep-learning comparison,unavailable,"Additional broad-class records do not have corresponding exported patches",Create new Earth Engine patch exports after label-source approval
+Foundation-model comparison,not run,"Model weights and licences were not approved and no weights are cached",Approve a named model and its licence before download
+OpenCV morphology and Hough baseline,not run,"OpenCV is not installed and no dependency change was approved",Approve dependency installation
+Water polygon segmentation,unavailable,"Current evaluation contains centroid references rather than validated tank and bund polygons",Approve a polygon reference source and licence
+Independent water PR-AUC,unavailable,"Only 18 documentary positives are present and there is no matched independent negative reference",Acquire an independent inventory; current output is a stress test only
+External-region replication,unavailable,"No approved external dataset is present",Approve a specific open external dataset and licence
+Human or expert verification,unavailable,"Review sheet is intentionally blank",Human reviewer must complete the blinded sheet
+Field-confirmed discovery,unavailable,"No field verification exists",Archaeological field assessment

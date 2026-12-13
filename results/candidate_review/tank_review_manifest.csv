@@ -1,0 +1,2 @@
+unique_chips,model_detection_cases,model_nondetection_cases,blinded_repeat_cases,sheet_rows,review_status,evidence_label
+300,200,100,30,330,unreviewed,author-labeled single rater after completion

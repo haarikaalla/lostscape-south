@@ -1,0 +1,4 @@
+2026-12-11 12:14:09,509 INFO real mechanism baselines complete; only aggregates saved
+2026-12-11 12:14:12,631 INFO resolved_config={"autocorrelation_ranges_km": [20, 80, 150, 250], "bias_strengths": {"high": 1.8, "low": 0.8, "none": 0.0}, "block_size_km": 100.0, "buffer_km": 25.0, "cell_size_km": 10.0, "control_ratio": 3, "grid_cells_per_side": 50, "master_seed": 20261211, "models": ["logistic_regression", "random_forest", "gradient_boosting", "pu_bagging"], "positive_counts": [100, 200, 500], "pu_bags": 5, "random_forest_trees": 60, "replicates_per_setting": 30, "test_fraction": 0.25}
+2026-12-11 12:14:12,635 INFO settings=36 replicates=1080 rows=19440 failed_rows=0
+2026-12-11 12:14:12,635 INFO complete rows=19440

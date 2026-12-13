@@ -1,0 +1,20 @@
+design,state,label_scope,comparison,mean_pr_auc_difference,difference_ci_low,difference_ci_high,bootstrap_iterations
+leave_one_state_out,andhra_pradesh,all_site,macrostrat_tiny minus without_geology,-0.0035811330762983693,-0.01827756488027385,0.0071213335116966404,1000
+leave_one_state_out,karnataka,all_site,macrostrat_tiny minus without_geology,-0.00028383786115949994,-0.010942758549512542,0.010396696817695363,1000
+leave_one_state_out,kerala,all_site,macrostrat_tiny minus without_geology,-0.026769464425997296,-0.06226465363294866,0.0005646555744656893,1000
+leave_one_state_out,tamil_nadu,all_site,macrostrat_tiny minus without_geology,-0.001473265018838893,-0.012525124741385372,0.010072671363353432,1000
+leave_one_state_out,andhra_pradesh,megalith_only,macrostrat_tiny minus without_geology,0.0012554109767574993,-0.0005213408637756256,0.012882613823691994,1000
+leave_one_state_out,karnataka,megalith_only,macrostrat_tiny minus without_geology,-0.0003777626752744943,-0.0022086761426844703,0.00032127294431515694,1000
+leave_one_state_out,kerala,megalith_only,macrostrat_tiny minus without_geology,-0.008591847734032043,-0.07451191884116361,0.020431682338810594,1000
+leave_one_state_out,tamil_nadu,megalith_only,macrostrat_tiny minus without_geology,-0.001828423737701143,-0.022906693128192435,0.019890038504837067,1000
+pooled_spatial_blocks,all_states,all_site,state_plus_geology minus state_only,0.010640527430057403,0.0037161595444129975,0.01814047241116066,1000
+pooled_spatial_blocks,all_states,all_site,remote_plus_geology minus remote_only,0.001987917740595149,-0.004804330440174877,0.00801888022750658,1000
+pooled_spatial_blocks,all_states,all_site,remote_plus_state_geology minus remote_plus_state,0.0009740432506118695,-0.00684957594355737,0.011364974601406392,1000
+pooled_spatial_blocks,all_states,megalith_only,state_plus_geology minus state_only,-0.00014341304649482348,-0.006071365089479049,0.004020374683750481,1000
+pooled_spatial_blocks,all_states,megalith_only,remote_plus_geology minus remote_only,0.0012486659934711508,-0.0010358122786259124,0.0064703292067908365,1000
+pooled_spatial_blocks,all_states,megalith_only,remote_plus_state_geology minus remote_plus_state,2.5517285997869904e-05,-0.001967064334693294,0.0028650347869877855,1000
+within_state_blocks,andhra_pradesh,all_site,remote_plus_geology minus remote_only,0.004836903422564388,-0.0012234527551394485,0.015008919006644781,1000
+within_state_blocks,karnataka,all_site,remote_plus_geology minus remote_only,0.0005750306764039676,-0.006909779953140873,0.007603687357020889,1000
+within_state_blocks,kerala,all_site,remote_plus_geology minus remote_only,-0.0001573030419098953,-0.015138363752599852,0.011048138249450973,1000
+within_state_blocks,tamil_nadu,all_site,remote_plus_geology minus remote_only,0.010701303338571092,-0.00332070480305497,0.03314839899722302,1000
+within_state_blocks,tamil_nadu,megalith_only,remote_plus_geology minus remote_only,0.00036233872296568685,-0.0003519286856602935,0.0016447023864998732,1000

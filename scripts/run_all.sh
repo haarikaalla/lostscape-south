@@ -23,6 +23,12 @@ if [[ -f data/private/features_5km_karnataka.csv && -f data/private/master_inven
 else
   echo "Private feature inputs absent: reproducibly skipping model stages. See docs/DATA_SOURCES.md."
 fi
+"$PYTHON_BIN" -m src.eval.simulation_study --config config/simulation_study.yaml
+"$PYTHON_BIN" -m src.viz.integrated_architecture
+if [[ -f data/private/patches_10m_64x64.npz && -f data/private/tanks/tank_features_30m.csv ]]; then
+  "$PYTHON_BIN" -m src.eval.q1_revision
+  "$PYTHON_BIN" -m src.viz.q1_revision_figures
+fi
 "$PYTHON_BIN" scripts/privacy_scan.py
 "$PYTHON_BIN" -m pytest -q
 echo "Local reproducible stages complete. Earth Engine exports remain separately resumable."

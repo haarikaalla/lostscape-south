@@ -1,0 +1,201 @@
+state,cell_id_10km,latitude_10km,longitude_10km,model_score,uncertainty_sd,jrc_occurrence,post_mndwi,sampled_points,scope
+Andhra Pradesh,01b69b048326,14.600000000000001,79.5,0.9997138976044033,0.0,-9999.0,0.2564405,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,16eda164189c,9.4,77.7,0.9991781714703688,0.0,15.0,0.27470458,1,pilot sampled controls only; not statewide detection
+Kerala,3b1e10a9b491,10.700000000000001,76.9,0.9991602377224102,0.0,0.0,0.15889491,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,bb8e2efd8ce8,17.5,82.5,0.9990186674668017,0.0,3.0,0.14266326,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,56e52412b2f9,14.8,79.80000000000001,0.9987656752291254,0.0,12.0,0.21048571,1,pilot sampled controls only; not statewide detection
+Karnataka,51a751bbe170,16.400000000000002,75.5,0.998556866637476,0.0,64.0,0.25428155,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,5c0c8cadae51,11.700000000000001,77.10000000000001,0.9985023047098018,0.0,-9999.0,0.06978701,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,77c1250b962c,11.0,78.2,0.9969058580023568,0.0,41.0,0.287708,1,pilot sampled controls only; not statewide detection
+Karnataka,4ba778022360,14.700000000000001,75.9,0.9967513592996193,0.0,14.0,0.3507753,1,pilot sampled controls only; not statewide detection
+Karnataka,69d455fa6952,14.100000000000001,75.9,0.9962714796522084,0.0,13.0,0.28199252,1,pilot sampled controls only; not statewide detection
+Kerala,602bc4baf86b,10.8,76.0,0.9949732238442118,0.0,-9999.0,0.12555987,1,pilot sampled controls only; not statewide detection
+Karnataka,84d476ae7120,12.8,76.2,0.9943015664772542,0.0,42.0,0.26678744,1,pilot sampled controls only; not statewide detection
+Karnataka,759d89e70801,16.400000000000002,77.5,0.9935326172582577,0.0,24.0,0.24868724,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,5c394daba6b3,16.6,81.30000000000001,0.9932592257951404,0.0,7.0,0.10451566,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,93978adea8fc,16.7,81.9,0.9932413776505676,0.0,-9999.0,0.1154414,1,pilot sampled controls only; not statewide detection
+Karnataka,d469f4a72b1d,16.5,75.60000000000001,0.9921395687699774,0.0,38.0,0.22384357,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,fe673f1e95f1,11.200000000000001,79.60000000000001,0.9913243095875336,0.0,2.0,0.17657931,1,pilot sampled controls only; not statewide detection
+Kerala,5de646b70774,10.3,76.80000000000001,0.989921794524945,0.0,55.0,0.27218878,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,cc65d2ae94bc,16.6,81.9,0.9891582878709968,0.0,-9999.0,0.1394119,1,pilot sampled controls only; not statewide detection
+Kerala,71f5644390f1,12.3,75.10000000000001,0.9884388163696343,0.0,-9999.0,0.11111515,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,e74c71122ce5,17.8,81.30000000000001,0.988354623888975,0.0,-9999.0,0.07193389,1,pilot sampled controls only; not statewide detection
+Kerala,17820c2b2f42,9.700000000000001,76.4,0.9881694600061184,0.0,-9999.0,0.12165144,1,pilot sampled controls only; not statewide detection
+Kerala,bb9ee57845de,11.0,76.5,0.9876660639094169,0.0,-9999.0,0.12776707,2,pilot sampled controls only; not statewide detection
+Tamil Nadu,b864be98f36d,11.8,78.9,0.9855846923715672,0.0,-9999.0,0.1389562,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,571bfc494fc9,11.4,77.5,0.9852071658933668,0.0,-9999.0,0.07530677,1,pilot sampled controls only; not statewide detection
+Kerala,89c3715ad831,10.9,76.3,0.9845037048184275,0.0,-9999.0,0.09208693,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,09b239dfc569,17.8,83.30000000000001,0.9843805017379491,0.0,-9999.0,0.13274916,1,pilot sampled controls only; not statewide detection
+Karnataka,ac2c787cffec,15.0,75.2,0.983433287393126,0.0,82.0,0.26286966,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,9a033c477415,11.700000000000001,79.30000000000001,0.9825073174890433,0.0,1.0,0.20507526,2,pilot sampled controls only; not statewide detection
+Andhra Pradesh,f8a58bc08a7e,14.4,80.10000000000001,0.982412429038189,0.0,-9999.0,0.06955641,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,8a7627d71e2f,12.4,79.30000000000001,0.9797321170546891,0.0,8.0,0.3954421,1,pilot sampled controls only; not statewide detection
+Kerala,3d5b82386bc6,8.5,76.9,0.9784682647572476,0.0,-9999.0,0.11193096,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,f04a66ad1f06,12.0,79.5,0.9756762667232588,0.0,-9999.0,0.12930405,1,pilot sampled controls only; not statewide detection
+Kerala,0e0ea06e118f,11.3,76.0,0.9752590107276411,0.0,-9999.0,0.10409903,1,pilot sampled controls only; not statewide detection
+Karnataka,dff678f7e020,13.3,78.0,0.9746707828054031,0.0,-9999.0,0.08122051,1,pilot sampled controls only; not statewide detection
+Kerala,e89a254763af,10.700000000000001,76.5,0.9737974730989976,0.0,-9999.0,0.09185587,1,pilot sampled controls only; not statewide detection
+Kerala,8e7ef5f3d315,11.0,76.0,0.9735907314591629,0.0,-9999.0,0.11457305,2,pilot sampled controls only; not statewide detection
+Andhra Pradesh,835eb10bc6ef,18.6,83.4,0.9735458743237349,0.0,-9999.0,0.12086598,1,pilot sampled controls only; not statewide detection
+Kerala,6e60e7d1cfe7,9.8,76.4,0.9704694302401069,0.0,-9999.0,0.08770487,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,831655c512ca,11.100000000000001,79.60000000000001,0.9682896933627945,0.0,-9999.0,0.16731279,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,2a33f7947a70,13.100000000000001,79.60000000000001,0.9606756500760507,0.0,-9999.0,0.15103115,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,6138335800b2,15.700000000000001,80.2,0.959369026927819,0.0,7.0,0.15076849,1,pilot sampled controls only; not statewide detection
+Karnataka,e3bb783535d2,15.600000000000001,75.7,0.958751493667752,0.0,-9999.0,0.12767221,1,pilot sampled controls only; not statewide detection
+Kerala,e63975669449,10.8,76.5,0.9570269955548951,0.0,-9999.0,0.11941899,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,43d209cd0844,11.0,79.60000000000001,0.9559571537086583,0.0,-9999.0,0.16668396,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,da255c5f86a0,15.3,78.60000000000001,0.9533890936510703,0.0,48.0,0.3710419,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,4304eb2560b6,18.8,83.60000000000001,0.9531269634795908,0.0,-9999.0,0.12620509,1,pilot sampled controls only; not statewide detection
+Kerala,0564a6b12de7,11.3,76.2,0.9513707638921577,0.0,-9999.0,0.1235255,2,pilot sampled controls only; not statewide detection
+Kerala,82b0b179578e,9.9,76.3,0.949707167808618,0.0,-9999.0,0.13813758,1,pilot sampled controls only; not statewide detection
+Kerala,2a5dfcd0ae4b,11.0,75.9,0.946861766232075,0.0,-9999.0,0.08714553,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,6b47f1a004d8,12.200000000000001,79.60000000000001,0.9426906536903619,0.0,-9999.0,0.1748892,2,pilot sampled controls only; not statewide detection
+Kerala,e73c6f651493,11.700000000000001,75.60000000000001,0.9419546628130198,0.0,-9999.0,0.10108947,2,pilot sampled controls only; not statewide detection
+Andhra Pradesh,ecc6dec50631,15.200000000000001,79.7,0.9409660149215592,0.0,-9999.0,0.11394289,2,pilot sampled controls only; not statewide detection
+Kerala,b37d702d3d9c,10.5,76.4,0.9402437690153512,0.0,55.0,0.08996103,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,232de7f50770,16.8,82.2,0.9354342259545836,0.0,14.0,0.111002654,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,1105480dc8eb,10.700000000000001,79.30000000000001,0.9347568141488376,0.0,-9999.0,0.17818499,1,pilot sampled controls only; not statewide detection
+Kerala,308ccb32b840,11.4,75.8,0.9331980535134047,0.0,-9999.0,0.065937616,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,d9209cbd649b,10.100000000000001,79.0,0.9280328866726638,0.0,4.0,0.14076535,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,dfae16b6867e,16.6,81.4,0.9264289508537733,0.0,-9999.0,0.13532737,1,pilot sampled controls only; not statewide detection
+Kerala,a7539576123a,10.3,76.4,0.9249237963654796,0.0,-9999.0,0.106319994,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,f62a1a45b4ef,15.700000000000001,80.9,0.9231805966415465,0.0,1.0,0.115393735,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,a6c5e882a6f1,17.900000000000002,82.9,0.9210905685311965,0.0,-9999.0,0.15031348,1,pilot sampled controls only; not statewide detection
+Kerala,3ab2061d87a1,9.3,76.60000000000001,0.9169970818453834,0.0,-9999.0,0.10276329,2,pilot sampled controls only; not statewide detection
+Andhra Pradesh,e2e2176eeadf,14.700000000000001,79.7,0.9159548848678629,0.0,-9999.0,0.070579626,1,pilot sampled controls only; not statewide detection
+Kerala,5fff0c45fe1e,9.1,76.60000000000001,0.911802948852228,0.0,-9999.0,0.10411608,1,pilot sampled controls only; not statewide detection
+Kerala,ef17d6e33527,8.700000000000001,76.9,0.9107987489072877,0.0,-9999.0,0.09631555,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,13afd173178b,12.8,79.60000000000001,0.901859053965441,0.0,1.0,0.33653164,1,pilot sampled controls only; not statewide detection
+Kerala,963136f401e8,9.600000000000001,76.60000000000001,0.9009359394645392,0.0,-9999.0,0.0922873,1,pilot sampled controls only; not statewide detection
+Kerala,18b6db3e91cd,9.5,76.4,0.8988363283758976,0.0,30.0,0.30897826,3,pilot sampled controls only; not statewide detection
+Kerala,98eacf213edb,11.8,75.4,0.896030409471817,0.0,-9999.0,0.117521524,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,64ed2c1acce5,10.200000000000001,78.4,0.8929768623879957,0.0,-9999.0,0.13931833,2,pilot sampled controls only; not statewide detection
+Tamil Nadu,eed7553a2a2c,9.8,78.9,0.8918330071704779,0.0,-9999.0,0.1305597,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,d5b62d0fa083,18.8,84.5,0.8872747412911908,0.0,-9999.0,0.10013241,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,1fb79544bfb3,9.3,78.80000000000001,0.8865160433202494,0.0,-9999.0,0.108647384,1,pilot sampled controls only; not statewide detection
+Kerala,631b025bb6a0,10.4,76.3,0.885014274617907,0.0,-9999.0,0.10649147,2,pilot sampled controls only; not statewide detection
+Andhra Pradesh,fb487198db29,13.700000000000001,78.4,0.884528647255404,0.0,-9999.0,0.12833713,3,pilot sampled controls only; not statewide detection
+Karnataka,768a281fcfe7,16.1,74.60000000000001,0.8802581816059633,0.0,13.0,0.41051129,1,pilot sampled controls only; not statewide detection
+Kerala,0fb1f5f09f74,11.3,76.3,0.8722768862667134,0.0,-9999.0,0.10843883,3,pilot sampled controls only; not statewide detection
+Tamil Nadu,f0f9ed46d357,8.3,77.9,0.8664918495423256,0.0,-9999.0,0.065221846,1,pilot sampled controls only; not statewide detection
+Karnataka,fb2d6f499600,16.900000000000002,75.60000000000001,0.8642987990532038,0.0,-9999.0,0.055222403,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,228855babe83,14.5,78.0,0.8614076191119298,0.0,-9999.0,0.12882058,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,c953a91af0c8,14.3,79.7,0.8584375238582294,0.0,-9999.0,0.14779621,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,e83d3209dec9,18.3,83.4,0.8576306499141546,0.0,-9999.0,0.07304918,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,f56f30771126,11.9,79.10000000000001,0.8568258177537856,0.0,-9999.0,0.07255831,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,30b9122c9a9f,16.6,80.80000000000001,0.8547140611717208,0.0,-9999.0,0.08659369,1,pilot sampled controls only; not statewide detection
+Kerala,5de3e64b8fab,11.3,75.9,0.8540890444020779,0.0,-9999.0,0.10617299,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,a78cc78bb7de,10.9,78.2,0.8485761718017606,0.0,-9999.0,0.06639008,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,c030427029b3,13.100000000000001,79.9,0.8394694399178843,0.0,-9999.0,0.1479771,2,pilot sampled controls only; not statewide detection
+Andhra Pradesh,b864aa62e8bb,14.700000000000001,79.80000000000001,0.8269061449696833,0.0,-9999.0,0.13436732,1,pilot sampled controls only; not statewide detection
+Kerala,206af61d19fa,9.5,76.60000000000001,0.8263019308834574,0.0,-9999.0,0.12085169,2,pilot sampled controls only; not statewide detection
+Kerala,a9fa9bc123cb,10.4,76.10000000000001,0.8261179709707577,0.0,-9999.0,0.12603378,1,pilot sampled controls only; not statewide detection
+Kerala,62f15d4b6a0d,9.9,76.60000000000001,0.8246999213055257,0.0,-9999.0,0.13777155,4,pilot sampled controls only; not statewide detection
+Kerala,4b7a4400dd8b,11.8,75.5,0.822994021012714,0.0,-9999.0,0.116950914,2,pilot sampled controls only; not statewide detection
+Tamil Nadu,2f33872219b1,11.4,79.4,0.817204225396946,0.0,-9999.0,0.22423488,2,pilot sampled controls only; not statewide detection
+Kerala,f164d2882661,10.9,76.5,0.811265177104206,0.0,-9999.0,0.09626266,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,bd447c97cd0f,16.400000000000002,81.2,0.8088851792026273,0.0,0.0,0.10753687,2,pilot sampled controls only; not statewide detection
+Tamil Nadu,ea70f1fba8f4,11.0,79.7,0.8059495096384957,0.0,-9999.0,0.16165623,1,pilot sampled controls only; not statewide detection
+Kerala,e133784fe7c7,9.200000000000001,76.7,0.7883352926434057,0.0,-9999.0,0.10899285,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,fa6161c85791,10.600000000000001,78.60000000000001,0.7877306139795733,0.0,-9999.0,0.09676131,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,187df5683785,10.8,79.10000000000001,0.783927539924472,0.0,-9999.0,0.12775607,1,pilot sampled controls only; not statewide detection
+Karnataka,8197917a4dd4,16.1,76.3,0.7837243535315854,0.0,95.0,0.17370066,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,c07817414591,15.100000000000001,80.0,0.7807607030446494,0.0,-9999.0,0.13951568,2,pilot sampled controls only; not statewide detection
+Tamil Nadu,f66b98d09fbc,11.8,79.4,0.7707777384041684,0.0,-9999.0,0.14306907,1,pilot sampled controls only; not statewide detection
+Kerala,7f5f75909e53,10.9,76.2,0.7679171142202667,0.0,-9999.0,0.11268256,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,b1202f235895,9.200000000000001,78.5,0.7630549956491502,0.0,-9999.0,0.13456413,2,pilot sampled controls only; not statewide detection
+Tamil Nadu,64cead49c6d6,11.5,77.10000000000001,0.7450948671220979,0.0,93.0,0.1917053,2,pilot sampled controls only; not statewide detection
+Karnataka,bbbe52a0e5a8,12.200000000000001,77.0,0.7426951687360624,0.0,-9999.0,0.13802856,2,pilot sampled controls only; not statewide detection
+Andhra Pradesh,65482e942167,18.8,84.4,0.7419951441214934,0.0,-9999.0,0.115641594,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,97c33f7c1221,10.8,78.80000000000001,0.7368760243475251,0.0,-9999.0,0.12400605,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,afcd0d858a8d,11.100000000000001,77.9,0.7348692327593679,0.0,-9999.0,0.13152868,1,pilot sampled controls only; not statewide detection
+Kerala,14664eb73677,11.9,75.4,0.7339765819051779,0.0,-9999.0,0.08659428,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,ffa1b6ffd487,11.0,79.4,0.7327352889443648,0.0,-9999.0,0.21641327,1,pilot sampled controls only; not statewide detection
+Kerala,036fbfdc25ea,9.4,76.4,0.7320830464041684,0.0,12.0,0.12647118,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,2f2c7794e741,16.0,78.4,0.7268080819809506,0.0,27.0,0.3998613,1,pilot sampled controls only; not statewide detection
+Kerala,53af84fe7df6,9.9,76.5,0.7267333957888701,0.0,-9999.0,0.09741688,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,484c6daecaea,12.5,80.10000000000001,0.7234935695822157,0.0,-9999.0,0.28389546,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,a869461ab259,8.3,77.2,0.712943398891277,0.0,-9999.0,0.15336177,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,8d0df839bdf7,9.600000000000001,78.80000000000001,0.709087661409431,0.0,-9999.0,0.11957013,1,pilot sampled controls only; not statewide detection
+Karnataka,a4de0af6aa3a,13.9,75.60000000000001,0.7017674709935386,0.0,-9999.0,0.071577474,2,pilot sampled controls only; not statewide detection
+Tamil Nadu,aac94bfae72c,10.3,79.30000000000001,0.7014490544207905,0.0,-9999.0,0.120771274,1,pilot sampled controls only; not statewide detection
+Kerala,9b277299e7ba,11.200000000000001,75.8,0.6951252577491405,0.0,76.0,0.20966356,1,pilot sampled controls only; not statewide detection
+Kerala,0a8b5e180e05,11.100000000000001,76.2,0.6875870990114344,0.0,-9999.0,0.07282333,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,90104f675732,9.8,78.7,0.6866232410292142,0.0,0.0,0.25027263,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,a96f207e1761,11.8,77.80000000000001,0.6859494842097774,0.0,99.0,0.11793791,1,pilot sampled controls only; not statewide detection
+Kerala,7c55a7190ccf,8.4,77.0,0.6820299958471018,0.0,-9999.0,0.08362032,1,pilot sampled controls only; not statewide detection
+Karnataka,b8516719d05c,13.200000000000001,77.80000000000001,0.6816076550515843,0.0,-9999.0,0.16601926,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,b0bbecb65449,11.3,78.2,0.6781963422403806,0.0,-9999.0,0.13250592,2,pilot sampled controls only; not statewide detection
+Andhra Pradesh,b2f893b5b4a6,16.400000000000002,81.0,0.6685240148285657,0.0,-9999.0,0.1171724,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,4e84b0b68ab1,14.9,80.10000000000001,0.6647734597144579,0.0,9.0,0.33924007,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,4723f2ea2f31,14.700000000000001,79.60000000000001,0.6639405898330979,0.0,-9999.0,0.120559394,3,pilot sampled controls only; not statewide detection
+Kerala,f42b6b21c977,10.8,76.80000000000001,0.6622652806996507,0.0,-9999.0,0.04967437,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,c6017d542bf7,9.0,77.5,0.6598976835504511,0.0,-9999.0,0.1028772,1,pilot sampled controls only; not statewide detection
+Kerala,18a0fb5dfb4c,9.9,76.2,0.6591316114375443,0.0,-9999.0,0.12584436,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,603cef44613a,12.700000000000001,79.9,0.6533321053686655,0.0,-9999.0,0.14364357,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,2b100d61aedc,12.0,79.2,0.6515339965445657,0.0,-9999.0,0.06050166,1,pilot sampled controls only; not statewide detection
+Kerala,325d85d44b1e,10.8,76.2,0.6494755083650229,0.0,-9999.0,0.12505728,2,pilot sampled controls only; not statewide detection
+Tamil Nadu,1d24a2c482a7,11.100000000000001,78.10000000000001,0.6461933832850223,0.0,-9999.0,0.0847085,1,pilot sampled controls only; not statewide detection
+Karnataka,7b64a5221b00,15.4,76.10000000000001,0.6452550126736848,0.0,-9999.0,0.12377909,1,pilot sampled controls only; not statewide detection
+Karnataka,703a1a1b6d4a,13.5,74.9,0.6393943847358413,0.0,-9999.0,0.107678026,1,pilot sampled controls only; not statewide detection
+Karnataka,ae8746396100,13.3,75.7,0.6343274121256484,0.0,-9999.0,0.10633671,1,pilot sampled controls only; not statewide detection
+Kerala,bea781178465,12.5,75.0,0.6269108379632717,0.0,-9999.0,0.06997428,1,pilot sampled controls only; not statewide detection
+Karnataka,19a08cfe8ee4,14.3,76.60000000000001,0.6244154050351094,0.0,-9999.0,0.049367893,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,742637bdf3e4,16.900000000000002,81.5,0.6235618873052218,0.0,-9999.0,0.11756281,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,8fb72b044430,17.3,82.10000000000001,0.6221304374524671,0.0,-9999.0,0.13713619,1,pilot sampled controls only; not statewide detection
+Kerala,99d8b016c59e,12.600000000000001,75.10000000000001,0.621528351288174,0.0,-9999.0,0.100417584,2,pilot sampled controls only; not statewide detection
+Karnataka,4b5fd6451c07,14.4,75.5,0.6205159212354715,0.0,-9999.0,0.15156065,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,db8ab8c8706e,14.700000000000001,80.10000000000001,0.6177458029160093,0.0,11.0,0.19028546,2,pilot sampled controls only; not statewide detection
+Tamil Nadu,b295f59b7758,12.0,78.7,0.6172259674371581,0.0,-9999.0,0.10543356,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,63a2bdc26769,9.3,77.4,0.6160404367232243,0.0,-9999.0,0.09847972,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,89510e9f9df4,8.8,77.7,0.6152999249004876,0.0,-9999.0,0.15491523,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,4a88d6551588,11.700000000000001,79.0,0.6117735285018602,0.0,-9999.0,0.13612032,2,pilot sampled controls only; not statewide detection
+Andhra Pradesh,8c44320d1a98,14.600000000000001,78.80000000000001,0.6007877918723611,0.0,-9999.0,0.111149155,2,pilot sampled controls only; not statewide detection
+Andhra Pradesh,d60955964aec,17.1,81.2,0.5985612868477387,0.0,-9999.0,0.0767614,1,pilot sampled controls only; not statewide detection
+Kerala,9088a46c817c,10.200000000000001,76.60000000000001,0.5923419347926931,0.0,-9999.0,0.11635632,3,pilot sampled controls only; not statewide detection
+Tamil Nadu,7face23de2db,8.8,77.60000000000001,0.5911964097718919,0.0,-9999.0,0.1150863,1,pilot sampled controls only; not statewide detection
+Karnataka,1702420f9e8e,17.0,75.4,0.5887532124561022,0.0,-9999.0,0.087277815,1,pilot sampled controls only; not statewide detection
+Kerala,d571d1673326,10.200000000000001,76.4,0.587603746659063,0.0,-9999.0,0.07116458,1,pilot sampled controls only; not statewide detection
+Kerala,79eff3a6e118,9.4,76.9,0.5867392863580378,0.0,-9999.0,0.12846272,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,149f31d5e3d8,13.700000000000001,78.10000000000001,0.5761561548183634,0.0,-9999.0,0.061516445,1,pilot sampled controls only; not statewide detection
+Karnataka,8ea0ca9995c2,14.3,74.5,0.5716758066212968,0.0,-9999.0,0.09172991,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,d6660c34c10a,17.400000000000002,81.9,0.5681107597366457,0.0,-9999.0,0.10087949,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,27a56537e3a8,8.4,77.80000000000001,0.5526010115930717,0.0,-9999.0,0.10756793,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,841700e116e8,17.1,82.4,0.5466821500807216,0.0,-9999.0,0.04224519,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,e0b6dffa7e7e,10.0,78.30000000000001,0.5463826584750516,0.0,-9999.0,0.09996942,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,18431e2281d6,16.0,80.80000000000001,0.5447625367116536,0.0,-9999.0,0.12702805,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,d2424fb53b4a,16.7,81.2,0.5421119668478046,0.0,8.0,0.15075937,1,pilot sampled controls only; not statewide detection
+Kerala,fbf11e8b70a6,9.0,76.7,0.5326503558271034,0.0,-9999.0,0.087663926,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,f17f37435b65,11.4,79.5,0.522259275991164,0.0,-9999.0,0.18919905,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,e31f8b57b62b,11.5,79.2,0.5198030136415299,0.0,-9999.0,0.140225,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,99e91fba9ec5,8.4,78.0,0.5109333260983983,0.0,-9999.0,0.1140911,2,pilot sampled controls only; not statewide detection
+Tamil Nadu,89eb5f85be45,9.9,78.80000000000001,0.5063364135961526,0.0,-9999.0,0.15045269,2,pilot sampled controls only; not statewide detection
+Tamil Nadu,b2275222f8ce,9.5,78.30000000000001,0.4981674102213397,0.0,-9999.0,0.1031501,1,pilot sampled controls only; not statewide detection
+Karnataka,a60a42ea4f1c,16.1,75.0,0.49784225300428825,0.0,-9999.0,0.08850049,1,pilot sampled controls only; not statewide detection
+Kerala,efcef05d347f,9.8,76.3,0.47929074242286535,0.0,15.0,0.24732435,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,47c18f211601,10.700000000000001,78.4,0.4754010638721929,0.0,-9999.0,0.14931169,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,5d3da91ab6c8,11.0,78.4,0.46124880140484004,0.0,-9999.0,0.10313622,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,0fad27c15a3d,8.700000000000001,77.4,0.4577705920252294,0.0,-9999.0,0.12805656,1,pilot sampled controls only; not statewide detection
+Kerala,ed596c0e4084,8.6,77.0,0.4497648475174816,0.0,-9999.0,0.14569072,2,pilot sampled controls only; not statewide detection
+Karnataka,84e50f1b324b,12.9,77.60000000000001,0.44726871588632744,0.0,-9999.0,0.14700527,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,85d1d04369c6,16.2,79.80000000000001,0.4462696873164485,0.0,-9999.0,0.16685197,1,pilot sampled controls only; not statewide detection
+Kerala,ceba6b997402,10.5,76.10000000000001,0.44559823879899263,0.0,-9999.0,0.11658146,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,4f23d9aff547,17.2,82.2,0.4425437070958586,0.0,-9999.0,0.12188047,1,pilot sampled controls only; not statewide detection
+Kerala,fc2d91eaebbd,10.600000000000001,76.2,0.4268666127777555,0.0,-9999.0,0.083098814,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,5e02d05315a5,16.1,79.5,0.4235822820902301,0.0,-9999.0,0.08464602,1,pilot sampled controls only; not statewide detection
+Karnataka,dffe1064e7f5,16.2,74.60000000000001,0.42246456895083623,0.0,-9999.0,0.16676119,1,pilot sampled controls only; not statewide detection
+Karnataka,23fc637fea2e,12.700000000000001,77.4,0.41815146999987346,0.0,-9999.0,0.08323357,1,pilot sampled controls only; not statewide detection
+Kerala,1a4fa85f992a,9.3,76.80000000000001,0.41583643432262446,0.0,-9999.0,0.17432238,2,pilot sampled controls only; not statewide detection
+Tamil Nadu,ad67f70b2d69,12.200000000000001,79.80000000000001,0.4116427721761481,0.0,-9999.0,0.1830879,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,3999cb4dfd8d,9.3,77.80000000000001,0.4110941798690818,0.0,-9999.0,0.121545896,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,63a4be08409a,10.0,79.10000000000001,0.4102793647609587,0.0,-9999.0,0.15526816,1,pilot sampled controls only; not statewide detection
+Kerala,320934b90d0d,11.5,76.0,0.4051933553562456,0.0,-9999.0,0.118091926,2,pilot sampled controls only; not statewide detection
+Tamil Nadu,caa25b4cd671,11.0,78.9,0.4043224759695665,0.0,-9999.0,0.11266275,1,pilot sampled controls only; not statewide detection
+Karnataka,b92cfd325c29,15.3,74.4,0.3895412261853025,0.0,-9999.0,0.11309164,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,cd3d629982f6,16.7,81.5,0.3859966598767608,0.0,-9999.0,0.19739702,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,386801d4ef2c,15.5,79.5,0.3783985691267508,0.0,-9999.0,0.11727548,1,pilot sampled controls only; not statewide detection
+Tamil Nadu,49b4ee4c43ec,11.5,78.5,0.3764804615187826,0.0,-9999.0,0.07659788,1,pilot sampled controls only; not statewide detection
+Kerala,fa3063671d1c,9.600000000000001,76.7,0.3749802041497887,0.0,-9999.0,0.10065825,2,pilot sampled controls only; not statewide detection
+Kerala,55bcd4d646a6,9.3,76.4,0.3746978444315922,0.0,-9999.0,0.07487912,1,pilot sampled controls only; not statewide detection
+Andhra Pradesh,66f0a3dd4a2b,16.7,82.0,0.3746584999896162,0.0,4.0,0.11988128,1,pilot sampled controls only; not statewide detection
+Kerala,e43e9d3b48b1,10.5,76.3,0.3709019949335906,0.0,-9999.0,0.13528988,1,pilot sampled controls only; not statewide detection

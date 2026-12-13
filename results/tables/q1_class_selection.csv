@@ -1,0 +1,13 @@
+candidate_class,state,positive_n,reliable_n_ge_20,target_n_ge_30
+megalithic_burial,Andhra Pradesh,4,False,False
+megalithic_burial,Karnataka,5,False,False
+megalithic_burial,Kerala,6,False,False
+megalithic_burial,Tamil Nadu,159,True,True
+prehistoric_megalithic_burial_rockcut,Andhra Pradesh,7,False,False
+prehistoric_megalithic_burial_rockcut,Karnataka,40,True,True
+prehistoric_megalithic_burial_rockcut,Kerala,30,True,True
+prehistoric_megalithic_burial_rockcut,Tamil Nadu,181,True,True
+documented_archaeological_site,Andhra Pradesh,183,True,True
+documented_archaeological_site,Karnataka,557,True,True
+documented_archaeological_site,Kerala,155,True,True
+documented_archaeological_site,Tamil Nadu,570,True,True

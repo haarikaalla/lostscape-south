@@ -1,0 +1,5 @@
+state,polygon_fragments,distinct_map_units,distinct_lithology_classes,lithology_classes,median_intersection_area_km2,min_intersection_area_km2,max_intersection_area_km2,source_id,source_scale
+Karnataka,10,10,3,igneous;metamorphic;sedimentary,10581.442702207278,181.63922408861592,60076.64864321302,154,tiny
+Andhra Pradesh,13,13,3,igneous;metamorphic;sedimentary,4159.633196885905,71.36353124564945,59938.82273528161,154,tiny
+Tamil Nadu,8,8,3,igneous;metamorphic;sedimentary,7797.1345782276985,13.496201958729166,52142.290807285965,154,tiny
+Kerala,5,5,3,igneous;metamorphic;sedimentary,3550.282753540997,170.25031417284816,28351.436292211776,154,tiny

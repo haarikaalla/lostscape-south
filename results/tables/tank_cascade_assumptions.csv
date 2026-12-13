@@ -1,0 +1,4 @@
+assumption,limitation
+D8 direction is sampled at tank centroid; downstream link is nearest lower/higher-UPA tank within 30 km and ±45 degrees,not traced channel routing
+storage proxy = JRC occurrence × local DEM depression,not physical storage volume
+sampled OSM references only,not a complete cascade inventory; age unknown

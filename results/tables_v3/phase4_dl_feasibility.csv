@@ -1,0 +1,7 @@
+component,software_available,matched_input_available,status,reason
+PyTorch,True,False,BLOCKED,No approved matched broad-site 10 m patches
+TorchGeo,False,False,BLOCKED,No approved matched broad-site 10 m patches
+TerraTorch,False,False,BLOCKED,No approved matched broad-site 10 m patches
+timm/DINOv2,False,False,BLOCKED,No approved matched broad-site 10 m patches
+segmentation_models_pytorch,False,False,BLOCKED,Centroid water references do not provide segmentation masks
+Scratch CNN/ResNet broad-task comparison,True,False,BLOCKED,"Existing 10 m patch archive contains narrow megalith positives, not the broad four-state task"

@@ -1,0 +1,44 @@
+test_family,test_set,model,test_n,positive_n,random_pr_auc,mean_pr_auc,lift_over_random,runs
+main_coarse,andhra_pradesh,hist_gradient_boosting,6822.000000,6.000000,0.000880,0.001495,1.699478,5
+main_coarse,andhra_pradesh,random_forest,6822.000000,6.000000,0.000880,0.002894,3.290142,5
+main_coarse,andhra_pradesh,regularized_logistic,6822.000000,6.000000,0.000880,0.001961,2.230063,5
+main_coarse,karnataka,hist_gradient_boosting,7975.000000,6.000000,0.000752,0.001203,1.599493,5
+main_coarse,karnataka,random_forest,7975.000000,6.000000,0.000752,0.002198,2.921387,5
+main_coarse,karnataka,regularized_logistic,7975.000000,6.000000,0.000752,0.001185,1.575356,5
+main_coarse,kerala,hist_gradient_boosting,1594.000000,8.000000,0.005019,0.016137,3.215333,5
+main_coarse,kerala,random_forest,1594.000000,8.000000,0.005019,0.010833,2.158435,5
+main_coarse,kerala,regularized_logistic,1594.000000,8.000000,0.005019,0.011515,2.294452,5
+main_coarse,tamil_nadu,hist_gradient_boosting,5341.000000,120.000000,0.022468,0.106601,4.744622,5
+main_coarse,tamil_nadu,random_forest,5341.000000,120.000000,0.022468,0.087069,3.875294,5
+main_coarse,tamil_nadu,regularized_logistic,5341.000000,120.000000,0.022468,0.030549,1.359706,5
+main_coarse,andhra_pradesh,pu_bagging_calibrated,6822.000000,6.000000,0.000880,0.002698,3.067204,5
+main_coarse,karnataka,pu_bagging_calibrated,7975.000000,6.000000,0.000752,0.001573,2.091342,5
+main_coarse,kerala,pu_bagging_calibrated,1594.000000,8.000000,0.005019,0.012659,2.522328,5
+main_coarse,tamil_nadu,pu_bagging_calibrated,5341.000000,120.000000,0.022468,0.043141,1.920152,5
+hampi_withheld,Karnataka,full_hgb,208.000000,30.000000,0.144231,0.283895,1.968339,5
+withheld_dense_clusters,Andhra Pradesh,distance_to_remaining_known,99.000000,3.000000,0.032626,0.027798,0.852009,3
+withheld_dense_clusters,Andhra Pradesh,full_hgb,99.000000,3.000000,0.032626,0.203870,6.248696,15
+withheld_dense_clusters,Andhra Pradesh,random,99.000000,3.000000,0.032626,0.074533,2.284476,300
+withheld_dense_clusters,Karnataka,distance_to_remaining_known,114.333333,14.000000,0.121963,0.077559,0.635918,3
+withheld_dense_clusters,Karnataka,full_hgb,114.333333,14.000000,0.121963,0.273438,2.241977,15
+withheld_dense_clusters,Karnataka,random,114.333333,14.000000,0.121963,0.157472,1.291144,300
+withheld_dense_clusters,Kerala,distance_to_remaining_known,80.000000,10.333333,0.128750,0.080085,0.622024,3
+withheld_dense_clusters,Kerala,full_hgb,80.000000,10.333333,0.128750,0.230810,1.792705,15
+withheld_dense_clusters,Kerala,random,80.000000,10.333333,0.128750,0.171153,1.329350,300
+withheld_dense_clusters,Tamil Nadu,distance_to_remaining_known,112.333333,54.000000,0.483304,0.425390,0.880172,3
+withheld_dense_clusters,Tamil Nadu,full_hgb,112.333333,54.000000,0.483304,0.548725,1.135363,15
+withheld_dense_clusters,Tamil Nadu,random,112.333333,54.000000,0.483304,0.508152,1.051413,300
+settlement_mound_holdout,Andhra Pradesh,distance_to_known_site,102.000000,2.000000,0.019608,0.036316,1.852105,1
+settlement_mound_holdout,Andhra Pradesh,full_hgb,102.000000,2.000000,0.019608,0.520408,26.540791,5
+settlement_mound_holdout,Andhra Pradesh,random,102.000000,2.000000,0.019608,0.065633,3.347299,100
+settlement_mound_holdout,Karnataka,distance_to_known_site,211.000000,18.000000,0.085308,0.081727,0.958020,1
+settlement_mound_holdout,Karnataka,full_hgb,211.000000,18.000000,0.085308,0.097454,1.142377,5
+settlement_mound_holdout,Karnataka,random,211.000000,18.000000,0.085308,0.108453,1.271307,100
+settlement_mound_holdout,Tamil Nadu,distance_to_known_site,207.000000,7.000000,0.033816,0.053495,1.581912,1
+settlement_mound_holdout,Tamil Nadu,full_hgb,207.000000,7.000000,0.033816,0.046817,1.384451,5
+settlement_mound_holdout,Tamil Nadu,random,207.000000,7.000000,0.033816,0.054006,1.597043,100
+landcover_transfer,10,full_hgb,6893.000000,38.000000,0.005513,0.106507,19.319828,5
+landcover_transfer,20,full_hgb,1557.000000,8.000000,0.005138,0.031003,6.033932,5
+landcover_transfer,30,full_hgb,701.000000,10.000000,0.014265,0.315008,22.082081,5
+landcover_transfer,40,full_hgb,12000.000000,72.000000,0.006000,0.158800,26.466627,5
+landcover_transfer,50,full_hgb,181.000000,10.000000,0.055249,0.672210,12.166994,5

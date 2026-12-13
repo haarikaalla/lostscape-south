@@ -1,0 +1,16 @@
+state,label,reference_source,n
+Andhra Pradesh,0,spatially sampled unlabeled,300
+Andhra Pradesh,1,ASI-Bhuvan-WLM2018,1
+Andhra Pradesh,1,OpenStreetMap,300
+Andhra Pradesh,1,Wikidata,2
+Karnataka,0,spatially sampled unlabeled,300
+Karnataka,1,ASI-Bhuvan-WLM2018,6
+Karnataka,1,OpenStreetMap,300
+Karnataka,1,Wikidata,3
+Kerala,0,spatially sampled unlabeled,300
+Kerala,1,OpenStreetMap,300
+Kerala,1,Wikidata,1
+Tamil Nadu,0,spatially sampled unlabeled,300
+Tamil Nadu,1,ASI-Bhuvan-WLM2018,3
+Tamil Nadu,1,OpenStreetMap,300
+Tamil Nadu,1,Wikidata,2

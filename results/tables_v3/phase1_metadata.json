@@ -1,0 +1,19 @@
+{
+  "inventory_sha256": "0f12898cc1f053e74e610ba7cb10eebbfef10d9ebcf424a420ae7b57fdbdfa01",
+  "seeds": [
+    11,
+    29,
+    47,
+    71,
+    101
+  ],
+  "models": [
+    "logistic_regression",
+    "random_forest",
+    "gradient_boosting",
+    "pu_bagging",
+    "cnn",
+    "nnpu"
+  ],
+  "deduplicated_positive_n": 174
+}

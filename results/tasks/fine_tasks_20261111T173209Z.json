@@ -1,0 +1,30 @@
+[
+  {
+    "kind": "patches_10m_64x64",
+    "state": "Tamil Nadu",
+    "chunk": "1/4",
+    "task_id": "CS4TZPVSD7MWWDT774PUPADN",
+    "description": "lostscape_patches_10m_tamil_nadu_part1of4"
+  },
+  {
+    "kind": "patches_10m_64x64",
+    "state": "Tamil Nadu",
+    "chunk": "2/4",
+    "task_id": "LEG6TXDGFTTLXTCRMJJD44O7",
+    "description": "lostscape_patches_10m_tamil_nadu_part2of4"
+  },
+  {
+    "kind": "patches_10m_64x64",
+    "state": "Tamil Nadu",
+    "chunk": "3/4",
+    "task_id": "4L6TOO2EOUGL4XJQOFR5NYXZ",
+    "description": "lostscape_patches_10m_tamil_nadu_part3of4"
+  },
+  {
+    "kind": "patches_10m_64x64",
+    "state": "Tamil Nadu",
+    "chunk": "4/4",
+    "task_id": "SJ4SW744OF2TYEDYWKR6RSAC",
+    "description": "lostscape_patches_10m_tamil_nadu_part4of4"
+  }
+]

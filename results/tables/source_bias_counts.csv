@@ -1,0 +1,9 @@
+state,source,positive_n,share_of_all_positives
+Tamil Nadu,ASI-Bhuvan-WLM2018,150,0.8620689655172413
+Tamil Nadu,Wikidata,6,0.034482758620689655
+Kerala,ASI-Bhuvan-WLM2018,5,0.028735632183908046
+Andhra Pradesh,ASI-Bhuvan-WLM2018,4,0.022988505747126436
+Karnataka,ASI-Bhuvan-WLM2018,4,0.022988505747126436
+Tamil Nadu,OpenStreetMap,3,0.017241379310344827
+Karnataka,OpenStreetMap,1,0.005747126436781609
+Kerala,Wikidata,1,0.005747126436781609

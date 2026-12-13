@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "patches_10m_64x64",
+    "state": "Karnataka",
+    "task_id": "OFORKNVOXEIOLWZD6EF3EIS2",
+    "description": "lostscape_patches_10m_karnataka"
+  },
+  {
+    "kind": "patches_10m_64x64",
+    "state": "Andhra Pradesh",
+    "task_id": "ONMXFPCZC6PN6APENTSZEBGV",
+    "description": "lostscape_patches_10m_andhra_pradesh"
+  },
+  {
+    "kind": "patches_10m_64x64",
+    "state": "Tamil Nadu",
+    "task_id": "OOBO57BBMJXVCZWLANZ5EM7O",
+    "description": "lostscape_patches_10m_tamil_nadu"
+  },
+  {
+    "kind": "patches_10m_64x64",
+    "state": "Kerala",
+    "task_id": "2CESFTDR53EEBOKTLUEBPYUE",
+    "description": "lostscape_patches_10m_kerala"
+  }
+]

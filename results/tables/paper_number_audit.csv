@@ -1,0 +1,4 @@
+quantity,value,aggregation
+Table 1 buffered logistic PR-AUC,0.385389596798089,"pool three held-out folds within each seed, compute PR-AUC, then average seeds"
+25-km sweep logistic PR-AUC,0.3363259557767955,unweighted mean of 15 fold-by-seed PR-AUC values
+difference,0.04906364102129346,expected from nonlinear PR-AUC and unequal fold prevalence; not different predictions

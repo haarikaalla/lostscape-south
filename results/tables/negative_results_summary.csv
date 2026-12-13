@@ -1,0 +1,7 @@
+expected_claim,observed_result,interpretation
+PU learning improves over gradient boosting,coarse mean PR-AUC PU 0.0150 versus HGB 0.0314,not supported
+fine CNN/nnPU learns transferable morphology,spatial PR-AUC CNN 0.2544; nnPU 0.2616; prevalence 0.2500,near random with wide intervals
+coarse Macrostrat geology adds predictive information,mean incremental PR-AUC -0.0006,no reliable gain; coarse geology cannot rule out local controls
+90% conformal target is attained,mean observed coverage 0.8462,target missed in the original spatial audit
+forecast improves magnitude prediction over persistence,best mean MAE 0.0131,persistence remains the magnitude baseline
+survey-effort model strongly separates documented areas,mean transfer ROC-AUC 0.5952,weak discrimination; blind spots are provisional

@@ -2,6 +2,18 @@
 
 Every numeric statement below points to a tracked file in `results/`. These are coarse pilot findings, not a manuscript and not claims of archaeological discovery.
 
+## V3 preregistered revision (current paper evidence)
+
+- Deduplication audit: the preregistered 250 m plus normalized-name-similarity rule retained all 1,465 already consolidated inventory records. The validation gap therefore did not disappear under this additional audit. Source: `tables_v3/phase1_dedup_summary.csv`.
+- Narrow benchmark: logistic-regression PR-AUC is 0.685386 under random splitting and 0.385390 under 225-km blocks plus a 25-km buffer; nearest-training-positive inflation is 0.785298. Source: `tables_v3/phase1_model_runs.csv`, `tables_v3/phase1_inflation_attribution.csv`.
+- Broad four-state evidence: 1,463 records map within 5 km to 929 unique positive cells: Andhra Pradesh 139, Karnataka 326, Kerala 126 and Tamil Nadu 338. Equal-n uses 126 per state for 100 draws. Source: `tables_v3/phase2_assignment_counts.csv`.
+- Broad equal-n benchmark: gradient boosting averages PR-AUC 0.598111 under random splitting and 0.500104 under 100-km blocks plus a 25-km buffer. Full leave-one-state-out gradient-boosting PR-AUC is 0.403514 (Andhra Pradesh), 0.381485 (Karnataka), 0.424349 (Kerala) and 0.634732 (Tamil Nadu). Source: `tables_v3/phase2_model_runs.csv`.
+- Primary matched task contrast: at 174 positives, 1:3 controls, 100 draws and 50-km blocks, logistic-regression random-minus-buffered inflation is 0.286955 for archaeology and 0.032751 for water. Only 45% of buffered archaeology draws pass the minimum-20-positives-per-fold gate, versus 100% for water. Source: `tables_v3/phase3_matched_contrast_summary.csv`.
+- Failed coarse-scale contrast: at 225 km, only 7% of archaeological draws are valid by the same gate, versus 97% for water. The archaeological magnitude is statistically unreliable and is not a headline estimate. Source: `tables_v3/phase3_matched_contrast_summary.csv`.
+- Geographic uncertainty: 2,000-replicate spatial-block bootstrap intervals are wide; seed-specific buffered logistic-regression intervals average approximately 0.095–0.675 across only 14 blocks. Source: `tables_v3/phase4_spatial_block_bootstrap_cis.csv`.
+- Blocked DL stack: matched broad-site 10-m patches and water polygon masks are absent. Prithvi-EO, DINOv2, convergence-trained broad ResNet, TorchGeo broad loaders and U-Net/SegFormer segmentation were not run or imputed. Source: `tables_v3/phase4_dl_feasibility.csv`.
+- The complete phase status, v2-to-v3 changes and automatic decision-rule outcomes are in `tables_v3/PHASE_LOG.md`.
+
 ## Supported findings
 
 - Inventory: 1,465 coordinate-supported records and 174 primary megalithic records. The primary total passes the project threshold, but Karnataka, Andhra Pradesh and Kerala fail the per-block threshold. Source: `tables/label_counts.csv`, `tables/label_gate.json`.
@@ -19,20 +31,31 @@ Every numeric statement below points to a tracked file in `results/`. These are 
 - High-value outputs are two separate portfolios: Level-1 candidates for field verification and known-site construction-pressure screening. The claims register explicitly rejects discovery and lost-city claims. Sources: `tables/high_value_candidate_portfolio.csv`, `tables/high_value_conservation_portfolio.csv`, `tables/candidate_claims_register.csv`.
 - Retrospective pseudo-discovery: the full model recovered 12 withheld dense clusters with mean PR-AUC 0.31421 versus 0.22783 for random ranking (mean difference 0.08638; paired one-sided Wilcoxon p=0.02124). Mean recall in the top 10% of area was 0.22313 versus 0.10272 for random, but p=0.07568. This supports limited dense-cluster recovery, not prospective discovery. Sources: `tables/pseudo_discovery_cluster_tests.csv`, `tables/pseudo_discovery_summary.csv`, `tables/pseudo_discovery_significance.csv`, `tables/pseudo_discovery_scope.csv`.
 - Historical context is source-backed and kept separate from inference: Hampi/Vijayanagara is a known-city validation case; Amaravati, the Chola monumental centres and the Muziris landscape are contextual references only. No candidate is assigned an empire or culture. Source: `tables/historical_context_scope.csv`; interpretation: `docs/HISTORICAL_CONTEXT.md`.
+- Geology sensitivity: the available Macrostrat layer has only 5–13 map units per state, three broad classes and median polygon intersections of 3,550–10,581 km². It produced no reliable held-out-state or within-state PR-AUC gain. The result tests a coarse global layer and does not rule out local geology. Sources: `tables/macrostrat_polygon_resolution.csv`, `tables/geology_state_transfer_summary.csv`, `tables/geology_proxy_checks.csv`, `tables/geology_increment.csv`.
+- Documentation bias: Tamil Nadu supplies 159 of 174 precise megalith records, of which 150 (94.3%) come from ASI-Bhuvan-WLM2018. State-only performance therefore reflects documentation structure and must not be interpreted as archaeological density. Source: `tables/megalith_source_bias.csv`.
+- Reality-check benchmark: all six tested models showed optimistic random-split performance. Random-minus-buffered-spatial PR-AUC inflation was 0.299996 (logistic), 0.625600 (random forest), 0.628548 (gradient boosting), 0.570196 (PU bagging), 0.394817 (CNN) and 0.003552 (nnPU, already below prevalence). Under buffered spatial evaluation, logistic regression was best at PR-AUC 0.38539 versus prevalence 0.25. Sources: `tables/reality_check_model_summary.csv`, `tables/split_inflation.csv`.
+- Aggregation audit: the Table 1 logistic PR-AUC (0.38539) pools folds within seed, whereas the 25-km sweep value (0.33633) is an unweighted mean of fold PR-AUCs. Unequal fold prevalence and PR-AUC nonlinearity account for the 0.04906 difference. Sources: `tables/paper_number_audit.csv`, `tables/paper_number_audit_fold_detail.csv`.
+- Synthetic mechanism study: 1,080 seeded landscapes and 19,440 model-design evaluations produced mean split inflation of only 0.01696-0.02435 across logistic regression, random forest, gradient boosting and PU bagging. Every real inflation value exceeded the corresponding synthetic 97.5th percentile. Range/block ratio plus road-bias strength explained only 1.67-2.76% of replicate-level variance. The simulation therefore did not reproduce the real magnitude. Sources: `tables/simulation_real_overlay.csv`, `tables/simulation_inflation_regression.csv`, `tables/simulation_summary.csv`.
+- Mechanism baselines: on real data, coordinates-only PR-AUC fell from 0.44640 under random splitting to 0.21402 under buffered blocks; nearest-training-positive PR-AUC fell from 0.95456 to 0.21556. Median test-to-training separation increased from 4.90 to 121.62 km. This demonstrates spatial memorization but does not identify its cause. Sources: `tables/real_mechanism_summary.csv`, `tables/inflation_distance_relationship.csv`.
+- Fine models: on the strict Tamil Nadu blocks, the 10-m CNN reached PR-AUC 0.25444, nnPU 0.26161 and PU bagging 0.25750 versus prevalence 0.25; these are near-random results. Fine terrain gradient boosting reached 0.20419 versus 0.19409 for coarse features. Sources: `tables/fine_model_spatial_cv_summary.csv`, `tables/fine_terrain_spatial_cv_summary.csv`.
+- Tank-reference pilot: gradient boosting discriminated 1,218 sampled mapped water references from 1,200 controls with spatial-CV precision 0.84508, recall 0.81840, F1 0.83110 and PR-AUC 0.91292. This is not independent validation and does not establish tank antiquity. Source: `tables/tank_detector_spatial_cv_summary.csv`.
+- Cascade proxy: at a 10% removal budget, connectivity-ordered removal affected 0.1972 of sampled references or their inferred downstream nodes, versus 0.1524 under 100 random removals, averaged across states. This Evidence-Level-1 result uses centroid-sampled MERIT D8 directions and is not a documented cascade or physical-capacity model. Sources: `tables/tank_cascade_robustness.csv`, `tables/tank_cascade_assumptions.csv`.
 
 ## Unsupported or failed claims
 
 - No temporal discovery holdout: zero primary labels have a defensible discovery year. Source: `tables/unavailable_experiments.csv`.
+- GSI 1:50,000 lithology remains unavailable because BHUKOSH unified download is registration-gated and the portal was inaccessible. Macrostrat is not an equivalent replacement.
 - No heritage-loss rate, validated quarry-growth estimate, protected-site gap, geology transfer, expert-review precision, field verification, or multi-layer convergence significance. Sources: `tables/heritage_loss_availability.csv`, `tables/headline_unavailable_tests.csv`, `tables/unavailable_experiments.csv`.
 - No zone has more than Evidence Level 1 because independent historical/route evidence is absent. Source: `tables/convergence_zones.csv`.
-- Fine 10-m patches, CNN, nnPU, foundation-model comparison and dashboard are not complete.
-- A separate tank model was skipped because only 18 tank records exist; burial cluster size was skipped because no reliable cluster-size labels exist.
+- Foundation-model comparison and dashboard are not complete.
+- Only 18 tank records have documented historic context. The broader water-reference model uses OSM records of unknown age and cannot be called an ancient-tank detector. Burial cluster size remains unavailable because no reliable cluster-size labels exist.
 - Pseudo-discovery tests preselect dense multi-class clusters and do not establish performance for isolated, small, buried or canopy-obscured sites.
 
 ## Manual work still required
 
 - Authenticate to USGS EarthExplorer, inspect CORONA coverage/cloud, download only suitable existing public-domain frames, georeference them and document residual error.
-- Obtain archaeologist reviews using real chips; do not use the current sheet until chips exist.
+- Complete the 330-row tank review sheet; report it only as author-labelled, single-rater, including the 30 blinded repeats.
+- Obtain archaeological field/expert review in future work; none is claimed here.
 - Field-verify candidates and record outcomes.
 - Approve and ingest a licensed protected-area polygon layer and an open lithology layer.
 - Archive a reviewed public release on Zenodo and update `CITATION.cff` with the real DOI.

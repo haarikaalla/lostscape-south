@@ -5,6 +5,7 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 work/
+colab_outputs/
 data/private/**
 !data/private/.gitkeep
 data/raw/*.json
@@ -20,4 +21,10 @@ data/processed/private/**
 *.zip
 *.gpkg
 *.parquet
+
+# Journal manuscript and compiled submission artifacts are local-only.
+# Public result tables, figures, diagrams and reproducible source code remain tracked.
+paper/
+output/pdf/
+tmp/
 

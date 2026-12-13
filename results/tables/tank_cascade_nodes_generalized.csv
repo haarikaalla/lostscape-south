@@ -1,0 +1,1219 @@
+state,tank_id,downstream_tanks,betweenness,storage_proxy,evidence_level,age_status
+Andhra Pradesh,85e3fecd1071,0,0.0,0.0,1,unknown age
+Andhra Pradesh,45f53aaf5a07,0,0.0,0.0,1,unknown age
+Andhra Pradesh,2d61812ddabe,1,2.200171613385844e-05,0.0,1,unknown age
+Andhra Pradesh,315fd42b8e46,0,0.0,0.0,1,unknown age
+Andhra Pradesh,ec8f0f0b8837,1,0.0,0.0,1,unknown age
+Andhra Pradesh,9a3b49af36ab,0,0.0,0.0,1,unknown age
+Andhra Pradesh,607c0666e7ae,3,0.0,0.0,1,unknown age
+Andhra Pradesh,d97ad41bed51,1,4.400343226771688e-05,0.0,1,unknown age
+Andhra Pradesh,5172e632d7c9,0,0.0,0.0,1,unknown age
+Andhra Pradesh,6ce85dc39a2a,0,0.0,0.0,1,unknown age
+Andhra Pradesh,831ba8a97a1c,1,1.100085806692922e-05,0.0,1,unknown age
+Andhra Pradesh,a45ed6eb5617,0,0.0,0.0648,1,unknown age
+Andhra Pradesh,73bf238f66f7,3,0.0,0.0,1,unknown age
+Andhra Pradesh,342a736740e5,0,0.0,0.018000000000000002,1,unknown age
+Andhra Pradesh,04acb32b1fce,0,0.0,0.0,1,unknown age
+Andhra Pradesh,f56eceff3028,0,0.0,0.15839999999999999,1,unknown age
+Andhra Pradesh,9333fefb2910,1,0.0,0.0,1,unknown age
+Andhra Pradesh,898683e3dc73,0,0.0,0.0,1,unknown age
+Andhra Pradesh,373f5169db6d,0,0.0,0.0,1,unknown age
+Andhra Pradesh,b3d626ba795c,1,1.100085806692922e-05,0.0,1,unknown age
+Andhra Pradesh,668adb7f044b,2,0.0,0.1408,1,unknown age
+Andhra Pradesh,608b963c63df,1,5.50042903346461e-05,0.0,1,unknown age
+Andhra Pradesh,a9143d75a751,0,0.0,0.0,1,unknown age
+Andhra Pradesh,7c135785f710,0,0.0,0.0,1,unknown age
+Andhra Pradesh,82d41731c079,0,0.0,0.0,1,unknown age
+Andhra Pradesh,a982ceb56a90,0,0.0,0.0,1,unknown age
+Andhra Pradesh,5ca6e21f8595,2,0.0,0.0,1,unknown age
+Andhra Pradesh,0f3026639bd3,1,0.0,0.0,1,unknown age
+Andhra Pradesh,c0cbccb5e727,0,0.0,0.0,1,unknown age
+Andhra Pradesh,46cfd05f4f5f,0,0.0,0.0,1,unknown age
+Andhra Pradesh,608069629073,4,0.0,1.616,1,unknown age
+Andhra Pradesh,6adcb256ae79,2,6.600514840157532e-05,0.0,1,unknown age
+Andhra Pradesh,b0fd43492301,1,4.400343226771688e-05,0.0,1,unknown age
+Andhra Pradesh,e36c38cb9da4,1,0.0,0.0,1,unknown age
+Andhra Pradesh,22c4a0d3a512,2,2.200171613385844e-05,0.0,1,unknown age
+Andhra Pradesh,f97d13a833d4,0,0.0,0.3864,1,unknown age
+Andhra Pradesh,9cc1e493596a,1,0.0,0.0,1,unknown age
+Andhra Pradesh,0e26a353b8d6,0,0.0,0.0,1,unknown age
+Andhra Pradesh,c9af321d6cfe,1,0.0,0.0,1,unknown age
+Andhra Pradesh,afa7127e8681,2,6.600514840157532e-05,0.0,1,unknown age
+Andhra Pradesh,6d262eeaef54,1,4.400343226771688e-05,0.022400000000000003,1,unknown age
+Andhra Pradesh,c33e8fdba0bf,2,0.0,0.0,1,unknown age
+Andhra Pradesh,8677b7edda2f,1,0.0,0.0704,1,unknown age
+Andhra Pradesh,febb2ef059bf,3,0.0,0.0,1,unknown age
+Andhra Pradesh,90e3d1274eda,1,2.200171613385844e-05,0.0,1,unknown age
+Andhra Pradesh,edfa90f3e36e,2,2.200171613385844e-05,0.0,1,unknown age
+Andhra Pradesh,457f43c97d2c,0,0.0,0.0,1,unknown age
+Andhra Pradesh,0532a9c97834,3,0.0,0.0,1,unknown age
+Andhra Pradesh,d7fe3fc730d8,1,0.0,0.0,1,unknown age
+Andhra Pradesh,c4c202ee362e,0,0.0,0.0,1,unknown age
+Andhra Pradesh,d8e2d4bc1d7c,1,1.100085806692922e-05,0.0,1,unknown age
+Andhra Pradesh,48cc10b3fb43,2,4.400343226771688e-05,0.0,1,unknown age
+Andhra Pradesh,d8d409c9c6c4,0,0.0,0.0,1,unknown age
+Andhra Pradesh,de8df1d55d13,0,0.0,0.9828,1,unknown age
+Andhra Pradesh,88492283799e,0,0.0,0.0,1,unknown age
+Andhra Pradesh,068bc75d51b0,0,0.0,0.0,1,unknown age
+Andhra Pradesh,0d6134e96707,1,0.0,0.1152,1,unknown age
+Andhra Pradesh,98658b2e502b,0,0.0,0.384,1,unknown age
+Andhra Pradesh,bbb63e59a6b4,2,0.0,0.0,1,unknown age
+Andhra Pradesh,b8a2f69faca6,1,6.600514840157532e-05,0.0,1,unknown age
+Andhra Pradesh,d87edef81bf9,0,0.0,0.0,1,unknown age
+Andhra Pradesh,62f8a56f3fa3,2,0.0,0.1152,1,unknown age
+Andhra Pradesh,e5097af51ffa,0,0.0,0.0,1,unknown age
+Andhra Pradesh,a84fc8801a97,0,0.0,0.0,1,unknown age
+Andhra Pradesh,89a5a48f2943,1,0.0,0.0,1,unknown age
+Andhra Pradesh,6209b0d0a6d9,0,0.0,0.0,1,unknown age
+Andhra Pradesh,f4daa0d9bdbf,0,0.0,0.0,1,unknown age
+Andhra Pradesh,10508dbb01c6,4,4.400343226771688e-05,0.0,1,unknown age
+Andhra Pradesh,53625b819e0f,0,0.0,0.0,1,unknown age
+Andhra Pradesh,7ed007d60204,2,0.0,0.0584,1,unknown age
+Andhra Pradesh,b904a3ca5736,0,0.0,0.19679999999999997,1,unknown age
+Andhra Pradesh,274fa44df008,0,0.0,0.0,1,unknown age
+Andhra Pradesh,1155dc516b49,0,0.0,0.0,1,unknown age
+Andhra Pradesh,e9e727c564cf,2,2.200171613385844e-05,0.0,1,unknown age
+Andhra Pradesh,4ff9c549b911,3,0.0,0.0088,1,unknown age
+Andhra Pradesh,4df34b63ed1d,1,0.0,0.0,1,unknown age
+Andhra Pradesh,1efa3bc83f63,0,0.0,0.0,1,unknown age
+Andhra Pradesh,8881f730ff7f,1,0.0,0.0,1,unknown age
+Andhra Pradesh,e4bf35ffd899,0,0.0,0.0,1,unknown age
+Andhra Pradesh,cc915d56e2b2,0,0.0,0.0,1,unknown age
+Andhra Pradesh,733304115213,0,0.0,0.0,1,unknown age
+Andhra Pradesh,1c1f2e3baa85,2,8.800686453543376e-05,0.0,1,unknown age
+Andhra Pradesh,de2ec34a45de,3,0.0,0.0,1,unknown age
+Andhra Pradesh,8ae8b17b00ad,0,0.0,0.0,1,unknown age
+Andhra Pradesh,5ca60036bd34,1,1.100085806692922e-05,0.0,1,unknown age
+Andhra Pradesh,4d3c0342486b,0,0.0,0.0,1,unknown age
+Andhra Pradesh,a602aa42a7ce,3,6.600514840157532e-05,0.0,1,unknown age
+Andhra Pradesh,c50a8e66b8d0,0,0.0,0.0,1,unknown age
+Andhra Pradesh,3852268ee144,0,0.0,0.26839999999999997,1,unknown age
+Andhra Pradesh,1f3cd0dc3dc0,0,0.0,0.0,1,unknown age
+Andhra Pradesh,ac184c1077fe,1,0.0,0.0,1,unknown age
+Andhra Pradesh,a14d108c4568,3,3.300257420078766e-05,0.0,1,unknown age
+Andhra Pradesh,345819652039,0,0.0,0.0,1,unknown age
+Andhra Pradesh,01cc98c83773,1,0.0,0.030800000000000004,1,unknown age
+Andhra Pradesh,98ef40933722,0,0.0,0.0,1,unknown age
+Andhra Pradesh,e3bc045ccda4,0,0.0,0.0,1,unknown age
+Andhra Pradesh,f2c60f66190d,4,0.0,0.0,1,unknown age
+Andhra Pradesh,e9d41b148e72,4,0.0,0.0,1,unknown age
+Andhra Pradesh,217b606cf1c8,2,6.600514840157532e-05,0.0,1,unknown age
+Andhra Pradesh,59ce354fd049,0,0.0,0.031200000000000002,1,unknown age
+Andhra Pradesh,6fe8d2b0b8e9,1,0.0,0.0,1,unknown age
+Andhra Pradesh,7f2f35dc2182,2,0.0,0.024,1,unknown age
+Andhra Pradesh,697aa0b16de0,0,0.0,0.0,1,unknown age
+Andhra Pradesh,58face191425,0,0.0,0.0,1,unknown age
+Andhra Pradesh,53f2d94b651e,1,2.200171613385844e-05,0.0,1,unknown age
+Andhra Pradesh,d38a1db31274,0,0.0,0.022400000000000003,1,unknown age
+Andhra Pradesh,c00acc8016e0,2,0.0,0.0,1,unknown age
+Andhra Pradesh,40c24b695c98,1,0.0,0.0576,1,unknown age
+Andhra Pradesh,9dc2cf07f974,0,0.0,0.0,1,unknown age
+Andhra Pradesh,2dd2b438e35d,3,0.0,0.0,1,unknown age
+Andhra Pradesh,46f9b745b8ae,0,0.0,0.0,1,unknown age
+Andhra Pradesh,c57bf97096e9,3,3.300257420078766e-05,0.1736,1,unknown age
+Andhra Pradesh,8755a900b478,1,2.200171613385844e-05,0.0,1,unknown age
+Andhra Pradesh,b1bb34cf7521,2,0.0,0.0,1,unknown age
+Andhra Pradesh,5e8aeb5fa3a8,1,0.0,0.0,1,unknown age
+Andhra Pradesh,1324315ad9dd,0,0.0,0.33,1,unknown age
+Andhra Pradesh,846a7f11e3c6,2,0.0,0.0,1,unknown age
+Andhra Pradesh,21f1580427dc,0,0.0,0.01,1,unknown age
+Andhra Pradesh,6e54319063c8,0,0.0,1.0064,1,unknown age
+Andhra Pradesh,2b7a12f98857,0,0.0,0.0,1,unknown age
+Andhra Pradesh,7a0b967fc594,0,0.0,0.0,1,unknown age
+Andhra Pradesh,6edbf8e4e16f,0,0.0,0.0,1,unknown age
+Andhra Pradesh,e4303d37dd07,0,0.0,0.0,1,unknown age
+Andhra Pradesh,ed7cebd78d07,0,0.0,1.904,1,unknown age
+Andhra Pradesh,6a3c054bacba,0,0.0,0.0,1,unknown age
+Andhra Pradesh,901accf5050d,0,0.0,0.0,1,unknown age
+Andhra Pradesh,75a931257aa8,0,0.0,0.0432,1,unknown age
+Andhra Pradesh,29d393f409ca,2,0.0,0.0,1,unknown age
+Andhra Pradesh,4a5cf555bca1,2,0.0,0.0,1,unknown age
+Andhra Pradesh,8a3ac7f20a8d,0,0.0,0.0,1,unknown age
+Andhra Pradesh,cfa1f90c7057,0,0.0,0.0,1,unknown age
+Andhra Pradesh,51758043b190,1,3.300257420078766e-05,0.0,1,unknown age
+Andhra Pradesh,9f7b13a25846,0,0.0,0.0,1,unknown age
+Andhra Pradesh,92a8630437c1,1,1.100085806692922e-05,0.8235999999999999,1,unknown age
+Andhra Pradesh,714fa2d26451,1,1.100085806692922e-05,0.0,1,unknown age
+Andhra Pradesh,b4e29dd2ce24,1,0.0,0.0,1,unknown age
+Andhra Pradesh,c76c47b1db5e,3,0.0,0.0,1,unknown age
+Andhra Pradesh,cf9d940e4108,3,3.300257420078766e-05,0.0,1,unknown age
+Andhra Pradesh,e58ff21f9f95,3,0.0,0.08600000000000001,1,unknown age
+Andhra Pradesh,a4257ae9ccd7,0,0.0,0.0748,1,unknown age
+Andhra Pradesh,e5cc0634c939,0,0.0,0.0,1,unknown age
+Andhra Pradesh,bb8bf9132cf4,4,0.0,0.0,1,unknown age
+Andhra Pradesh,0deef686f5a9,0,0.0,0.0384,1,unknown age
+Andhra Pradesh,6f5a58f3d02e,0,0.0,0.0,1,unknown age
+Andhra Pradesh,dc5a7390b0a0,0,0.0,0.0,1,unknown age
+Andhra Pradesh,e7e7d573db96,0,0.0,0.0,1,unknown age
+Andhra Pradesh,93f7dec55e38,1,1.100085806692922e-05,0.0,1,unknown age
+Andhra Pradesh,53db47d831dc,1,1.100085806692922e-05,0.0,1,unknown age
+Andhra Pradesh,1fabaed89d32,2,0.0,0.0,1,unknown age
+Andhra Pradesh,b4ab76641a1a,1,0.0,0.0,1,unknown age
+Andhra Pradesh,998fbd85c763,0,0.0,0.0,1,unknown age
+Andhra Pradesh,c0ad89892d59,1,0.0,0.0,1,unknown age
+Andhra Pradesh,9217f6cc4af0,0,0.0,0.0,1,unknown age
+Andhra Pradesh,ac8d36a1d6fc,0,0.0,0.0,1,unknown age
+Andhra Pradesh,6e3c620ea083,1,6.600514840157532e-05,0.0,1,unknown age
+Andhra Pradesh,15c37e74ada2,1,0.0,0.0,1,unknown age
+Andhra Pradesh,c1e76eff85c0,2,0.0,0.0,1,unknown age
+Andhra Pradesh,75aa13fe5317,0,0.0,0.0,1,unknown age
+Andhra Pradesh,099af9e93fb1,0,0.0,0.294,1,unknown age
+Andhra Pradesh,b146cfe3f296,1,0.0,0.0,1,unknown age
+Andhra Pradesh,dd9ab19fa076,0,0.0,0.0144,1,unknown age
+Andhra Pradesh,b3e1170d05eb,1,7.700600646850454e-05,0.0,1,unknown age
+Andhra Pradesh,a2d4858f41b4,2,0.0,0.0,1,unknown age
+Andhra Pradesh,e530ef962314,1,0.0,0.0,1,unknown age
+Andhra Pradesh,437712fb9d00,1,0.0,0.0572,1,unknown age
+Andhra Pradesh,cc6e0968bbac,0,0.0,0.1296,1,unknown age
+Andhra Pradesh,d76c43b43645,0,0.0,0.0,1,unknown age
+Andhra Pradesh,10bcc97f9d40,0,0.0,0.012,1,unknown age
+Andhra Pradesh,3ad5aa6ed6fb,0,0.0,0.0,1,unknown age
+Andhra Pradesh,000cd1b764de,0,0.0,0.0,1,unknown age
+Andhra Pradesh,4acb2d6916ff,0,0.0,0.0,1,unknown age
+Andhra Pradesh,dc42073343b4,1,3.300257420078766e-05,0.0,1,unknown age
+Andhra Pradesh,e1847f769662,0,0.0,0.0,1,unknown age
+Andhra Pradesh,82c15ddeb2db,1,0.0,0.0,1,unknown age
+Andhra Pradesh,754e352dfb7f,0,0.0,0.20520000000000002,1,unknown age
+Andhra Pradesh,d7c0339a4357,0,0.0,0.0,1,unknown age
+Andhra Pradesh,586b2fbd50d8,0,0.0,0.0,1,unknown age
+Andhra Pradesh,5fc7c116fb28,2,0.0,0.0,1,unknown age
+Andhra Pradesh,1da12b2cae77,2,0.0,0.0,1,unknown age
+Andhra Pradesh,c3ca063108fa,0,0.0,0.29680000000000006,1,unknown age
+Andhra Pradesh,7c32ff13424d,0,0.0,0.0,1,unknown age
+Andhra Pradesh,95f3a1f7925d,0,0.0,0.0,1,unknown age
+Andhra Pradesh,b81c11618e37,2,4.400343226771688e-05,0.0,1,unknown age
+Andhra Pradesh,ff5989e25f24,5,0.0,0.0,1,unknown age
+Andhra Pradesh,d5f1e601e1ef,0,0.0,0.0,1,unknown age
+Andhra Pradesh,faf0cd4c3d05,2,0.0,0.0,1,unknown age
+Andhra Pradesh,a5f96fe4ef44,0,0.0,0.27,1,unknown age
+Andhra Pradesh,c488b26d17a6,1,4.400343226771688e-05,0.0,1,unknown age
+Andhra Pradesh,8389dc45c7d4,1,0.0,0.0,1,unknown age
+Andhra Pradesh,94e030e9fe16,1,0.0,0.6432,1,unknown age
+Andhra Pradesh,f98b57f58015,2,2.200171613385844e-05,0.0,1,unknown age
+Andhra Pradesh,975ad7c9954d,2,0.0,0.0,1,unknown age
+Andhra Pradesh,8150c9c14a0d,2,0.0,0.0,1,unknown age
+Andhra Pradesh,64781d4ccf5f,0,0.0,1.2096000000000002,1,unknown age
+Andhra Pradesh,5d1ccf8cafb2,1,0.0,0.0,1,unknown age
+Andhra Pradesh,cefa34da32d5,0,0.0,0.0,1,unknown age
+Andhra Pradesh,9b86570f8815,1,2.200171613385844e-05,0.0,1,unknown age
+Andhra Pradesh,990efda153cf,3,6.600514840157532e-05,0.4416,1,unknown age
+Andhra Pradesh,bf0fc68ccb41,3,0.0,0.0,1,unknown age
+Andhra Pradesh,950cadad922d,2,0.0,0.0,1,unknown age
+Andhra Pradesh,fe1888c6ae4a,0,0.0,0.2912,1,unknown age
+Andhra Pradesh,56d63705f85d,1,0.0,0.0,1,unknown age
+Andhra Pradesh,90f6ea2cc54c,1,0.0,0.0,1,unknown age
+Andhra Pradesh,4438e7e43bf6,0,0.0,0.0,1,unknown age
+Andhra Pradesh,202caadab121,2,0.0,0.0,1,unknown age
+Andhra Pradesh,6c46684a1106,0,0.0,0.0,1,unknown age
+Andhra Pradesh,a5ecc6f409ee,1,0.0,0.0,1,unknown age
+Andhra Pradesh,1251555c3bc8,0,0.0,0.006,1,unknown age
+Andhra Pradesh,8ba40107162c,1,0.0,0.0,1,unknown age
+Andhra Pradesh,516ce02447cd,0,0.0,0.0,1,unknown age
+Andhra Pradesh,a1ffd3413e54,2,0.0,0.0048,1,unknown age
+Andhra Pradesh,a20621b337cd,1,0.0,0.08639999999999999,1,unknown age
+Andhra Pradesh,6ea4d068b0e4,0,0.0,0.0332,1,unknown age
+Andhra Pradesh,ff7e39ed25a0,0,0.0,0.0,1,unknown age
+Andhra Pradesh,9ebf45f90db6,0,0.0,0.4576,1,unknown age
+Andhra Pradesh,fddaacb8285a,1,2.200171613385844e-05,0.0,1,unknown age
+Andhra Pradesh,7ab8eb8b1408,2,2.200171613385844e-05,0.30600000000000005,1,unknown age
+Andhra Pradesh,39f8d2aad9db,2,0.0,0.0,1,unknown age
+Andhra Pradesh,b0f6df88056e,2,2.200171613385844e-05,0.0,1,unknown age
+Andhra Pradesh,cc414c8916e1,0,0.0,0.0,1,unknown age
+Andhra Pradesh,fe42debc6d0a,0,0.0,0.0,1,unknown age
+Andhra Pradesh,209d11d893a3,2,0.0,0.0,1,unknown age
+Andhra Pradesh,31675f36b330,0,0.0,1.248,1,unknown age
+Andhra Pradesh,9ef384ecfa2c,0,0.0,0.0,1,unknown age
+Andhra Pradesh,25b794cf2bb0,2,4.400343226771688e-05,0.0,1,unknown age
+Andhra Pradesh,d50021d3948f,3,0.0,0.0,1,unknown age
+Andhra Pradesh,34a68bfc1200,0,0.0,0.0,1,unknown age
+Andhra Pradesh,d0c517cb04ec,2,0.0,0.08320000000000001,1,unknown age
+Andhra Pradesh,ed652865c806,0,0.0,0.0,1,unknown age
+Andhra Pradesh,deada9ad9009,2,0.0,0.0,1,unknown age
+Andhra Pradesh,4a29c3a2cf20,4,0.0,0.016,1,unknown age
+Andhra Pradesh,1934cc8269f9,1,0.0,0.0,1,unknown age
+Andhra Pradesh,10374efe2220,0,0.0,0.0,1,unknown age
+Andhra Pradesh,459c69849de4,1,2.200171613385844e-05,0.0,1,unknown age
+Andhra Pradesh,7ad0645e2401,0,0.0,0.096,1,unknown age
+Andhra Pradesh,8b69cb52aba1,0,0.0,0.0,1,unknown age
+Andhra Pradesh,feba08c8e08a,1,5.50042903346461e-05,0.0,1,unknown age
+Andhra Pradesh,003237ce85bc,0,0.0,0.7296,1,unknown age
+Andhra Pradesh,534f7d534c3f,0,0.0,0.0,1,unknown age
+Andhra Pradesh,d6c91be6cc80,0,0.0,0.0,1,unknown age
+Andhra Pradesh,2037193487c9,0,0.0,0.0,1,unknown age
+Andhra Pradesh,5180726838b5,1,0.0,0.0,1,unknown age
+Andhra Pradesh,bc0a05eadf05,0,0.0,0.07560000000000001,1,unknown age
+Andhra Pradesh,c4861f9bf39c,2,0.0,0.0,1,unknown age
+Andhra Pradesh,1e5b3827f856,0,0.0,0.084,1,unknown age
+Andhra Pradesh,753252cdd6be,3,0.0,0.0,1,unknown age
+Andhra Pradesh,9e19300b6668,0,0.0,0.0,1,unknown age
+Andhra Pradesh,ed51fd2a4648,0,0.0,0.0,1,unknown age
+Andhra Pradesh,f7ad879e305a,1,0.0,0.0,1,unknown age
+Andhra Pradesh,2f7ff6a10f09,0,0.0,0.0,1,unknown age
+Andhra Pradesh,0b82dea7262f,1,0.0,0.0,1,unknown age
+Andhra Pradesh,b29e52747cf5,1,3.300257420078766e-05,0.0,1,unknown age
+Andhra Pradesh,2373093c43be,1,0.0,0.0,1,unknown age
+Andhra Pradesh,dc3cdf6b8b89,3,0.0,0.0,1,unknown age
+Andhra Pradesh,6b62b45be64b,0,0.0,0.032,1,unknown age
+Andhra Pradesh,f2b4086b6bfd,0,0.0,0.0,1,unknown age
+Andhra Pradesh,918cc2283cf8,3,0.0,0.0,1,unknown age
+Andhra Pradesh,4cc814efaeec,0,0.0,0.0,1,unknown age
+Andhra Pradesh,9e271c2c6643,1,0.0,0.0,1,unknown age
+Andhra Pradesh,7f613a843fe5,0,0.0,0.5076,1,unknown age
+Andhra Pradesh,528682a98080,0,0.0,0.044000000000000004,1,unknown age
+Andhra Pradesh,c9cb72290433,0,0.0,0.0,1,unknown age
+Andhra Pradesh,e66c47ae9ca3,2,0.0,0.0,1,unknown age
+Andhra Pradesh,a8007a14683d,0,0.0,0.0,1,unknown age
+Andhra Pradesh,58220397e4b9,3,0.0,0.0,1,unknown age
+Andhra Pradesh,a5221ebad5ef,0,0.0,0.18400000000000002,1,unknown age
+Andhra Pradesh,164e15b07889,2,2.200171613385844e-05,0.23520000000000002,1,unknown age
+Andhra Pradesh,c4cac722aea7,0,0.0,0.024,1,unknown age
+Andhra Pradesh,d4282f7c347b,0,0.0,0.0,1,unknown age
+Andhra Pradesh,404a18d3eb40,0,0.0,0.0,1,unknown age
+Andhra Pradesh,7ccd92eff01c,1,0.0,0.0,1,unknown age
+Andhra Pradesh,61f8c803da14,0,0.0,0.0,1,unknown age
+Andhra Pradesh,ad0eb2cf7ebd,1,1.100085806692922e-05,0.30800000000000005,1,unknown age
+Andhra Pradesh,8d3ea38b7d0b,0,0.0,0.2444,1,unknown age
+Andhra Pradesh,8fd9c9b4747c,0,0.0,0.24359999999999998,1,unknown age
+Andhra Pradesh,b7341bf20787,0,0.0,0.0,1,unknown age
+Andhra Pradesh,2da3eae8dae9,3,0.0,0.0,1,unknown age
+Andhra Pradesh,c1daab99053b,0,0.0,0.0,1,unknown age
+Andhra Pradesh,320a9444c875,0,0.0,0.0,1,unknown age
+Andhra Pradesh,96d3051c6fba,1,0.0,0.11279999999999998,1,unknown age
+Andhra Pradesh,69a8c02f4906,1,0.0,0.0,1,unknown age
+Andhra Pradesh,d531d75eebcd,0,0.0,0.0768,1,unknown age
+Andhra Pradesh,b66628f3eb32,4,0.0,0.0,1,unknown age
+Andhra Pradesh,e198a00bce62,0,0.0,0.0,1,unknown age
+Andhra Pradesh,7b7cf9d4f26a,2,0.0,0.0,1,unknown age
+Andhra Pradesh,482a9bdb5b16,0,0.0,0.036,1,unknown age
+Andhra Pradesh,4ec569ad5f5f,0,0.0,0.0,1,unknown age
+Andhra Pradesh,b429fb9d4adf,1,0.0,0.0,1,unknown age
+Andhra Pradesh,053381fb9791,2,0.0,0.10800000000000001,1,unknown age
+Andhra Pradesh,a37ac0d56c40,1,0.0,0.0,1,unknown age
+Andhra Pradesh,6052049b114f,1,0.0,0.0,1,unknown age
+Andhra Pradesh,bc038305c294,1,0.0,0.0336,1,unknown age
+Andhra Pradesh,c67579f6d2b8,0,0.0,0.10880000000000001,1,unknown age
+Andhra Pradesh,c0cb4086fc8b,3,3.300257420078766e-05,0.0,1,unknown age
+Andhra Pradesh,0acce6fbd3e0,0,0.0,0.2912,1,unknown age
+Andhra Pradesh,b625cc5d6a12,2,0.0,0.0,1,unknown age
+Andhra Pradesh,394cc3af5b6a,2,8.800686453543376e-05,0.0,1,unknown age
+Andhra Pradesh,5cf0bef40296,0,0.0,0.1008,1,unknown age
+Andhra Pradesh,00dd8d09bb93,1,0.0,0.0,1,unknown age
+Andhra Pradesh,54b52a30938d,0,0.0,0.0,1,unknown age
+Andhra Pradesh,ccf405fdbd56,0,0.0,0.0,1,unknown age
+Andhra Pradesh,0f28a9b00c6f,0,0.0,0.198,1,unknown age
+Andhra Pradesh,727f76bd0c2a,0,0.0,0.1176,1,unknown age
+Karnataka,bcee7f974900,0,0.0,0.0,1,unknown age
+Karnataka,64b8507f7409,0,0.0,0.0,1,unknown age
+Karnataka,867a2a36c5e3,0,0.0,1.7779999999999998,1,unknown age
+Karnataka,4e83ef3982d1,0,0.0,0.0,1,unknown age
+Karnataka,a28401ef3311,1,0.0,0.2112,1,unknown age
+Karnataka,44b50373a8d0,0,0.0,0.05039999999999999,1,unknown age
+Karnataka,5aa4108ef60b,0,0.0,0.0,1,unknown age
+Karnataka,2857f0c1cd4c,0,0.0,0.0,1,unknown age
+Karnataka,4ffab7ecbe84,0,0.0,0.336,1,unknown age
+Karnataka,bf41ac077b91,1,0.0,0.2016,1,unknown age
+Karnataka,98d146827232,0,0.0,0.0,1,unknown age
+Karnataka,c9ae5be75f28,0,0.0,0.0,1,unknown age
+Karnataka,b0afd20e0142,0,0.0,0.0,1,unknown age
+Karnataka,5d44ffc799ca,0,0.0,1.056,1,unknown age
+Karnataka,a724cb75cbfa,0,0.0,0.2048,1,unknown age
+Karnataka,635458f1cb98,1,1.0575743474766275e-05,0.18480000000000002,1,unknown age
+Karnataka,1126fc765af4,0,0.0,0.6448,1,unknown age
+Karnataka,ed5d8d9bbb95,0,0.0,0.198,1,unknown age
+Karnataka,f190ec826951,0,0.0,0.0,1,unknown age
+Karnataka,b79a9093fe49,0,0.0,0.0,1,unknown age
+Karnataka,0131c536e4bc,0,0.0,0.0,1,unknown age
+Karnataka,d8bfea85cfdd,2,0.0,0.128,1,unknown age
+Karnataka,1129085e8463,0,0.0,0.0,1,unknown age
+Karnataka,2fc2a1a50f52,0,0.0,0.025199999999999997,1,unknown age
+Karnataka,b18c9ea6424a,0,0.0,0.030800000000000004,1,unknown age
+Karnataka,1407fcb852f6,0,0.0,0.0,1,unknown age
+Karnataka,a461518189c0,0,0.0,0.0,1,unknown age
+Karnataka,1d245cbefbf4,1,0.0,0.033600000000000005,1,unknown age
+Karnataka,35c5bed1c606,0,0.0,0.0,1,unknown age
+Karnataka,1419bb350a0f,1,0.0,0.0,1,unknown age
+Karnataka,73b9628505f3,1,0.0,0.052000000000000005,1,unknown age
+Karnataka,174dee25c87b,0,0.0,0.0,1,unknown age
+Karnataka,692228f876c8,1,0.0,0.0176,1,unknown age
+Karnataka,f55a0a0cf383,0,0.0,0.504,1,unknown age
+Karnataka,66633445e2bb,0,0.0,0.512,1,unknown age
+Karnataka,6c82d87b89a2,0,0.0,0.0068000000000000005,1,unknown age
+Karnataka,709f193b2198,0,0.0,0.0,1,unknown age
+Karnataka,aa6ca85abc63,0,0.0,0.0176,1,unknown age
+Karnataka,5c1cfee9822d,0,0.0,0.0876,1,unknown age
+Karnataka,20f237985b34,0,0.0,0.0,1,unknown age
+Karnataka,c04ea4c33af3,0,0.0,0.0,1,unknown age
+Karnataka,028ebc8ae60a,1,0.0,0.038000000000000006,1,unknown age
+Karnataka,1511e3d4d348,1,0.0,0.0,1,unknown age
+Karnataka,ee3bbef3fa59,1,1.0575743474766275e-05,0.0,1,unknown age
+Karnataka,ba0d9c97340d,0,0.0,0.0,1,unknown age
+Karnataka,a4d911a36ee3,0,0.0,0.0,1,unknown age
+Karnataka,393e38b115c6,1,0.0,0.0,1,unknown age
+Karnataka,7a5f73f1779e,0,0.0,0.0,1,unknown age
+Karnataka,acbfeb1ce551,0,0.0,0.2288,1,unknown age
+Karnataka,a6ca607b5961,0,0.0,0.0,1,unknown age
+Karnataka,2dfcde1edf4d,0,0.0,0.0,1,unknown age
+Karnataka,c041a1084bcd,0,0.0,0.05039999999999999,1,unknown age
+Karnataka,71f1e12b2f5b,0,0.0,0.0,1,unknown age
+Karnataka,4e22093b7515,0,0.0,0.0,1,unknown age
+Karnataka,febfa10c5c10,0,0.0,0.0,1,unknown age
+Karnataka,b6d03b0f6124,0,0.0,0.0,1,unknown age
+Karnataka,3299daf2f3ab,0,0.0,0.26039999999999996,1,unknown age
+Karnataka,2790c1cb7713,1,0.0,0.028000000000000004,1,unknown age
+Karnataka,3d56c72af6aa,0,0.0,0.0,1,unknown age
+Karnataka,38df928a2d83,0,0.0,0.0,1,unknown age
+Karnataka,028ef03cb822,0,0.0,0.0,1,unknown age
+Karnataka,090d1d6254f8,1,0.0,0.0,1,unknown age
+Karnataka,bb9e919e1dda,0,0.0,0.0,1,unknown age
+Karnataka,fb1edb5c8d5c,0,0.0,0.8576,1,unknown age
+Karnataka,d0c9ae78b2f7,0,0.0,0.0,1,unknown age
+Karnataka,84a6a2f00409,0,0.0,0.0,1,unknown age
+Karnataka,e19af9206865,0,0.0,0.126,1,unknown age
+Karnataka,f0ebcefcb36a,1,0.0,0.17800000000000002,1,unknown age
+Karnataka,d9f11354fe9e,0,0.0,0.0,1,unknown age
+Karnataka,fce312f9149d,0,0.0,0.18480000000000002,1,unknown age
+Karnataka,b3e612a391b5,0,0.0,0.0,1,unknown age
+Karnataka,28213888bd41,0,0.0,0.054,1,unknown age
+Karnataka,73d7ed20fbed,1,0.0,0.0,1,unknown age
+Karnataka,67f911c6a41c,0,0.0,0.0,1,unknown age
+Karnataka,45816b772bb4,0,0.0,0.0,1,unknown age
+Karnataka,d79ae1defda8,0,0.0,0.0,1,unknown age
+Karnataka,066c1f59f8c9,0,0.0,0.0,1,unknown age
+Karnataka,605f256b4d0b,1,0.0,0.0,1,unknown age
+Karnataka,473ae5259f9c,0,0.0,0.16000000000000003,1,unknown age
+Karnataka,49064b951fc6,0,0.0,0.0,1,unknown age
+Karnataka,a5ea0896c906,0,0.0,0.0,1,unknown age
+Karnataka,9708927cca9b,1,0.0,0.0,1,unknown age
+Karnataka,b55fec6538d0,0,0.0,0.10920000000000002,1,unknown age
+Karnataka,3b23484acde1,0,0.0,0.0,1,unknown age
+Karnataka,9a92ce3b6f40,0,0.0,5.8016,1,unknown age
+Karnataka,154f7f4b5692,0,0.0,0.0,1,unknown age
+Karnataka,20171a9df020,0,0.0,0.0,1,unknown age
+Karnataka,ffdefb72b31b,0,0.0,0.0,1,unknown age
+Karnataka,756650c6b0a7,0,0.0,0.0,1,unknown age
+Karnataka,92c956545357,0,0.0,0.0344,1,unknown age
+Karnataka,3c7228d778d8,0,0.0,0.0,1,unknown age
+Karnataka,71ff0a948972,0,0.0,0.0,1,unknown age
+Karnataka,023ee3808b52,0,0.0,0.14759999999999998,1,unknown age
+Karnataka,dbb9443a995f,0,0.0,0.20879999999999999,1,unknown age
+Karnataka,a12ae6e649f9,1,0.0,0.06160000000000001,1,unknown age
+Karnataka,bab0be8cae6f,0,0.0,0.22319999999999998,1,unknown age
+Karnataka,360fa64f8ee7,0,0.0,0.0,1,unknown age
+Karnataka,a6805a847b0d,0,0.0,0.0,1,unknown age
+Karnataka,d335b3bbb746,0,0.0,0.0,1,unknown age
+Karnataka,0af762dab31a,0,0.0,0.544,1,unknown age
+Karnataka,6d09add3cc9e,0,0.0,0.0728,1,unknown age
+Karnataka,8ded891a8c92,1,0.0,0.0,1,unknown age
+Karnataka,4611c7405fed,0,0.0,0.0,1,unknown age
+Karnataka,b9f94a1f1fe3,0,0.0,0.0,1,unknown age
+Karnataka,431a9e39fcba,0,0.0,0.2992,1,unknown age
+Karnataka,abba1265073a,1,0.0,0.0,1,unknown age
+Karnataka,8544c12a84ad,1,0.0,0.0,1,unknown age
+Karnataka,16850c3eb33a,0,0.0,0.0,1,unknown age
+Karnataka,1fa575bfe6e3,0,0.0,0.0,1,unknown age
+Karnataka,368511d4ff6c,1,0.0,0.0,1,unknown age
+Karnataka,36caada0e9d0,0,0.0,0.0,1,unknown age
+Karnataka,cb347df9ef76,0,0.0,0.2112,1,unknown age
+Karnataka,0e7068efc155,0,0.0,0.1008,1,unknown age
+Karnataka,93401ffa6558,0,0.0,0.18,1,unknown age
+Karnataka,455eb0a7014a,0,0.0,0.0,1,unknown age
+Karnataka,18adb0a82abe,1,0.0,0.0,1,unknown age
+Karnataka,5fbd9f5a69cc,0,0.0,0.0,1,unknown age
+Karnataka,e274ef00309b,0,0.0,0.0,1,unknown age
+Karnataka,3b474ddc8b64,0,0.0,0.0624,1,unknown age
+Karnataka,b632f55a1c74,0,0.0,0.0,1,unknown age
+Karnataka,c56ebed06448,0,0.0,0.0624,1,unknown age
+Karnataka,c526f35537e8,0,0.0,0.2304,1,unknown age
+Karnataka,b6e779e62ce4,0,0.0,0.0,1,unknown age
+Karnataka,f45a5a227e9a,0,0.0,0.7103999999999999,1,unknown age
+Karnataka,a9b70db7aa02,0,0.0,0.23520000000000002,1,unknown age
+Karnataka,ca1189704590,1,0.0,0.1584,1,unknown age
+Karnataka,025282531896,1,0.0,0.0,1,unknown age
+Karnataka,7ce7cff14ad9,0,0.0,1.5168,1,unknown age
+Karnataka,f5b1c36b7b50,1,0.0,0.0,1,unknown age
+Karnataka,f72f75a1555f,0,0.0,0.11560000000000002,1,unknown age
+Karnataka,99a012a83bec,1,0.0,0.0,1,unknown age
+Karnataka,daa3fe698d44,0,0.0,0.9384,1,unknown age
+Karnataka,50f108147290,0,0.0,0.0,1,unknown age
+Karnataka,a8c29a752375,1,0.0,0.0396,1,unknown age
+Karnataka,23b363ebf03f,0,0.0,0.0,1,unknown age
+Karnataka,320ce2c6db9c,0,0.0,0.0,1,unknown age
+Karnataka,e782b4ca0ba8,0,0.0,0.0,1,unknown age
+Karnataka,a27cf92ebd33,0,0.0,0.3212,1,unknown age
+Karnataka,122c29e7b904,0,0.0,0.0,1,unknown age
+Karnataka,cffc7c2eb4bb,0,0.0,0.26839999999999997,1,unknown age
+Karnataka,cc88c4ddf1d1,1,0.0,0.0,1,unknown age
+Karnataka,4022f22e7786,0,0.0,1.2852000000000001,1,unknown age
+Karnataka,a9276a37a08c,0,0.0,1.8328,1,unknown age
+Karnataka,82673e2804b0,2,0.0,0.35,1,unknown age
+Karnataka,33f7780a66d1,0,0.0,0.328,1,unknown age
+Karnataka,4be6acbcba5d,0,0.0,0.0252,1,unknown age
+Karnataka,c137a8e2032a,0,0.0,0.0,1,unknown age
+Karnataka,72b6a0d5d5d6,0,0.0,1.2636,1,unknown age
+Karnataka,775604236c76,0,0.0,0.0,1,unknown age
+Karnataka,13eac62d2603,0,0.0,0.0,1,unknown age
+Karnataka,6a50ee626a2f,0,0.0,1.4384,1,unknown age
+Karnataka,d13753e88c8a,0,0.0,0.0,1,unknown age
+Karnataka,aa61d419a031,0,0.0,0.0,1,unknown age
+Karnataka,d6a96814bfca,0,0.0,0.1896,1,unknown age
+Karnataka,cee06744b67e,0,0.0,0.04000000000000001,1,unknown age
+Karnataka,af714176d29a,1,0.0,0.0,1,unknown age
+Karnataka,40d0c871966e,0,0.0,0.0,1,unknown age
+Karnataka,06548a70b7de,0,0.0,0.0,1,unknown age
+Karnataka,fabd81edeb06,0,0.0,0.0,1,unknown age
+Karnataka,2c875fc6bfc3,0,0.0,0.020800000000000003,1,unknown age
+Karnataka,4a672dfad258,0,0.0,0.0192,1,unknown age
+Karnataka,976f058835f0,0,0.0,0.0,1,unknown age
+Karnataka,8a272a673dae,0,0.0,0.0072,1,unknown age
+Karnataka,877cb421925c,0,0.0,0.0,1,unknown age
+Karnataka,5608b1bc20f6,0,0.0,0.0,1,unknown age
+Karnataka,0692d1c4abb4,0,0.0,0.0,1,unknown age
+Karnataka,522f8de18411,0,0.0,0.0,1,unknown age
+Karnataka,6af62641138c,0,0.0,0.0,1,unknown age
+Karnataka,4aef5b2e9b7b,2,0.0,0.0,1,unknown age
+Karnataka,4755e5d2c062,0,0.0,0.0,1,unknown age
+Karnataka,6e98f7192a44,0,0.0,0.0,1,unknown age
+Karnataka,ff98241e9856,1,0.0,0.04760000000000001,1,unknown age
+Karnataka,e7ea9054a200,0,0.0,0.4536,1,unknown age
+Karnataka,3c0885dd980d,0,0.0,0.0,1,unknown age
+Karnataka,baa4d1c0d866,0,0.0,0.10880000000000001,1,unknown age
+Karnataka,1d2542a84f31,0,0.0,0.028000000000000004,1,unknown age
+Karnataka,6c7ad7ec1ea9,1,0.0,0.0,1,unknown age
+Karnataka,569ec3f46183,0,0.0,0.0,1,unknown age
+Karnataka,b3fc05bff513,0,0.0,0.025199999999999997,1,unknown age
+Karnataka,073d92f4d440,0,0.0,0.13520000000000001,1,unknown age
+Karnataka,061f231e81af,1,0.0,0.0,1,unknown age
+Karnataka,72d4da894d8d,2,2.115148694953255e-05,0.0,1,unknown age
+Karnataka,3c847cc0e35b,0,0.0,0.1024,1,unknown age
+Karnataka,09092e815b52,1,0.0,0.0,1,unknown age
+Karnataka,2d686e563dd7,1,0.0,0.0,1,unknown age
+Karnataka,cfe10feb737f,0,0.0,0.0,1,unknown age
+Karnataka,c9082a952630,1,2.115148694953255e-05,0.0752,1,unknown age
+Karnataka,2a4e9b8bf97e,0,0.0,0.10400000000000001,1,unknown age
+Karnataka,0d8188facca6,0,0.0,0.0,1,unknown age
+Karnataka,e46953173c0d,1,1.0575743474766275e-05,0.2668,1,unknown age
+Karnataka,e7b9d8262fd4,0,0.0,0.0,1,unknown age
+Karnataka,263ae799196b,0,0.0,0.0,1,unknown age
+Karnataka,30732a53ead4,0,0.0,4.4032,1,unknown age
+Karnataka,62169cd2f8e2,0,0.0,0.0,1,unknown age
+Karnataka,0bfaccca3d3b,0,0.0,0.0,1,unknown age
+Karnataka,17580bc45f3e,0,0.0,0.0,1,unknown age
+Karnataka,ca93e243452f,0,0.0,0.0,1,unknown age
+Karnataka,cc2b8018c8a7,0,0.0,0.0184,1,unknown age
+Karnataka,1111700685fb,0,0.0,0.028000000000000004,1,unknown age
+Karnataka,b52f05004dbb,0,0.0,0.0252,1,unknown age
+Karnataka,a63a967ad369,0,0.0,0.0,1,unknown age
+Karnataka,43370fdf1869,0,0.0,0.5184,1,unknown age
+Karnataka,5607cf815bb6,0,0.0,0.0,1,unknown age
+Karnataka,ade2f3722613,0,0.0,0.0,1,unknown age
+Karnataka,464d635a95a7,0,0.0,0.0,1,unknown age
+Karnataka,104f039f8b7a,0,0.0,0.1248,1,unknown age
+Karnataka,1ba1863b0c9e,0,0.0,0.016,1,unknown age
+Karnataka,51af5bd99671,0,0.0,0.3784,1,unknown age
+Karnataka,58aefabc7919,0,0.0,0.0,1,unknown age
+Karnataka,9375ee7bc510,0,0.0,0.0,1,unknown age
+Karnataka,044ade68d25c,1,0.0,0.0,1,unknown age
+Karnataka,8c1b84e7bd16,0,0.0,0.0,1,unknown age
+Karnataka,29a0905540d6,0,0.0,0.0,1,unknown age
+Karnataka,0a0f6694a908,0,0.0,0.1976,1,unknown age
+Karnataka,915a453e56b2,0,0.0,0.0,1,unknown age
+Karnataka,dba5fd5335f6,0,0.0,0.0928,1,unknown age
+Karnataka,a0c69543554b,0,0.0,0.0,1,unknown age
+Karnataka,2beee66b67dc,0,0.0,0.0,1,unknown age
+Karnataka,9115054a73fb,2,0.0,0.0,1,unknown age
+Karnataka,ffff8590254f,0,0.0,0.0,1,unknown age
+Karnataka,42a7b4b95f77,0,0.0,0.0,1,unknown age
+Karnataka,624dbc4d3277,0,0.0,0.0,1,unknown age
+Karnataka,e30b1e79b69f,0,0.0,0.2288,1,unknown age
+Karnataka,911716bcb322,0,0.0,0.0,1,unknown age
+Karnataka,a083ccf4c515,0,0.0,0.011200000000000002,1,unknown age
+Karnataka,42e0e43f3084,0,0.0,0.1056,1,unknown age
+Karnataka,2a4477327372,0,0.0,0.0,1,unknown age
+Karnataka,605ded0cf1c5,1,0.0,0.0,1,unknown age
+Karnataka,f6ba24d25bcf,1,0.0,0.0,1,unknown age
+Karnataka,15789a6b7a8a,0,0.0,1.456,1,unknown age
+Karnataka,c6bd09a6a9e7,0,0.0,0.0,1,unknown age
+Karnataka,d530f88dcec7,0,0.0,0.0,1,unknown age
+Karnataka,553901bc84ba,1,0.0,0.0,1,unknown age
+Karnataka,d8e2625db82d,1,0.0,0.0,1,unknown age
+Karnataka,592d5192a5e1,0,0.0,0.1512,1,unknown age
+Karnataka,dc2226fab7fb,0,0.0,0.15800000000000003,1,unknown age
+Karnataka,934ea209e4b6,1,0.0,0.0,1,unknown age
+Karnataka,0553d201fd35,0,0.0,0.11,1,unknown age
+Karnataka,10ddc324344d,1,0.0,0.0,1,unknown age
+Karnataka,dc901c02277e,0,0.0,0.0,1,unknown age
+Karnataka,984adee8339e,0,0.0,0.0,1,unknown age
+Karnataka,378e666e17cd,1,0.0,0.0,1,unknown age
+Karnataka,f371197000a1,3,0.0,0.42,1,unknown age
+Karnataka,3dd457f28e4b,0,0.0,0.0,1,unknown age
+Karnataka,3daca1037c8a,1,0.0,0.0,1,unknown age
+Karnataka,8d07e0dd8ad1,1,0.0,0.0,1,unknown age
+Karnataka,e436f8b6dd5c,0,0.0,0.0,1,unknown age
+Karnataka,f6534463cbdc,0,0.0,0.0,1,unknown age
+Karnataka,b7c5957f93bd,0,0.0,0.7776000000000001,1,unknown age
+Karnataka,2e71c307f7f6,1,0.0,0.03,1,unknown age
+Karnataka,e911d2459e10,0,0.0,0.0,1,unknown age
+Karnataka,bdc6bb46aeff,0,0.0,0.0,1,unknown age
+Karnataka,0720f14caf33,0,0.0,0.0,1,unknown age
+Karnataka,a2c9f8798bc4,0,0.0,0.0,1,unknown age
+Karnataka,36a704e9f87c,0,0.0,0.078,1,unknown age
+Karnataka,65993ea8118d,1,0.0,0.0,1,unknown age
+Karnataka,ecd0795c00e9,1,1.0575743474766275e-05,0.0,1,unknown age
+Karnataka,c835b1c2de3a,0,0.0,0.32000000000000006,1,unknown age
+Karnataka,044e4b103699,0,0.0,0.0,1,unknown age
+Karnataka,754ad3085ae4,0,0.0,0.2688,1,unknown age
+Karnataka,b329af7c4056,0,0.0,0.0,1,unknown age
+Karnataka,056084fb2383,0,0.0,0.044800000000000006,1,unknown age
+Karnataka,80861ced9970,0,0.0,1.4664,1,unknown age
+Karnataka,c5f5d11ab761,0,0.0,0.1296,1,unknown age
+Karnataka,a0b4f88d96c5,1,0.0,0.0,1,unknown age
+Karnataka,f8435a4b1d9a,0,0.0,0.0,1,unknown age
+Karnataka,4fd80c3cca91,0,0.0,0.0,1,unknown age
+Karnataka,c68d4ae83e03,0,0.0,0.0192,1,unknown age
+Karnataka,368c54e39507,0,0.0,0.0,1,unknown age
+Karnataka,f27d7f79dafc,0,0.0,0.0,1,unknown age
+Karnataka,1b0cb152fe3e,0,0.0,0.0,1,unknown age
+Karnataka,91bb01fd6b60,1,0.0,0.0,1,unknown age
+Karnataka,1e40f2e629f1,0,0.0,0.0,1,unknown age
+Karnataka,b8faac5d1f05,1,0.0,0.216,1,unknown age
+Karnataka,ec8066567bf2,1,0.0,0.0,1,unknown age
+Karnataka,0848076cb559,0,0.0,0.0,1,unknown age
+Karnataka,9c3be075d938,0,0.0,0.0,1,unknown age
+Karnataka,d370f0f5a78d,0,0.0,0.3696,1,unknown age
+Karnataka,62213589f185,0,0.0,1.8432,1,unknown age
+Karnataka,103ab4a7fa8e,0,0.0,0.0,1,unknown age
+Karnataka,cf26a71cee6f,0,0.0,0.0,1,unknown age
+Karnataka,540867195c3c,0,0.0,0.0,1,unknown age
+Karnataka,18831f846f2b,0,0.0,0.0,1,unknown age
+Karnataka,e0ed423e6141,0,0.0,0.0,1,unknown age
+Karnataka,4050d094ff5b,0,0.0,0.0,1,unknown age
+Karnataka,ef311d1a0ac6,0,0.0,0.027200000000000002,1,unknown age
+Karnataka,7c4090703cd2,1,0.0,0.0,1,unknown age
+Karnataka,42221bdcead0,0,0.0,0.0,1,unknown age
+Karnataka,a0cfb18bced9,1,0.0,0.0884,1,unknown age
+Karnataka,9b6393f8ceab,0,0.0,0.45599999999999996,1,unknown age
+Karnataka,cae507122551,0,0.0,0.0,1,unknown age
+Karnataka,7410ebecee56,0,0.0,0.0,1,unknown age
+Karnataka,a9dc77e52604,0,0.0,0.008400000000000001,1,unknown age
+Karnataka,45d576451c64,0,0.0,0.0,1,unknown age
+Karnataka,b15b22f9159a,0,0.0,0.0,1,unknown age
+Karnataka,946297911f50,0,0.0,0.48600000000000004,1,unknown age
+Karnataka,c9564a0fb758,0,0.0,0.328,1,unknown age
+Karnataka,f6ecdfe8d517,0,0.0,0.0,1,unknown age
+Karnataka,7c1727035512,0,0.0,0.1536,1,unknown age
+Karnataka,0c8b8c4135cc,0,0.0,0.5456,1,unknown age
+Karnataka,54e2fb4df6b2,0,0.0,0.0,1,unknown age
+Karnataka,c8f0127391c9,2,0.0,0.0,1,unknown age
+Karnataka,7b9f04ceca9d,1,1.0575743474766275e-05,0.0,1,unknown age
+Karnataka,461c5c59dc3d,0,0.0,0.0,1,unknown age
+Karnataka,03de74e20e50,0,0.0,0.0,1,unknown age
+Karnataka,4c565a3c9ce2,0,0.0,0.0,1,unknown age
+Karnataka,874be4aa75b5,0,0.0,0.0,1,unknown age
+Karnataka,46036deba970,1,0.0,0.0,1,unknown age
+Karnataka,4d910fb49de3,0,0.0,0.0,1,unknown age
+Kerala,55bffb64db99,0,0.0,0.0,1,unknown age
+Kerala,53b31a283711,0,0.0,0.0,1,unknown age
+Kerala,769228a21682,1,0.00030100334448160534,0.0,1,unknown age
+Kerala,979b2da604ce,1,0.0,0.0,1,unknown age
+Kerala,a427e25c2acc,1,0.0,0.0,1,unknown age
+Kerala,94da965b9259,0,0.0,0.0,1,unknown age
+Kerala,f59371c09887,2,0.0,0.0,1,unknown age
+Kerala,a1e55690cea8,2,0.0,0.0,1,unknown age
+Kerala,9e8ba2142336,0,0.0,0.0,1,unknown age
+Kerala,c456b44835b6,1,1.1148272017837235e-05,0.0,1,unknown age
+Kerala,2c13922d4aef,2,0.0,0.0,1,unknown age
+Kerala,8603dd90ee8e,2,0.0,0.0,1,unknown age
+Kerala,eb5fc647c49a,0,0.0,0.0,1,unknown age
+Kerala,055a77f6b2c6,1,2.229654403567447e-05,0.0,1,unknown age
+Kerala,68c2dbeadc21,0,0.0,0.0,1,unknown age
+Kerala,3abd5569a7a8,2,0.0,0.0,1,unknown age
+Kerala,321d06410159,3,0.00030100334448160534,0.0,1,unknown age
+Kerala,a5337782d27d,0,0.0,0.0,1,unknown age
+Kerala,acd59377d380,0,0.0,0.0,1,unknown age
+Kerala,73f49b5be254,2,0.0,0.0,1,unknown age
+Kerala,ff2ef830c969,0,0.0,0.0,1,unknown age
+Kerala,25f48ce3556b,4,0.0,0.0,1,unknown age
+Kerala,279f0e2c55ae,1,1.1148272017837235e-05,0.0,1,unknown age
+Kerala,d7056fb7b5b5,0,0.0,0.0,1,unknown age
+Kerala,9173a4acf782,6,0.0,0.0,1,unknown age
+Kerala,5d741212c3df,3,0.0,0.0,1,unknown age
+Kerala,d95a3a25f001,1,0.0,0.0,1,unknown age
+Kerala,15a3aae591c4,2,0.0,0.0,1,unknown age
+Kerala,9c616e0e52f7,0,0.0,0.0,1,unknown age
+Kerala,01f18b72e652,0,0.0,0.0,1,unknown age
+Kerala,6961369cdb64,0,0.0,0.0,1,unknown age
+Kerala,6aa9e5d6fbf8,2,0.0,0.0,1,unknown age
+Kerala,2912b27818ad,2,0.0,0.0,1,unknown age
+Kerala,c9f395bb45c5,2,2.229654403567447e-05,0.0,1,unknown age
+Kerala,2a9fd30a1cc7,2,0.0,0.0,1,unknown age
+Kerala,d8e1ca8fdca3,0,0.0,0.0,1,unknown age
+Kerala,62f27bb7e1f0,3,0.0,0.0,1,unknown age
+Kerala,61b46b411ff5,6,6.688963210702341e-05,0.0,1,unknown age
+Kerala,07236444797d,0,0.0,0.0,1,unknown age
+Kerala,ed7b0d43b59c,1,0.0,0.0,1,unknown age
+Kerala,0916ed11d36d,1,1.1148272017837235e-05,0.0,1,unknown age
+Kerala,f97a49c7d234,1,1.1148272017837235e-05,0.0,1,unknown age
+Kerala,8309e1f44f2e,0,0.0,0.0,1,unknown age
+Kerala,807a3bb7de84,1,0.0,0.0,1,unknown age
+Kerala,90c556868b35,0,0.0,0.0,1,unknown age
+Kerala,49837a5c9a17,0,0.0,0.0,1,unknown age
+Kerala,dd4ba39eb4ff,2,2.229654403567447e-05,0.0,1,unknown age
+Kerala,585dd4f9f672,1,0.0,0.0,1,unknown age
+Kerala,528eef66ebf1,0,0.0,0.0,1,unknown age
+Kerala,3194faa884aa,0,0.0,0.0,1,unknown age
+Kerala,cffb14e0a4de,0,0.0,0.0,1,unknown age
+Kerala,068031bb3e59,0,0.0,0.0,1,unknown age
+Kerala,3e8b91ff6c9c,1,1.1148272017837235e-05,0.0,1,unknown age
+Kerala,efa8e60cb31e,0,0.0,0.0,1,unknown age
+Kerala,868cca0886fb,1,2.229654403567447e-05,0.0,1,unknown age
+Kerala,b321fbdd392c,1,0.0,0.0,1,unknown age
+Kerala,81785e18fb97,2,0.00026755852842809364,0.0,1,unknown age
+Kerala,5dfca9603cb8,1,0.0,0.0,1,unknown age
+Kerala,7207be1f80f3,5,0.0,0.0,1,unknown age
+Kerala,3e467eb7d485,0,0.0,0.0,1,unknown age
+Kerala,987ea454442b,2,2.229654403567447e-05,0.0,1,unknown age
+Kerala,7d0d484175e5,1,0.0,0.0,1,unknown age
+Kerala,d28ae21d5b87,1,0.0,0.0,1,unknown age
+Kerala,a3cf513b63de,0,0.0,0.0,1,unknown age
+Kerala,15d2171e0c63,0,0.0,0.0,1,unknown age
+Kerala,21ea03059a8f,2,4.459308807134894e-05,0.0,1,unknown age
+Kerala,3ccdf6e94fc3,1,0.0,0.0,1,unknown age
+Kerala,83f13bd51f6c,4,0.00026755852842809364,0.0,1,unknown age
+Kerala,3204facb5021,1,2.229654403567447e-05,0.0,1,unknown age
+Kerala,0bb4634333f2,1,1.1148272017837235e-05,0.0,1,unknown age
+Kerala,adaf3a442c09,2,0.0,0.0,1,unknown age
+Kerala,e82e7f3b35da,0,0.0,0.0,1,unknown age
+Kerala,8d5f28454388,0,0.0,0.0,1,unknown age
+Kerala,ff0e493d41bf,0,0.0,0.0,1,unknown age
+Kerala,01e0354acaff,0,0.0,0.0,1,unknown age
+Kerala,6ba492272036,0,0.0,0.0,1,unknown age
+Kerala,61456ae3d280,2,4.459308807134894e-05,0.0,1,unknown age
+Kerala,da3e46599e7e,0,0.0,0.0,1,unknown age
+Kerala,27d31333d58a,0,0.0,0.0,1,unknown age
+Kerala,bb9ce9f1fb0c,3,0.0,0.0,1,unknown age
+Kerala,4791e65044ad,1,0.0,0.0,1,unknown age
+Kerala,d664273c9973,1,0.0,0.0,1,unknown age
+Kerala,2912bb60f6f6,0,0.0,0.0,1,unknown age
+Kerala,5d438352ed13,0,0.0,0.0,1,unknown age
+Kerala,b4d7f4156bab,1,0.0,0.0,1,unknown age
+Kerala,366626bb3cca,1,0.0,0.0,1,unknown age
+Kerala,3e12e67f24a5,0,0.0,0.0,1,unknown age
+Kerala,25200d86324c,1,1.1148272017837235e-05,0.0,1,unknown age
+Kerala,776e4f2e454a,3,0.0,0.0,1,unknown age
+Kerala,6388956ff5af,2,2.229654403567447e-05,0.0,1,unknown age
+Kerala,c06289aab451,4,0.0,0.0,1,unknown age
+Kerala,8ca2b31a9733,1,0.0,0.0,1,unknown age
+Kerala,24fb6c40b13b,3,0.0,0.0,1,unknown age
+Kerala,2563c2f6fb33,0,0.0,0.0,1,unknown age
+Kerala,08510716416f,1,0.0,0.0,1,unknown age
+Kerala,d7b8e89601a8,3,0.0,0.0,1,unknown age
+Kerala,71a0380081ea,1,1.1148272017837235e-05,0.0,1,unknown age
+Kerala,ae9d0ea8855b,0,0.0,0.0,1,unknown age
+Kerala,f9e13f67faa4,4,0.0,0.0,1,unknown age
+Kerala,692fdfcbb5c0,0,0.0,0.0,1,unknown age
+Kerala,7cb76379b142,1,0.0,0.0,1,unknown age
+Kerala,c1a8d455aa43,0,0.0,0.0,1,unknown age
+Kerala,3fd4db6983ca,0,0.0,0.0,1,unknown age
+Kerala,550daf3b6c99,2,0.0,0.0,1,unknown age
+Kerala,a457c82a7795,0,0.0,0.0,1,unknown age
+Kerala,996586b02d67,0,0.0,0.0,1,unknown age
+Kerala,8307460587e2,1,0.0,0.0,1,unknown age
+Kerala,678e1a2f4f20,3,0.0,0.0,1,unknown age
+Kerala,b171a362198d,3,0.0,0.0,1,unknown age
+Kerala,09a2e5e6b85e,0,0.0,0.0,1,unknown age
+Kerala,376e31dab594,1,0.0,0.0,1,unknown age
+Kerala,dfd21d72777d,2,2.229654403567447e-05,0.0,1,unknown age
+Kerala,6d4c9fe7ce07,2,0.0,0.0,1,unknown age
+Kerala,ba8b514cefbc,0,0.0,0.0,1,unknown age
+Kerala,e28bcd3156e2,0,0.0,0.0,1,unknown age
+Kerala,b1028f29298e,1,0.0,0.0,1,unknown age
+Kerala,ca40aeee56ec,0,0.0,0.0,1,unknown age
+Kerala,0b88d9da65a6,1,0.0,0.0,1,unknown age
+Kerala,676fbad5b221,0,0.0,0.0,1,unknown age
+Kerala,e88a0c7113e6,0,0.0,0.0,1,unknown age
+Kerala,6df5d4d75d46,1,0.0,0.0,1,unknown age
+Kerala,87cc389c7f3f,0,0.0,0.0,1,unknown age
+Kerala,1165cea0ac19,0,0.0,0.0,1,unknown age
+Kerala,26c9eeab6caf,1,0.0,0.0,1,unknown age
+Kerala,f080055dfff9,0,0.0,0.0,1,unknown age
+Kerala,53c217a5f277,3,0.0,0.0,1,unknown age
+Kerala,289011b7e2eb,1,2.229654403567447e-05,0.0,1,unknown age
+Kerala,3a669aed684f,1,0.0,0.0,1,unknown age
+Kerala,d753418a15bf,0,0.0,0.0,1,unknown age
+Kerala,e7e937a0da11,3,0.0,0.0,1,unknown age
+Kerala,41fac4739777,0,0.0,0.0,1,unknown age
+Kerala,c85b51c01b13,3,0.0,0.0,1,unknown age
+Kerala,482996f12971,1,0.0,0.0,1,unknown age
+Kerala,519add5d8d9b,1,0.0,0.0,1,unknown age
+Kerala,c9f855ffefa8,0,0.0,0.0,1,unknown age
+Kerala,c1ccdf7d1afc,0,0.0,0.0,1,unknown age
+Kerala,be727631287c,0,0.0,0.0,1,unknown age
+Kerala,cb8c0aabb460,0,0.0,0.0,1,unknown age
+Kerala,0a63db117a04,0,0.0,0.0,1,unknown age
+Kerala,53d3f038eb87,0,0.0,0.0,1,unknown age
+Kerala,970eba4b03b7,0,0.0,0.0,1,unknown age
+Kerala,ed792134079e,3,0.0,0.0,1,unknown age
+Kerala,fe1f3518a675,0,0.0,0.0,1,unknown age
+Kerala,c36c6c44d5d6,0,0.0,0.0,1,unknown age
+Kerala,045da122ad0e,1,0.0,0.0,1,unknown age
+Kerala,f74887022d6e,6,0.0,0.0,1,unknown age
+Kerala,04c4eb195949,0,0.0,0.0,1,unknown age
+Kerala,99d110b034bd,2,0.0,0.0,1,unknown age
+Kerala,dfcb04e0b9b3,0,0.0,0.0,1,unknown age
+Kerala,d5e5cc09af27,1,0.0,0.0,1,unknown age
+Kerala,c4fbed3d01dc,1,0.0,0.0,1,unknown age
+Kerala,2368a1d9440d,0,0.0,0.0,1,unknown age
+Kerala,acdd43afb29e,2,0.0,0.0,1,unknown age
+Kerala,c319a2bd6744,0,0.0,0.0,1,unknown age
+Kerala,03787e57613b,2,0.0,0.0,1,unknown age
+Kerala,708115838eb7,2,0.0,0.0,1,unknown age
+Kerala,ac23858e05f5,3,0.0,0.0,1,unknown age
+Kerala,cff5a1565e1d,0,0.0,0.0,1,unknown age
+Kerala,6036bf2e58d7,0,0.0,0.0,1,unknown age
+Kerala,f73f2621124f,0,0.0,0.0,1,unknown age
+Kerala,e90d19356799,0,0.0,0.0,1,unknown age
+Kerala,1469f93ca96e,1,0.0,0.0,1,unknown age
+Kerala,10a57d8f104c,2,0.0,0.0,1,unknown age
+Kerala,adc5285aa534,2,8.918617614269788e-05,0.0,1,unknown age
+Kerala,b35a78c0e4de,1,0.0,0.0,1,unknown age
+Kerala,4d01dc746d2f,1,0.0,0.0,1,unknown age
+Kerala,ebd2e4d9564c,0,0.0,0.0,1,unknown age
+Kerala,99669325c3e5,1,1.1148272017837235e-05,0.0,1,unknown age
+Kerala,58e5fa9b96f2,0,0.0,0.0,1,unknown age
+Kerala,33554b27b67e,0,0.0,0.0,1,unknown age
+Kerala,f46b48ad1adf,1,0.0,0.0,1,unknown age
+Kerala,258fa3d5447c,0,0.0,0.0,1,unknown age
+Kerala,31cbcd5f0ecd,2,2.229654403567447e-05,0.0,1,unknown age
+Kerala,ad8176cbd620,2,0.0,0.0,1,unknown age
+Kerala,974e8593780c,1,0.0,0.0,1,unknown age
+Kerala,ad1f3ec8e850,0,0.0,0.0,1,unknown age
+Kerala,984afe9cd820,1,3.3444816053511705e-05,0.0,1,unknown age
+Kerala,d2f594fabd3a,1,0.0,0.0,1,unknown age
+Kerala,a0ec6213adb7,2,0.00011148272017837234,0.0,1,unknown age
+Kerala,d7b186e45e19,3,0.0,0.0,1,unknown age
+Kerala,bbc013d9d4bb,2,0.0,0.0,1,unknown age
+Kerala,ced9249ab383,0,0.0,0.0,1,unknown age
+Kerala,543e51dab7c9,2,0.0,0.0,1,unknown age
+Kerala,2dcdb4cf510c,0,0.0,0.0,1,unknown age
+Kerala,615a24ded9e7,0,0.0,0.0,1,unknown age
+Kerala,974be51b76b0,1,0.0,0.0,1,unknown age
+Kerala,2555592d3f36,1,0.0,0.0,1,unknown age
+Kerala,5b9895f42fbf,1,0.0,0.01,1,unknown age
+Kerala,bf7028c5779e,1,5.574136008918617e-05,0.0,1,unknown age
+Kerala,f81f3bec1aa0,0,0.0,0.0,1,unknown age
+Kerala,faf642c54f88,0,0.0,0.0,1,unknown age
+Kerala,416bfa650315,0,0.0,0.0,1,unknown age
+Kerala,11ddc0a87373,3,0.0,0.0,1,unknown age
+Kerala,929141acaa26,1,0.0,0.0,1,unknown age
+Kerala,39a17dc55a6e,0,0.0,0.0,1,unknown age
+Kerala,77c6da98cad8,1,0.0,0.0,1,unknown age
+Kerala,4c582ca5bcd6,0,0.0,0.0,1,unknown age
+Kerala,5c23a71058da,0,0.0,0.0,1,unknown age
+Kerala,afe9eb1354a1,0,0.0,0.0,1,unknown age
+Kerala,9e742addce0d,0,0.0,0.0,1,unknown age
+Kerala,2d5a935fe050,3,0.0,0.0,1,unknown age
+Kerala,caffe260d777,1,0.0,0.0,1,unknown age
+Kerala,cb173dae5255,2,0.0,0.0,1,unknown age
+Kerala,e1e7959f5b7d,1,2.229654403567447e-05,0.0,1,unknown age
+Kerala,c5babb8ba5c4,0,0.0,0.0,1,unknown age
+Kerala,5b0d94511277,1,1.1148272017837235e-05,0.0,1,unknown age
+Kerala,39ea2746c41b,0,0.0,0.0,1,unknown age
+Kerala,24e45de3616b,1,1.1148272017837235e-05,0.0,1,unknown age
+Kerala,aa321ed2f003,0,0.0,0.0,1,unknown age
+Kerala,4c54387a9ccc,1,1.1148272017837235e-05,0.0,1,unknown age
+Kerala,2e96072104dc,1,0.0,0.0,1,unknown age
+Kerala,55303f270da0,0,0.0,0.0,1,unknown age
+Kerala,8d4c60376d24,0,0.0,0.0,1,unknown age
+Kerala,17a819e6adfa,1,0.0,0.0,1,unknown age
+Kerala,5abf8a1787d3,0,0.0,0.0,1,unknown age
+Kerala,78f9fbf8aa7c,0,0.0,0.0,1,unknown age
+Kerala,c7001c0e6084,3,0.0,0.0,1,unknown age
+Kerala,e11b59815330,0,0.0,0.0,1,unknown age
+Kerala,78d9a29b3086,1,2.229654403567447e-05,0.0,1,unknown age
+Kerala,1126d9567f40,0,0.0,0.0,1,unknown age
+Kerala,903cc292d3ff,0,0.0,0.0,1,unknown age
+Kerala,c8096b847f2b,1,3.3444816053511705e-05,0.0,1,unknown age
+Kerala,37d355c46930,2,0.0,0.0,1,unknown age
+Kerala,2d70f71f2645,1,0.0,0.0,1,unknown age
+Kerala,b49addc1d59c,0,0.0,0.0,1,unknown age
+Kerala,bdefc0e67f3e,2,0.0,0.0,1,unknown age
+Kerala,78f5fedbe67d,5,0.00022296544035674468,0.0,1,unknown age
+Kerala,c62144e8b3fa,1,0.0,0.0,1,unknown age
+Kerala,abe94f42359c,1,0.0,0.0,1,unknown age
+Kerala,86ca3d196702,0,0.0,0.0,1,unknown age
+Kerala,5281206258c7,0,0.0,0.0,1,unknown age
+Kerala,586fb4d864d3,0,0.0,0.0,1,unknown age
+Kerala,b97be088db5d,2,4.459308807134894e-05,0.0,1,unknown age
+Kerala,9dc748dec8ce,1,0.0,0.0,1,unknown age
+Kerala,c658fc113552,0,0.0,0.0,1,unknown age
+Kerala,3f3c33e85abe,1,0.0,0.0,1,unknown age
+Kerala,f58bd396b4b8,2,2.229654403567447e-05,0.0,1,unknown age
+Kerala,0c5d151801c8,1,0.0,0.0,1,unknown age
+Kerala,0caa384b2246,1,5.574136008918617e-05,0.0,1,unknown age
+Kerala,65b3afa4d7b1,0,0.0,0.0,1,unknown age
+Kerala,0064cf8e6757,1,0.0,0.0,1,unknown age
+Kerala,8f329451b27c,3,0.0,0.0,1,unknown age
+Kerala,38274b695b03,3,0.0,0.0,1,unknown age
+Kerala,bd014bb0cca2,1,8.918617614269788e-05,0.0,1,unknown age
+Kerala,042fd35cb3c1,0,0.0,0.0,1,unknown age
+Kerala,10db06158105,0,0.0,0.0,1,unknown age
+Kerala,94fbd5d02e10,3,0.0,0.0,1,unknown age
+Kerala,b4e50d95ddd5,0,0.0,0.0,1,unknown age
+Kerala,307258970523,1,0.0,0.0,1,unknown age
+Kerala,987cca9ddac7,0,0.0,0.0,1,unknown age
+Kerala,407767a5d8d3,0,0.0,0.0,1,unknown age
+Kerala,5a1e4ad5a9f6,1,0.0,0.0,1,unknown age
+Kerala,7ed8c93d5d0c,0,0.0,0.0,1,unknown age
+Kerala,f259adae22d9,3,0.0,0.0,1,unknown age
+Kerala,7b8b9ec8599b,0,0.0,0.0,1,unknown age
+Kerala,ccc116a8c948,2,0.0,0.0,1,unknown age
+Kerala,f67de59ae101,7,0.0,0.0,1,unknown age
+Kerala,0b25ade6b4f3,1,0.0,0.0,1,unknown age
+Kerala,3fcb804ad12d,0,0.0,0.0,1,unknown age
+Kerala,7e3af73ec7bb,1,0.0,0.0,1,unknown age
+Kerala,ebf47c6b000b,1,0.0,0.0,1,unknown age
+Kerala,874a4e57cb52,0,0.0,0.0,1,unknown age
+Kerala,1099244fb868,1,0.0,0.0,1,unknown age
+Kerala,f473bc66547b,1,0.0,0.0,1,unknown age
+Kerala,1702b4618263,0,0.0,0.0,1,unknown age
+Kerala,286c8ba2cbea,1,0.0,0.0,1,unknown age
+Kerala,8cb65d383ff4,3,0.0,0.0,1,unknown age
+Kerala,dbb7fa86b173,1,0.0,0.0,1,unknown age
+Kerala,4b143b3ffc9c,0,0.0,0.0,1,unknown age
+Kerala,57695004ef35,1,0.0,0.0,1,unknown age
+Kerala,1262798c0592,3,0.0,0.0,1,unknown age
+Kerala,376773ad75dd,1,2.229654403567447e-05,0.0,1,unknown age
+Kerala,151f8ba188db,0,0.0,0.0,1,unknown age
+Kerala,c2b13b680880,0,0.0,0.0,1,unknown age
+Kerala,e39105062952,1,2.229654403567447e-05,0.0,1,unknown age
+Kerala,f55dbe7cfd26,2,0.0,0.0,1,unknown age
+Kerala,9723f166d8db,0,0.0,0.0,1,unknown age
+Kerala,a44007202a10,0,0.0,0.0,1,unknown age
+Kerala,b3e9ae6aea2e,0,0.0,0.0,1,unknown age
+Kerala,c401fd63e4f1,1,0.0,0.0,1,unknown age
+Kerala,409884ba08b8,0,0.0,0.0,1,unknown age
+Kerala,9d852a2a6b1e,1,0.0,0.0,1,unknown age
+Kerala,e34a20f4afc7,2,0.0,0.0,1,unknown age
+Kerala,66116cae8e97,3,6.688963210702341e-05,0.0,1,unknown age
+Kerala,8664ac201112,4,0.0,0.0,1,unknown age
+Kerala,2f57ef0372c0,2,2.229654403567447e-05,0.0,1,unknown age
+Kerala,00e8c8af0915,0,0.0,0.0,1,unknown age
+Kerala,6de4deb92258,0,0.0,0.0,1,unknown age
+Kerala,43e7d98ad3e6,0,0.0,0.0,1,unknown age
+Kerala,8847c3ea9e1a,0,0.0,0.0,1,unknown age
+Kerala,e8fc1b247ece,2,2.229654403567447e-05,0.0,1,unknown age
+Kerala,5174eaf4c58b,0,0.0,0.0,1,unknown age
+Kerala,e3e791e8e3ae,0,0.0,0.0,1,unknown age
+Kerala,41805810c3de,1,0.0,0.0,1,unknown age
+Kerala,0bdf2c84e9d4,0,0.0,0.0,1,unknown age
+Kerala,d8bd1f612db0,0,0.0,0.0,1,unknown age
+Kerala,fbf63084f119,0,0.0,0.0,1,unknown age
+Kerala,2437f66c4b9a,0,0.0,0.0,1,unknown age
+Kerala,cd5937eb63ab,0,0.0,0.0,1,unknown age
+Kerala,8b227ed41280,2,0.0,0.0,1,unknown age
+Kerala,c7c2ae94ea84,0,0.0,0.0,1,unknown age
+Tamil Nadu,38cd55fe73df,1,0.0,0.0,1,unknown age
+Tamil Nadu,8d1ae36af321,0,0.0,0.0936,1,unknown age
+Tamil Nadu,49884f03fe2e,0,0.0,0.0,1,unknown age
+Tamil Nadu,5b5b49cd9528,1,0.0,0.0,1,unknown age
+Tamil Nadu,df98579a92ce,0,0.0,0.0,1,unknown age
+Tamil Nadu,4034edb52eed,2,0.0,0.0,1,unknown age
+Tamil Nadu,d821a5f4d7ad,1,0.0,0.0,1,unknown age
+Tamil Nadu,4541f1c1fc0c,3,0.0,0.0,1,unknown age
+Tamil Nadu,e72226ee1b25,0,0.0,0.0,1,unknown age
+Tamil Nadu,ef6ecad433d2,1,2.171269758554803e-05,0.0,1,unknown age
+Tamil Nadu,b1524d37c3cc,0,0.0,0.0,1,unknown age
+Tamil Nadu,73d2c604f336,0,0.0,0.0,1,unknown age
+Tamil Nadu,17fcd76ac3bc,0,0.0,0.0064,1,unknown age
+Tamil Nadu,5c5bc3178dc7,0,0.0,0.0,1,unknown age
+Tamil Nadu,37ee423bd546,0,0.0,0.0,1,unknown age
+Tamil Nadu,5f6bc1754d1c,3,0.0,0.0,1,unknown age
+Tamil Nadu,9b19ec322a5f,1,0.0,0.0,1,unknown age
+Tamil Nadu,163b799b36ce,1,0.0,0.0,1,unknown age
+Tamil Nadu,cc402265800e,0,0.0,0.0,1,unknown age
+Tamil Nadu,9ad0e272f48d,0,0.0,0.0,1,unknown age
+Tamil Nadu,095292b526fa,0,0.0,0.0,1,unknown age
+Tamil Nadu,4b3b4fa3c7f6,0,0.0,0.0,1,unknown age
+Tamil Nadu,06c969f25bff,1,0.0,0.0,1,unknown age
+Tamil Nadu,54e9e0dd6140,0,0.0,0.0,1,unknown age
+Tamil Nadu,1082df941ccf,2,0.0,0.0,1,unknown age
+Tamil Nadu,d789fa687660,1,0.0,0.0,1,unknown age
+Tamil Nadu,9e510a02b290,2,0.0,0.0,1,unknown age
+Tamil Nadu,bb6eeb0c0d58,0,0.0,0.0,1,unknown age
+Tamil Nadu,9f64224788fc,1,0.0,0.0,1,unknown age
+Tamil Nadu,afa7c8c85a82,2,0.0,0.0,1,unknown age
+Tamil Nadu,397c102d2ce9,0,0.0,0.0,1,unknown age
+Tamil Nadu,5bfe9f4a26ae,0,0.0,0.0,1,unknown age
+Tamil Nadu,5eb64c44543d,0,0.0,0.0,1,unknown age
+Tamil Nadu,426c48fe6cb9,0,0.0,0.0,1,unknown age
+Tamil Nadu,2fa4f4fab5c1,1,0.0,0.0,1,unknown age
+Tamil Nadu,91e1647eef1f,1,1.0856348792774015e-05,0.0,1,unknown age
+Tamil Nadu,da9ca57de589,2,0.0,0.0,1,unknown age
+Tamil Nadu,77483b8248eb,0,0.0,0.0,1,unknown age
+Tamil Nadu,873912b586c1,0,0.0,0.0,1,unknown age
+Tamil Nadu,3068fdb71062,0,0.0,0.0,1,unknown age
+Tamil Nadu,bd78231b12c4,2,0.0,0.0,1,unknown age
+Tamil Nadu,8f8f1f2cd1fa,0,0.0,0.08,1,unknown age
+Tamil Nadu,faee75f400ac,0,0.0,0.0044,1,unknown age
+Tamil Nadu,abfda294815c,0,0.0,0.010799999999999999,1,unknown age
+Tamil Nadu,e4d3a673e7e4,1,1.0856348792774015e-05,0.0,1,unknown age
+Tamil Nadu,bb4b01c352e3,1,0.0,0.10079999999999999,1,unknown age
+Tamil Nadu,857132484d6f,1,3.256904637832205e-05,0.0,1,unknown age
+Tamil Nadu,33d8294e5452,1,0.0,0.08960000000000001,1,unknown age
+Tamil Nadu,6312041534e4,0,0.0,0.0,1,unknown age
+Tamil Nadu,7e53da51ae4a,1,0.0,0.0,1,unknown age
+Tamil Nadu,f045b3daa571,1,0.0,0.0,1,unknown age
+Tamil Nadu,f74960b9972b,0,0.0,0.0,1,unknown age
+Tamil Nadu,6dccc0ae8668,2,0.0,0.0,1,unknown age
+Tamil Nadu,a24754ad29c3,0,0.0,0.0,1,unknown age
+Tamil Nadu,198690275ad6,0,0.0,0.0,1,unknown age
+Tamil Nadu,431780818208,0,0.0,0.294,1,unknown age
+Tamil Nadu,1d0f42997b44,1,0.0,0.0,1,unknown age
+Tamil Nadu,9352272b186f,0,0.0,0.07600000000000001,1,unknown age
+Tamil Nadu,bcec3f09c7dd,0,0.0,0.0,1,unknown age
+Tamil Nadu,14bb8e0028ef,0,0.0,4.704,1,unknown age
+Tamil Nadu,c0b248061900,1,1.0856348792774015e-05,0.0,1,unknown age
+Tamil Nadu,85c8f851c65b,0,0.0,0.0,1,unknown age
+Tamil Nadu,bb2864207831,0,0.0,0.12240000000000001,1,unknown age
+Tamil Nadu,405e60b5419d,0,0.0,0.3852,1,unknown age
+Tamil Nadu,e49b4099d5a1,0,0.0,0.0,1,unknown age
+Tamil Nadu,1f760f0416a6,0,0.0,0.0504,1,unknown age
+Tamil Nadu,855d341bbd2e,2,0.0,0.0,1,unknown age
+Tamil Nadu,49852ece7882,2,0.0,0.0,1,unknown age
+Tamil Nadu,bd373d09e1f5,0,0.0,0.006,1,unknown age
+Tamil Nadu,ed9e43c54474,0,0.0,0.0,1,unknown age
+Tamil Nadu,94dfb05d39f1,0,0.0,1.314,1,unknown age
+Tamil Nadu,56092c60c161,0,0.0,0.0,1,unknown age
+Tamil Nadu,4f4591942302,0,0.0,0.0,1,unknown age
+Tamil Nadu,a395f8ca2894,1,2.171269758554803e-05,0.0,1,unknown age
+Tamil Nadu,a2c5a8368766,0,0.0,0.0028000000000000004,1,unknown age
+Tamil Nadu,78c60b2958c4,1,0.0,0.0,1,unknown age
+Tamil Nadu,32b62bd6c4e8,3,0.0,0.0,1,unknown age
+Tamil Nadu,3b82cb261c08,0,0.0,0.37,1,unknown age
+Tamil Nadu,6530e8f941e8,0,0.0,0.348,1,unknown age
+Tamil Nadu,70437800ae95,1,0.0,0.3264,1,unknown age
+Tamil Nadu,fbdee1db65b9,0,0.0,0.0,1,unknown age
+Tamil Nadu,eff3f4e574f3,0,0.0,0.08800000000000001,1,unknown age
+Tamil Nadu,71ed41229704,0,0.0,0.128,1,unknown age
+Tamil Nadu,7fedc66472cf,1,2.171269758554803e-05,0.0,1,unknown age
+Tamil Nadu,0fc965bd6e62,1,2.171269758554803e-05,0.0,1,unknown age
+Tamil Nadu,77829878868b,0,0.0,0.0,1,unknown age
+Tamil Nadu,8899ff9d727e,0,0.0,0.0,1,unknown age
+Tamil Nadu,bb0638af08ae,1,0.0,0.0,1,unknown age
+Tamil Nadu,a1efbc10de2b,0,0.0,0.0,1,unknown age
+Tamil Nadu,d9e290a6e331,0,0.0,0.0,1,unknown age
+Tamil Nadu,b95c42010b8a,0,0.0,0.0,1,unknown age
+Tamil Nadu,d7ba66d14ed2,1,0.0,0.0,1,unknown age
+Tamil Nadu,72f326b79c11,0,0.0,0.0,1,unknown age
+Tamil Nadu,3522ccc3fed5,1,0.0,0.0,1,unknown age
+Tamil Nadu,0a3ab53fe84d,0,0.0,0.0,1,unknown age
+Tamil Nadu,5a14dc35e096,1,1.0856348792774015e-05,0.0,1,unknown age
+Tamil Nadu,1f81317a4720,1,2.171269758554803e-05,0.09000000000000001,1,unknown age
+Tamil Nadu,62b8ca03356a,0,0.0,0.008,1,unknown age
+Tamil Nadu,272726493a73,3,0.0,0.0,1,unknown age
+Tamil Nadu,7a3e296c7d25,0,0.0,0.0,1,unknown age
+Tamil Nadu,bf99568b4ebe,0,0.0,0.0,1,unknown age
+Tamil Nadu,87f27eb1dcb9,1,0.0,0.0,1,unknown age
+Tamil Nadu,06bd0eb12a6b,0,0.0,0.0264,1,unknown age
+Tamil Nadu,c8f54a0c3721,1,0.0,0.0,1,unknown age
+Tamil Nadu,9b1ad5580680,1,0.0,0.018,1,unknown age
+Tamil Nadu,ffe02658eddf,1,1.0856348792774015e-05,0.0,1,unknown age
+Tamil Nadu,799bc3daf95c,2,0.0,0.0,1,unknown age
+Tamil Nadu,6bb085b3cf33,1,0.0,0.0,1,unknown age
+Tamil Nadu,a59ba18adf07,0,0.0,0.0,1,unknown age
+Tamil Nadu,3f61cbc112e8,0,0.0,0.0,1,unknown age
+Tamil Nadu,9c1258cfe842,0,0.0,0.0,1,unknown age
+Tamil Nadu,56be986da67b,2,0.0,0.0,1,unknown age
+Tamil Nadu,434f0d228301,0,0.0,0.0,1,unknown age
+Tamil Nadu,47bcd1796070,2,0.0,0.0,1,unknown age
+Tamil Nadu,9496626c56ca,0,0.0,0.0,1,unknown age
+Tamil Nadu,0156309a758a,0,0.0,0.0,1,unknown age
+Tamil Nadu,280a22b1726c,2,0.0,0.0992,1,unknown age
+Tamil Nadu,b7b552838994,0,0.0,0.011200000000000002,1,unknown age
+Tamil Nadu,9a761d4d891c,0,0.0,0.0,1,unknown age
+Tamil Nadu,c6eddd0aa23d,0,0.0,0.0,1,unknown age
+Tamil Nadu,fca090e0b508,1,0.0,0.0,1,unknown age
+Tamil Nadu,55555d57605e,0,0.0,0.0,1,unknown age
+Tamil Nadu,6111194a2c38,0,0.0,0.0,1,unknown age
+Tamil Nadu,5399890e947a,1,1.0856348792774015e-05,3.0912,1,unknown age
+Tamil Nadu,bc30704ea60f,0,0.0,0.0,1,unknown age
+Tamil Nadu,e1615d0d146a,1,2.171269758554803e-05,0.0,1,unknown age
+Tamil Nadu,37aa3c225589,0,0.0,0.0,1,unknown age
+Tamil Nadu,abf50f0486df,0,0.0,0.0,1,unknown age
+Tamil Nadu,acd80e3b1d30,0,0.0,0.0,1,unknown age
+Tamil Nadu,c5e9faf0b391,1,1.0856348792774015e-05,0.0,1,unknown age
+Tamil Nadu,82a4d82c2d26,2,2.171269758554803e-05,0.0,1,unknown age
+Tamil Nadu,b0b1487b97e4,0,0.0,0.0,1,unknown age
+Tamil Nadu,f33e0d8dc0be,1,3.256904637832205e-05,0.0336,1,unknown age
+Tamil Nadu,c7a7f9c82388,0,0.0,0.0,1,unknown age
+Tamil Nadu,def39f2933ee,0,0.0,0.0,1,unknown age
+Tamil Nadu,2f392f23ab84,2,2.171269758554803e-05,0.0,1,unknown age
+Tamil Nadu,aad63bc70417,1,1.0856348792774015e-05,0.0,1,unknown age
+Tamil Nadu,bce9cf0a98af,0,0.0,0.0,1,unknown age
+Tamil Nadu,b476df6ba87f,0,0.0,0.0,1,unknown age
+Tamil Nadu,2cf23ee098e9,0,0.0,0.15120000000000003,1,unknown age
+Tamil Nadu,e4bf3faf13e7,0,0.0,0.0,1,unknown age
+Tamil Nadu,3d1233004f36,2,0.0,0.0,1,unknown age
+Tamil Nadu,0ef94c47b495,0,0.0,0.0,1,unknown age
+Tamil Nadu,377fc474d4cc,2,0.0,0.0,1,unknown age
+Tamil Nadu,520950b9b6cf,0,0.0,0.0,1,unknown age
+Tamil Nadu,3f54b24b9c81,1,0.0,0.0,1,unknown age
+Tamil Nadu,c3debb04e429,0,0.0,0.0,1,unknown age
+Tamil Nadu,64bdc065d257,0,0.0,0.27040000000000003,1,unknown age
+Tamil Nadu,0562dd7e21c3,2,0.0,0.0,1,unknown age
+Tamil Nadu,f868b9e68fdd,0,0.0,0.0,1,unknown age
+Tamil Nadu,d2fc8f50c307,0,0.0,0.0,1,unknown age
+Tamil Nadu,c43021aa955c,0,0.0,0.10800000000000001,1,unknown age
+Tamil Nadu,6b00de0403db,0,0.0,0.036000000000000004,1,unknown age
+Tamil Nadu,12de90936d5a,0,0.0,0.0,1,unknown age
+Tamil Nadu,f639c0e34885,0,0.0,0.0,1,unknown age
+Tamil Nadu,2a112cff197e,0,0.0,0.0,1,unknown age
+Tamil Nadu,8268bd800066,1,0.0,0.0188,1,unknown age
+Tamil Nadu,b7d8e455b5e9,2,0.0,0.0,1,unknown age
+Tamil Nadu,5a49dea63835,0,0.0,0.1104,1,unknown age
+Tamil Nadu,5b2d68f536d7,0,0.0,0.0,1,unknown age
+Tamil Nadu,8ace377b52f1,0,0.0,0.0,1,unknown age
+Tamil Nadu,6a05f2e38f3b,1,0.0,0.0,1,unknown age
+Tamil Nadu,4050e23a58c5,1,1.0856348792774015e-05,2.8699999999999997,1,unknown age
+Tamil Nadu,a1b8d0b64187,2,0.0,0.0,1,unknown age
+Tamil Nadu,a6419d3ee4d9,1,0.0,0.0,1,unknown age
+Tamil Nadu,b78c68673796,0,0.0,0.0068000000000000005,1,unknown age
+Tamil Nadu,0543964657e2,0,0.0,0.0,1,unknown age
+Tamil Nadu,a8bd7dfea94e,0,0.0,0.0,1,unknown age
+Tamil Nadu,f326d899b1db,3,0.0,0.0,1,unknown age
+Tamil Nadu,0d5c4ca70f33,2,0.0,0.0288,1,unknown age
+Tamil Nadu,95563690bc5b,1,0.0,0.0,1,unknown age
+Tamil Nadu,994f02f87f5f,1,0.0,0.0,1,unknown age
+Tamil Nadu,f17073a89268,3,0.0,0.0,1,unknown age
+Tamil Nadu,87a706a4ff0b,1,0.0,0.0,1,unknown age
+Tamil Nadu,702b64fb9378,0,0.0,0.0,1,unknown age
+Tamil Nadu,48b9b8a8e364,0,0.0,0.024,1,unknown age
+Tamil Nadu,e6a823aaa012,0,0.0,0.0,1,unknown age
+Tamil Nadu,c2fceefad4e7,1,0.0,0.0,1,unknown age
+Tamil Nadu,5d37b1bebbed,0,0.0,0.0624,1,unknown age
+Tamil Nadu,a5d2c414f6b4,1,1.0856348792774015e-05,0.0,1,unknown age
+Tamil Nadu,ad5b44f6237f,0,0.0,0.0288,1,unknown age
+Tamil Nadu,f2fa47378b7d,0,0.0,0.0,1,unknown age
+Tamil Nadu,23d9c4823be3,0,0.0,0.0,1,unknown age
+Tamil Nadu,bae7192575f8,0,0.0,0.0288,1,unknown age
+Tamil Nadu,e8d58c6cf374,1,0.0,0.0,1,unknown age
+Tamil Nadu,173af3b5a217,0,0.0,0.0,1,unknown age
+Tamil Nadu,ebf160274559,0,0.0,0.11960000000000001,1,unknown age
+Tamil Nadu,e3704b484e37,0,0.0,0.0,1,unknown age
+Tamil Nadu,fcc624a7f287,2,0.0,0.1632,1,unknown age
+Tamil Nadu,f5a8334b2100,4,0.0,0.0,1,unknown age
+Tamil Nadu,15835dd6de68,0,0.0,0.1452,1,unknown age
+Tamil Nadu,5fb6fbdfde56,0,0.0,0.028000000000000004,1,unknown age
+Tamil Nadu,a14965e71e29,0,0.0,0.0,1,unknown age
+Tamil Nadu,47455a3d1c24,0,0.0,0.0,1,unknown age
+Tamil Nadu,35c70c9b2bb2,0,0.0,0.0396,1,unknown age
+Tamil Nadu,d2e3b1cae87c,0,0.0,0.0,1,unknown age
+Tamil Nadu,21d40b6d2e6f,2,0.0,0.0,1,unknown age
+Tamil Nadu,a5b6d807659f,1,1.0856348792774015e-05,0.0,1,unknown age
+Tamil Nadu,5e028c42af4d,0,0.0,0.0,1,unknown age
+Tamil Nadu,7b4c84510eb3,1,0.0,0.0912,1,unknown age
+Tamil Nadu,58569540a90d,0,0.0,0.0,1,unknown age
+Tamil Nadu,5799f30e509a,2,0.0,0.043199999999999995,1,unknown age
+Tamil Nadu,6b086bc0a575,3,0.0,0.0,1,unknown age
+Tamil Nadu,d9dd8415546b,0,0.0,0.0,1,unknown age
+Tamil Nadu,ffc8b7bbacfe,0,0.0,0.0,1,unknown age
+Tamil Nadu,c4c7aae32ea8,0,0.0,0.0,1,unknown age
+Tamil Nadu,511bb0d748ac,0,0.0,0.0,1,unknown age
+Tamil Nadu,cd9531b64a07,1,0.0,0.0,1,unknown age
+Tamil Nadu,54e96cb2c355,1,0.0,0.01,1,unknown age
+Tamil Nadu,44d73187fa26,0,0.0,0.1596,1,unknown age
+Tamil Nadu,74a51021868d,0,0.0,0.0,1,unknown age
+Tamil Nadu,4d25324f1a56,1,1.0856348792774015e-05,0.0,1,unknown age
+Tamil Nadu,e2a885f7000c,1,4.342539517109606e-05,0.0,1,unknown age
+Tamil Nadu,b3fc83f713ff,1,1.0856348792774015e-05,0.0072,1,unknown age
+Tamil Nadu,4dbbbbfcdfc2,1,0.0,0.0,1,unknown age
+Tamil Nadu,0f0f20a3a326,0,0.0,0.0,1,unknown age
+Tamil Nadu,4924ef0df222,0,0.0,0.011200000000000002,1,unknown age
+Tamil Nadu,a949ef260bbb,1,0.0,0.0,1,unknown age
+Tamil Nadu,8c5549c4ad2e,0,0.0,0.0,1,unknown age
+Tamil Nadu,19874bb7e367,2,0.0,0.0,1,unknown age
+Tamil Nadu,744f9ce85f70,1,1.0856348792774015e-05,0.0,1,unknown age
+Tamil Nadu,93c85e894c7a,1,2.171269758554803e-05,0.0,1,unknown age
+Tamil Nadu,32cd6be416a0,1,0.0,0.0,1,unknown age
+Tamil Nadu,766faee5e88b,2,2.171269758554803e-05,0.0,1,unknown age
+Tamil Nadu,e744730f7a23,0,0.0,0.0,1,unknown age
+Tamil Nadu,29dfe1611587,0,0.0,0.0,1,unknown age
+Tamil Nadu,7608565a31d6,2,0.0,0.0,1,unknown age
+Tamil Nadu,4b7dc482042c,0,0.0,0.0,1,unknown age
+Tamil Nadu,b652e5ff4c4d,1,0.0,0.0,1,unknown age
+Tamil Nadu,3a5790177836,2,0.0,0.0,1,unknown age
+Tamil Nadu,e494e2abbd27,1,1.0856348792774015e-05,0.0,1,unknown age
+Tamil Nadu,804838e66549,1,0.0,0.0,1,unknown age
+Tamil Nadu,e536970a5eae,1,0.0,0.0,1,unknown age
+Tamil Nadu,51dab106805c,0,0.0,0.0,1,unknown age
+Tamil Nadu,0ee55236f86d,1,0.0,0.0,1,unknown age
+Tamil Nadu,a7124a6283cd,0,0.0,0.0,1,unknown age
+Tamil Nadu,7b389323a5ce,0,0.0,0.0,1,unknown age
+Tamil Nadu,7daf64f5bd35,1,0.0,0.0,1,unknown age
+Tamil Nadu,836377c6b0f0,0,0.0,0.0,1,unknown age
+Tamil Nadu,4888c723b9b1,0,0.0,0.0,1,unknown age
+Tamil Nadu,ffd46dec5410,0,0.0,0.0,1,unknown age
+Tamil Nadu,90486bec07e5,0,0.0,0.0,1,unknown age
+Tamil Nadu,810d74e40335,2,2.171269758554803e-05,0.0,1,unknown age
+Tamil Nadu,97fbc5dd0dd7,0,0.0,0.0,1,unknown age
+Tamil Nadu,f8acc96dafd6,0,0.0,0.0,1,unknown age
+Tamil Nadu,b59c10c752b6,1,6.51380927566441e-05,0.1856,1,unknown age
+Tamil Nadu,9b8fb647e292,0,0.0,0.132,1,unknown age
+Tamil Nadu,3db1ed8c5010,0,0.0,0.0,1,unknown age
+Tamil Nadu,65d8083a5ca7,1,0.0,0.20720000000000002,1,unknown age
+Tamil Nadu,d472bacb9964,0,0.0,0.0,1,unknown age
+Tamil Nadu,71d79a9e0d4a,0,0.0,0.11399999999999999,1,unknown age
+Tamil Nadu,3a0bc46d8434,0,0.0,0.0,1,unknown age
+Tamil Nadu,0f5f37bbb781,0,0.0,0.0,1,unknown age
+Tamil Nadu,a9847f46ea1a,3,3.256904637832205e-05,0.0,1,unknown age
+Tamil Nadu,1659362e7a37,2,0.0,0.0312,1,unknown age
+Tamil Nadu,b32c43ab9094,0,0.0,0.0,1,unknown age
+Tamil Nadu,ee3413fe67ab,0,0.0,0.0036,1,unknown age
+Tamil Nadu,c603fe81cb56,1,0.0,0.0,1,unknown age
+Tamil Nadu,edca3bfe7853,1,0.0,0.0,1,unknown age
+Tamil Nadu,d00752c81f46,0,0.0,0.018,1,unknown age
+Tamil Nadu,4e3f794cf753,0,0.0,0.0,1,unknown age
+Tamil Nadu,af5b2a29e24d,1,0.0,0.0,1,unknown age
+Tamil Nadu,84b4b834bdd5,0,0.0,0.0,1,unknown age
+Tamil Nadu,335244abd8f5,0,0.0,0.0,1,unknown age
+Tamil Nadu,5521febaaf25,0,0.0,0.0,1,unknown age
+Tamil Nadu,78577fb26ad7,0,0.0,0.3952,1,unknown age
+Tamil Nadu,ac903f7c75e6,0,0.0,0.0,1,unknown age
+Tamil Nadu,e8aaeb503553,2,0.0,0.0,1,unknown age
+Tamil Nadu,affb15492fca,0,0.0,0.0,1,unknown age
+Tamil Nadu,fde45a1f5cf6,0,0.0,0.09,1,unknown age
+Tamil Nadu,f51b468ea0a2,2,6.51380927566441e-05,0.0,1,unknown age
+Tamil Nadu,82625842a76d,2,0.0,0.0,1,unknown age
+Tamil Nadu,f44884b5bfcd,1,0.0,0.0,1,unknown age
+Tamil Nadu,07876ac211b5,2,0.0,0.0,1,unknown age
+Tamil Nadu,53b21a885108,1,0.0,0.0,1,unknown age
+Tamil Nadu,81ef772b0de6,1,0.0,0.0,1,unknown age
+Tamil Nadu,41c93e9a5d13,0,0.0,0.0,1,unknown age
+Tamil Nadu,d75b4240b2b9,0,0.0,0.0,1,unknown age
+Tamil Nadu,bcec13207c3d,0,0.0,0.0,1,unknown age
+Tamil Nadu,d6f6e2110895,1,0.0,0.0,1,unknown age
+Tamil Nadu,f499e9ecd2db,2,4.342539517109606e-05,0.0,1,unknown age
+Tamil Nadu,bd5675459428,0,0.0,0.0,1,unknown age
+Tamil Nadu,8549ed1bdfe0,1,0.0,0.0,1,unknown age
+Tamil Nadu,8e316f852931,2,0.0,0.0,1,unknown age
+Tamil Nadu,6738b21940bf,0,0.0,0.0,1,unknown age
+Tamil Nadu,9c2062290d24,1,0.0,0.0,1,unknown age
+Tamil Nadu,c9f622bcff16,0,0.0,0.0,1,unknown age
+Tamil Nadu,ceccb020d4b2,0,0.0,0.2,1,unknown age
+Tamil Nadu,c193fd40a600,0,0.0,0.0,1,unknown age
+Tamil Nadu,c9079f554910,0,0.0,0.006,1,unknown age
+Tamil Nadu,cdd8b19d2503,0,0.0,0.0,1,unknown age
+Tamil Nadu,0ac117e85c44,0,0.0,0.0,1,unknown age
+Tamil Nadu,b97cbb5c7a11,1,1.0856348792774015e-05,0.0,1,unknown age
+Tamil Nadu,e2ea3541c2c6,0,0.0,0.0048,1,unknown age
+Tamil Nadu,44332a3717fa,0,0.0,0.0,1,unknown age
+Tamil Nadu,f784c156e9bd,2,0.0,0.1232,1,unknown age
+Tamil Nadu,59f1641a26b9,0,0.0,0.0,1,unknown age
+Tamil Nadu,0b103ab388b5,0,0.0,0.0,1,unknown age
+Tamil Nadu,9eb4cf93126a,0,0.0,0.033600000000000005,1,unknown age
+Tamil Nadu,2728ea0a9b3f,0,0.0,0.07,1,unknown age
+Tamil Nadu,77bea9e16c52,0,0.0,0.0,1,unknown age
+Tamil Nadu,6967be9b07b2,0,0.0,0.0,1,unknown age
+Tamil Nadu,0aaa6132788b,0,0.0,0.0,1,unknown age
+Tamil Nadu,8b747ac6f6d0,0,0.0,0.0,1,unknown age
+Tamil Nadu,85a5d2596319,0,0.0,0.0,1,unknown age

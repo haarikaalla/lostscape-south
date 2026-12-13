@@ -122,3 +122,106 @@
 - Added a research-readiness audit distinguishing completed spatial/PU/backtesting evidence from required fine-patch, expert-review, prospective-field, quarry, protection, geology and historical-convergence validation.
 - Rejected source-free “lost empire” claims. No candidate has archaeological identity, chronology or cultural affiliation without independent verification.
 
+## 2026-11-11 — Course-correction Step 0 gap audit
+
+- Audited the original fine-scale, geology, Lost Settlements, convergence, survey-efficiency, temporal, historical, review and protection requirements against tracked evidence.
+- Added a reproducible prevalence and PR-AUC lift table covering the current main state, Hampi, dense-cluster, settlement-mound and land-cover tests.
+- Confirmed that the twelve-cluster experiment has a deliberately enriched base rate and cannot be compared directly with statewide PR-AUC without prevalence or lift.
+- No geology, CORONA, historical-map or protected-area download was initiated; their approval gates remain active.
+
+## 2026-11-11 — Macrostrat geology sensitivity complete
+
+- Acquired the approved Macrostrat CC BY 4.0 vector tiles privately and recorded API, source, checksum and licence metadata. GSI BHUKOSH remained registration-gated and inaccessible, so no GSI layer was used.
+- Found only 5–13 distinct map units and three broad lithology classes per state; median mapped-unit intersections span 3,550–10,581 km².
+- Completed with/without-geology state transfer for megalith-only and all-site labels, five seeds and 1,000-iteration stratified bootstrap intervals.
+- Completed state-only, geology-only, state-plus-geology, full remote-sensing and combined proxy checks plus within-state block comparisons.
+- No reliable incremental geology gain was observed. This does not rule out local geological controls because Macrostrat is too coarse.
+- Confirmed severe source concentration: 150 of Tamil Nadu's 159 precise megalith records are from ASI-Bhuvan-WLM2018.
+
+## 2026-11-12 — Fine-scale terrain, patch, PU, conformal and accessibility experiments
+
+- Completed 30-m terrain extraction and 10-m, 64×64 Sentinel-2/Sentinel-1 patch parsing for 696 private samples with a 3:1 unlabeled ratio and fixed spatial blocks.
+- Under strict Tamil Nadu spatial blocking, the CNN achieved PR-AUC 0.25444 and nnPU 0.26161 against prevalence 0.25; both intervals were wide and neither demonstrates robust spatial generalization.
+- Fine PU bagging achieved PR-AUC 0.25750. Block-wise conformal coverage was 0.94457 for PU bagging but required mean set size 1.80352; nnPU coverage was 0.79118 against nominal 0.90.
+- Built a private blinded 60-chip expert-review package with top-ranked, middle/low rank and known-site controls. No reviewer labels or results were simulated.
+- Added OSM major-road and named-settlement proximity baselines from 1,692,986 road vertices and 84,215 settlement points. Raw locations remain private; public tables contain aggregate efficiency and spatial-block bootstrap intervals.
+- All 11 repository tests passed. Private patches, accessibility coordinates, reviewer keys and exact locations remain ignored by git.
+
+## 2026-11-12 — Part A reality-check benchmark complete
+
+- Ran six model families under random-point, 225-km spatial-block, 25-km-buffered spatial-block, leave-one-state-out and leave-one-cluster-out designs with five seeds and identical samples.
+- Random-minus-buffered-spatial PR-AUC inflation ranged from 0.3000 to 0.6285 for the five models that learned under random splitting; nnPU remained below prevalence in both designs.
+- Removing the 25-km buffer increased spatial PR-AUC by 0.0077–0.0404, demonstrating residual local optimism without a buffer.
+- Added prevalence, random PR-AUC, lift, bootstrap intervals and fewer-than-20-positive reliability rules to the unified table.
+- Quantified source bias: Tamil Nadu supplies 159/174 positive labels and ASI-Bhuvan supplies 163/174. OSM and Wikidata source holdouts are statistically unreliable due to four and seven positives.
+- Added the requested negative-results table and five journal-ready figures in PNG, PDF and SVG.
+
+## 2026-11-12 — Part B1 tank references and B2 export submission
+
+- Counted 18 documented tank records: Andhra Pradesh 3, Karnataka 9, Kerala 1 and Tamil Nadu 5. These remain the only records with documentary historical context.
+- Retrieved 28,156 unique OSM reservoir/tank reference objects under ODbL: Andhra Pradesh 3,692, Karnataka 4,972, Kerala 14,874 and Tamil Nadu 4,618. Every OSM object is labeled unknown age.
+
+## 2026-11-12 — Tank detector, author-review package and cascade proxy
+
+- Completed corrected four-state GEE features for 2,418 samples and a five-seed spatially blocked tank-reference benchmark. Gradient boosting reached PR-AUC 0.91292 and F1 0.83110, but this is mapped-reference discrimination rather than independent validation.
+- Built 330 review rows covering 300 unique cases and 30 blinded repeats. The sheet is intentionally unscored; no reviewer result was simulated.
+- Sampled MERIT Hydro flow direction/upstream area for 1,218 references and ran an Evidence-Level-1 DEM cascade vulnerability proxy. Connectivity-ordered removal affected a larger downstream share than random removal, especially at the 10% budget (0.1972 versus 0.1524 averaged across states).
+- Added native PNG/PDF/SVG figures and public tables without coordinates; precise edges and image chips remain private.
+- Created a fixed pilot sample of 300 OSM references and 300 spatially separated unlabeled controls per state, plus the 18 documented records.
+- Two direct Earth Engine computations timed out. Submitted four resumable state batch exports for Sentinel-2, Sentinel-1, JRC Global Surface Water and terrain features. Detector metrics remain unavailable until those real exports finish.
+
+## 2026-12-11 — Synthetic spatial-validation mechanism study
+
+- Audited the apparent 0.3854 versus 0.3363 logistic discrepancy: the former is pooled-fold PR-AUC within seed, while the latter is an unweighted fold mean. Added an explicit provenance table and manuscript explanation.
+- Completed 1,080 seeded Gaussian-random-field landscapes (30 replicates per 36 settings) and 19,440 model-design evaluations across four autocorrelation ranges, three road-recording bias strengths and three positive counts.
+- Added logistic regression, random forest, gradient boosting, PU bagging, coordinates-only and nearest-training-positive models under random, block and buffered-block evaluation.
+- The simulation did not reproduce the observed real-data inflation. Mean synthetic inflation was 0.0170-0.0243, and all real values exceeded their simulated 97.5th percentiles. Simple range/bias regressions had R-squared 0.0167-0.0276.
+- Real proximity baselines showed severe spatial memorization, but the declared simulation mechanisms were insufficient to explain its magnitude. Claims were weakened accordingly.
+- Moved the water-system analysis to the supplement and added a reusable one-page validation checklist.
+
+## 2026-12-11 — Evidence-led repository positioning update
+
+- Updated the README to distinguish the genuinely novel validation/falsification contribution from established archaeological prediction, deep-learning detection and water-mapping methods.
+- Added a technical-stack document covering Earth Engine, multi-sensor features, classical ML, PU learning, PyTorch patch models, reliability checks, simulation, network analysis and public-coordinate safeguards.
+- Extended the scoped novelty comparison with verified 2025–2026 work on Mask R-CNN structure mapping, LiDAR deep learning, open-data survey visibility, simulated training data and human-in-the-loop anomaly screening.
+- Made the failed synthetic reproduction prominent: it strengthens the warning about random splits but prevents attribution of the real inflation to the simulated mechanisms alone.
+- Retained explicit boundaries: no discovery, antiquity, cultural-affiliation, legal-status, expert-validation or field-validation claims.
+
+## 2026-12-11 — Colab evidence explorer
+
+- Added a Colab-ready notebook that rebuilds the principal public results directly from committed CSV tables without accessing private coordinates.
+- Added runtime schema checks so missing files or columns stop execution instead of producing placeholder or fabricated values.
+- Integrated spatial-inflation, simulation, source-bias, pressure-backtest, survey-efficiency, tank-reference and cascade-proxy evidence in one reproducible view.
+- Marked ancient-well detection unavailable because the inventory lacks a sufficiently documented independent well-label set.
+- Kept water-system outputs explicitly separate from claims of antiquity, archaeological identity and engineered connectivity.
+
+## 2026-12-11 — Four-state paper synthesis and exportable Colab figures
+
+- Updated the Colab notebook to save four figures as 300-dpi PNG plus PDF and three result tables, with an automatically generated output manifest.
+- Added a four-state evidence synthesis to the paper: complete inventory counts, state reliability boundaries, withheld-cluster recovery, pressure-ranking backtesting and provisional survey-blind-spot performance.
+- Compared the regional 10-m susceptibility task with verified 2025–2026 work on WorldView-3 Mask R-CNN, airborne-LiDAR CNN detection and simulated training objects, while explaining why their evidence scopes differ.
+- Expanded the archaeologist-facing use case to model rejection, survey-budget design, deliberately diversified validation, pressure triage and uncertainty-aware field-review portfolios.
+- Explicitly recorded that historical Landsat trends are not heritage-loss counts and that no adequate ancient-well labels exist.
+- Rebuilt and visually inspected the Springer-format manuscript; no clipping, overlap, broken figures or unresolved citations were observed.
+
+## 2026-12-11 — Final integrated four-state manuscript
+
+- Built one 21-page Springer-format main paper plus a four-page evidence supplement integrating every completed research stream under a task-specific heritage GeoAI architecture.
+- Expanded the related-work comparison across predictive archaeology, spatial validation, deep learning, presence-only bias, tank mapping and heritage monitoring, and added an explicit prior-work--gap--evidence matrix that distinguishes locally addressed, partly addressed and still-open claims.
+- Included all four states through the broad inventory, state/source reliability audit, balanced water-reference experiment, cascade sensitivity, survey allocation and pressure monitoring.
+- Retained the complete archaeological reality check, simulation, Hampi and withheld-cluster tests, PU/CNN/nnPU negatives, conformal results, ablations and coarse-geology null result.
+- Added a reproducible architecture diagram and a companion supplement covering all completed, negative and unavailable experiments with result-file provenance.
+- Kept archaeological opportunity, mapped-water confidence and modern pressure as separate evidence targets; no ancient-water, discovery or damage claim was introduced.
+
+## 2026-12-12 — Validation-geometry Q1 revision
+
+- Reframed the main study around task-dependent validation geometry, with archaeology primary and mapped-water-reference screening as the contrast task.
+- Added staged four-state class/source counts, a residual 250-m/name duplicate audit, repeated-block sensitivity with block-resampled intervals, paired nearest-positive tests, matched water random/block/buffer/state-holdout evaluation and an 18-record documentary-source stress test.
+- Added three reproducible revision figures, an unavailable-claims register, Zenodo-ready metadata, an 18-page revised main PDF and a four-page supplement.
+- Retained the finding that the narrow megalithic class is unreliable in three states. Equal-evidence DL, foundation embeddings, polygon segmentation and external replication were not claimed because approved inputs are absent.
+
+## 2026-12-12 — v3 Phase 0 preregistration
+
+- Froze the v3 metrics, models, split geometries, block sizes, buffers, control ratios, seeds, spatial-block bootstrap, source-removal tests, extended simulation and decision rules before running any v3 experiment.
+- Created an isolated `results/tables_v3/` area. Existing v1/v2 results and the manuscript remain unchanged during Phases 0--4.
+

@@ -1,4 +1,4 @@
-.PHONY: inventory gee-submit gee-status test privacy all
+.PHONY: inventory gee-submit gee-status simulation test privacy all
 
 inventory:
 	python -m src.data.build_inventory
@@ -11,6 +11,9 @@ gee-status:
 
 privacy:
 	python scripts/privacy_scan.py
+
+simulation:
+	python -m src.eval.simulation_study --config config/simulation_study.yaml
 
 test:
 	pytest -q

@@ -1,0 +1,10 @@
+{
+  "title": "LostScape-South: validation geometry benchmark and public-safe heritage GeoAI outputs",
+  "upload_type": "dataset",
+  "description": "Reproducible code, generalized aggregate tables and figures for a four-state comparison of archaeological ranking and mapped-water-reference screening under random, spatially blocked, buffered and state-holdout validation. Precise archaeological coordinates, private imagery samples and review keys are excluded.",
+  "creators": [{"name": "TODO, Author", "affiliation": "TODO"}],
+  "license": "MIT",
+  "keywords": ["archaeological predictive modelling", "spatial cross-validation", "remote sensing", "South India", "water references", "responsible heritage AI"],
+  "related_identifiers": [{"identifier": "https://github.com/haarikaalla/lostscape-south", "relation": "isSupplementTo", "scheme": "url"}],
+  "notes": "TODO: replace author metadata, select the version tag, verify included-file licences, and upload manually. This file does not mint or claim a DOI."
+}

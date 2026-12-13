@@ -1,0 +1,50 @@
+[
+  {
+    "kind": "fine_terrain_30m",
+    "state": "Karnataka",
+    "task_id": "ZSDICXZWDL4VKIA4TEODJPRK",
+    "description": "lostscape_fine_terrain_karnataka"
+  },
+  {
+    "kind": "patches_10m_64x64",
+    "state": "Karnataka",
+    "task_id": "KJ66P76ZWI4EHHTJLMYS7YIE",
+    "description": "lostscape_patches_10m_karnataka"
+  },
+  {
+    "kind": "fine_terrain_30m",
+    "state": "Andhra Pradesh",
+    "task_id": "KOOWBVREBCB6JHU76IATF6WM",
+    "description": "lostscape_fine_terrain_andhra_pradesh"
+  },
+  {
+    "kind": "patches_10m_64x64",
+    "state": "Andhra Pradesh",
+    "task_id": "CSSSMRB2RELOZYP6NNKVYJAX",
+    "description": "lostscape_patches_10m_andhra_pradesh"
+  },
+  {
+    "kind": "fine_terrain_30m",
+    "state": "Tamil Nadu",
+    "task_id": "VJKHOPP2AGPYCDZJZR6SFT4Q",
+    "description": "lostscape_fine_terrain_tamil_nadu"
+  },
+  {
+    "kind": "patches_10m_64x64",
+    "state": "Tamil Nadu",
+    "task_id": "CCX2DKLHHYMMB5DZZBSVFZMU",
+    "description": "lostscape_patches_10m_tamil_nadu"
+  },
+  {
+    "kind": "fine_terrain_30m",
+    "state": "Kerala",
+    "task_id": "HUNCG5CBZHHV7URCPQP77LJY",
+    "description": "lostscape_fine_terrain_kerala"
+  },
+  {
+    "kind": "patches_10m_64x64",
+    "state": "Kerala",
+    "task_id": "WAMIUJHUTV2YOY6G5SR42OUR",
+    "description": "lostscape_patches_10m_kerala"
+  }
+]

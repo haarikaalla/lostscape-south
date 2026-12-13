@@ -1,0 +1,401 @@
+seed,held_out,strategy,budget_pct,sites_per_100km2
+11,features_5km_andhra_pradesh.csv,LostScape-PU,1,0.0
+11,features_5km_andhra_pradesh.csv,LostScape-PU,2,0.029197080291970805
+11,features_5km_andhra_pradesh.csv,LostScape-PU,5,0.011695906432748539
+11,features_5km_andhra_pradesh.csv,LostScape-PU,10,0.005856515373352855
+11,features_5km_andhra_pradesh.csv,LostScape-PU,20,0.008791208791208791
+11,features_5km_andhra_pradesh.csv,major-road proximity,1,0.0
+11,features_5km_andhra_pradesh.csv,major-road proximity,2,0.0
+11,features_5km_andhra_pradesh.csv,major-road proximity,5,0.011695906432748539
+11,features_5km_andhra_pradesh.csv,major-road proximity,10,0.005856515373352855
+11,features_5km_andhra_pradesh.csv,major-road proximity,20,0.005860805860805861
+11,features_5km_andhra_pradesh.csv,settlement proximity,1,0.0
+11,features_5km_andhra_pradesh.csv,settlement proximity,2,0.0
+11,features_5km_andhra_pradesh.csv,settlement proximity,5,0.011695906432748539
+11,features_5km_andhra_pradesh.csv,settlement proximity,10,0.005856515373352855
+11,features_5km_andhra_pradesh.csv,settlement proximity,20,0.008791208791208791
+11,features_5km_andhra_pradesh.csv,random,1,0.0
+11,features_5km_andhra_pradesh.csv,random,2,0.0
+11,features_5km_andhra_pradesh.csv,random,5,0.0
+11,features_5km_andhra_pradesh.csv,random,10,0.0
+11,features_5km_andhra_pradesh.csv,random,20,0.0
+11,features_5km_karnataka.csv,LostScape-PU,1,0.0
+11,features_5km_karnataka.csv,LostScape-PU,2,0.025
+11,features_5km_karnataka.csv,LostScape-PU,5,0.010025062656641605
+11,features_5km_karnataka.csv,LostScape-PU,10,0.005012531328320803
+11,features_5km_karnataka.csv,LostScape-PU,20,0.005015673981191222
+11,features_5km_karnataka.csv,major-road proximity,1,0.05
+11,features_5km_karnataka.csv,major-road proximity,2,0.025
+11,features_5km_karnataka.csv,major-road proximity,5,0.010025062656641605
+11,features_5km_karnataka.csv,major-road proximity,10,0.005012531328320803
+11,features_5km_karnataka.csv,major-road proximity,20,0.005015673981191222
+11,features_5km_karnataka.csv,settlement proximity,1,0.0
+11,features_5km_karnataka.csv,settlement proximity,2,0.0
+11,features_5km_karnataka.csv,settlement proximity,5,0.0
+11,features_5km_karnataka.csv,settlement proximity,10,0.0
+11,features_5km_karnataka.csv,settlement proximity,20,0.002507836990595611
+11,features_5km_karnataka.csv,random,1,0.0
+11,features_5km_karnataka.csv,random,2,0.0
+11,features_5km_karnataka.csv,random,5,0.0
+11,features_5km_karnataka.csv,random,10,0.015037593984962405
+11,features_5km_karnataka.csv,random,20,0.002507836990595611
+11,features_5km_kerala.csv,LostScape-PU,1,0.0
+11,features_5km_kerala.csv,LostScape-PU,2,0.0
+11,features_5km_kerala.csv,LostScape-PU,5,0.0
+11,features_5km_kerala.csv,LostScape-PU,10,0.05
+11,features_5km_kerala.csv,LostScape-PU,20,0.06269592476489029
+11,features_5km_kerala.csv,major-road proximity,1,0.0
+11,features_5km_kerala.csv,major-road proximity,2,0.0
+11,features_5km_kerala.csv,major-road proximity,5,0.05
+11,features_5km_kerala.csv,major-road proximity,10,0.025
+11,features_5km_kerala.csv,major-road proximity,20,0.012539184952978056
+11,features_5km_kerala.csv,settlement proximity,1,0.0
+11,features_5km_kerala.csv,settlement proximity,2,0.0
+11,features_5km_kerala.csv,settlement proximity,5,0.0
+11,features_5km_kerala.csv,settlement proximity,10,0.025
+11,features_5km_kerala.csv,settlement proximity,20,0.025078369905956112
+11,features_5km_kerala.csv,random,1,0.0
+11,features_5km_kerala.csv,random,2,0.0
+11,features_5km_kerala.csv,random,5,0.05
+11,features_5km_kerala.csv,random,10,0.05
+11,features_5km_kerala.csv,random,20,0.037617554858934164
+11,features_5km_tamil_nadu.csv,LostScape-PU,1,0.2962962962962963
+11,features_5km_tamil_nadu.csv,LostScape-PU,2,0.22429906542056074
+11,features_5km_tamil_nadu.csv,LostScape-PU,5,0.208955223880597
+11,features_5km_tamil_nadu.csv,LostScape-PU,10,0.1719626168224299
+11,features_5km_tamil_nadu.csv,LostScape-PU,20,0.14218896164639852
+11,features_5km_tamil_nadu.csv,major-road proximity,1,0.07407407407407407
+11,features_5km_tamil_nadu.csv,major-road proximity,2,0.037383177570093455
+11,features_5km_tamil_nadu.csv,major-road proximity,5,0.08955223880597014
+11,features_5km_tamil_nadu.csv,major-road proximity,10,0.11214953271028037
+11,features_5km_tamil_nadu.csv,major-road proximity,20,0.1234798877455566
+11,features_5km_tamil_nadu.csv,settlement proximity,1,0.14814814814814814
+11,features_5km_tamil_nadu.csv,settlement proximity,2,0.1869158878504673
+11,features_5km_tamil_nadu.csv,settlement proximity,5,0.1492537313432836
+11,features_5km_tamil_nadu.csv,settlement proximity,10,0.12710280373831775
+11,features_5km_tamil_nadu.csv,settlement proximity,20,0.11973807296538821
+11,features_5km_tamil_nadu.csv,random,1,0.0
+11,features_5km_tamil_nadu.csv,random,2,0.037383177570093455
+11,features_5km_tamil_nadu.csv,random,5,0.05970149253731343
+11,features_5km_tamil_nadu.csv,random,10,0.06728971962616823
+11,features_5km_tamil_nadu.csv,random,20,0.08606173994387278
+29,features_5km_andhra_pradesh.csv,LostScape-PU,1,0.0
+29,features_5km_andhra_pradesh.csv,LostScape-PU,2,0.0
+29,features_5km_andhra_pradesh.csv,LostScape-PU,5,0.011695906432748539
+29,features_5km_andhra_pradesh.csv,LostScape-PU,10,0.005856515373352855
+29,features_5km_andhra_pradesh.csv,LostScape-PU,20,0.008791208791208791
+29,features_5km_andhra_pradesh.csv,major-road proximity,1,0.0
+29,features_5km_andhra_pradesh.csv,major-road proximity,2,0.0
+29,features_5km_andhra_pradesh.csv,major-road proximity,5,0.011695906432748539
+29,features_5km_andhra_pradesh.csv,major-road proximity,10,0.005856515373352855
+29,features_5km_andhra_pradesh.csv,major-road proximity,20,0.005860805860805861
+29,features_5km_andhra_pradesh.csv,settlement proximity,1,0.0
+29,features_5km_andhra_pradesh.csv,settlement proximity,2,0.0
+29,features_5km_andhra_pradesh.csv,settlement proximity,5,0.011695906432748539
+29,features_5km_andhra_pradesh.csv,settlement proximity,10,0.005856515373352855
+29,features_5km_andhra_pradesh.csv,settlement proximity,20,0.008791208791208791
+29,features_5km_andhra_pradesh.csv,random,1,0.0
+29,features_5km_andhra_pradesh.csv,random,2,0.0
+29,features_5km_andhra_pradesh.csv,random,5,0.0
+29,features_5km_andhra_pradesh.csv,random,10,0.005856515373352855
+29,features_5km_andhra_pradesh.csv,random,20,0.008791208791208791
+29,features_5km_karnataka.csv,LostScape-PU,1,0.0
+29,features_5km_karnataka.csv,LostScape-PU,2,0.0
+29,features_5km_karnataka.csv,LostScape-PU,5,0.0
+29,features_5km_karnataka.csv,LostScape-PU,10,0.005012531328320803
+29,features_5km_karnataka.csv,LostScape-PU,20,0.002507836990595611
+29,features_5km_karnataka.csv,major-road proximity,1,0.05
+29,features_5km_karnataka.csv,major-road proximity,2,0.025
+29,features_5km_karnataka.csv,major-road proximity,5,0.010025062656641605
+29,features_5km_karnataka.csv,major-road proximity,10,0.005012531328320803
+29,features_5km_karnataka.csv,major-road proximity,20,0.005015673981191222
+29,features_5km_karnataka.csv,settlement proximity,1,0.0
+29,features_5km_karnataka.csv,settlement proximity,2,0.0
+29,features_5km_karnataka.csv,settlement proximity,5,0.0
+29,features_5km_karnataka.csv,settlement proximity,10,0.0
+29,features_5km_karnataka.csv,settlement proximity,20,0.002507836990595611
+29,features_5km_karnataka.csv,random,1,0.0
+29,features_5km_karnataka.csv,random,2,0.0
+29,features_5km_karnataka.csv,random,5,0.010025062656641605
+29,features_5km_karnataka.csv,random,10,0.005012531328320803
+29,features_5km_karnataka.csv,random,20,0.002507836990595611
+29,features_5km_kerala.csv,LostScape-PU,1,0.0
+29,features_5km_kerala.csv,LostScape-PU,2,0.0
+29,features_5km_kerala.csv,LostScape-PU,5,0.05
+29,features_5km_kerala.csv,LostScape-PU,10,0.1
+29,features_5km_kerala.csv,LostScape-PU,20,0.07523510971786833
+29,features_5km_kerala.csv,major-road proximity,1,0.0
+29,features_5km_kerala.csv,major-road proximity,2,0.0
+29,features_5km_kerala.csv,major-road proximity,5,0.05
+29,features_5km_kerala.csv,major-road proximity,10,0.025
+29,features_5km_kerala.csv,major-road proximity,20,0.012539184952978056
+29,features_5km_kerala.csv,settlement proximity,1,0.0
+29,features_5km_kerala.csv,settlement proximity,2,0.0
+29,features_5km_kerala.csv,settlement proximity,5,0.0
+29,features_5km_kerala.csv,settlement proximity,10,0.025
+29,features_5km_kerala.csv,settlement proximity,20,0.025078369905956112
+29,features_5km_kerala.csv,random,1,0.0
+29,features_5km_kerala.csv,random,2,0.0
+29,features_5km_kerala.csv,random,5,0.0
+29,features_5km_kerala.csv,random,10,0.025
+29,features_5km_kerala.csv,random,20,0.012539184952978056
+29,features_5km_tamil_nadu.csv,LostScape-PU,1,0.0
+29,features_5km_tamil_nadu.csv,LostScape-PU,2,0.037383177570093455
+29,features_5km_tamil_nadu.csv,LostScape-PU,5,0.04477611940298507
+29,features_5km_tamil_nadu.csv,LostScape-PU,10,0.037383177570093455
+29,features_5km_tamil_nadu.csv,LostScape-PU,20,0.03367633302151543
+29,features_5km_tamil_nadu.csv,major-road proximity,1,0.07407407407407407
+29,features_5km_tamil_nadu.csv,major-road proximity,2,0.037383177570093455
+29,features_5km_tamil_nadu.csv,major-road proximity,5,0.08955223880597014
+29,features_5km_tamil_nadu.csv,major-road proximity,10,0.11214953271028037
+29,features_5km_tamil_nadu.csv,major-road proximity,20,0.1234798877455566
+29,features_5km_tamil_nadu.csv,settlement proximity,1,0.14814814814814814
+29,features_5km_tamil_nadu.csv,settlement proximity,2,0.1869158878504673
+29,features_5km_tamil_nadu.csv,settlement proximity,5,0.1492537313432836
+29,features_5km_tamil_nadu.csv,settlement proximity,10,0.12710280373831775
+29,features_5km_tamil_nadu.csv,settlement proximity,20,0.11973807296538821
+29,features_5km_tamil_nadu.csv,random,1,0.07407407407407407
+29,features_5km_tamil_nadu.csv,random,2,0.037383177570093455
+29,features_5km_tamil_nadu.csv,random,5,0.04477611940298507
+29,features_5km_tamil_nadu.csv,random,10,0.12710280373831775
+29,features_5km_tamil_nadu.csv,random,20,0.11973807296538821
+47,features_5km_andhra_pradesh.csv,LostScape-PU,1,0.0
+47,features_5km_andhra_pradesh.csv,LostScape-PU,2,0.0
+47,features_5km_andhra_pradesh.csv,LostScape-PU,5,0.011695906432748539
+47,features_5km_andhra_pradesh.csv,LostScape-PU,10,0.005856515373352855
+47,features_5km_andhra_pradesh.csv,LostScape-PU,20,0.005860805860805861
+47,features_5km_andhra_pradesh.csv,major-road proximity,1,0.0
+47,features_5km_andhra_pradesh.csv,major-road proximity,2,0.0
+47,features_5km_andhra_pradesh.csv,major-road proximity,5,0.011695906432748539
+47,features_5km_andhra_pradesh.csv,major-road proximity,10,0.005856515373352855
+47,features_5km_andhra_pradesh.csv,major-road proximity,20,0.005860805860805861
+47,features_5km_andhra_pradesh.csv,settlement proximity,1,0.0
+47,features_5km_andhra_pradesh.csv,settlement proximity,2,0.0
+47,features_5km_andhra_pradesh.csv,settlement proximity,5,0.011695906432748539
+47,features_5km_andhra_pradesh.csv,settlement proximity,10,0.005856515373352855
+47,features_5km_andhra_pradesh.csv,settlement proximity,20,0.008791208791208791
+47,features_5km_andhra_pradesh.csv,random,1,0.0
+47,features_5km_andhra_pradesh.csv,random,2,0.0
+47,features_5km_andhra_pradesh.csv,random,5,0.011695906432748539
+47,features_5km_andhra_pradesh.csv,random,10,0.005856515373352855
+47,features_5km_andhra_pradesh.csv,random,20,0.0
+47,features_5km_karnataka.csv,LostScape-PU,1,0.0
+47,features_5km_karnataka.csv,LostScape-PU,2,0.025
+47,features_5km_karnataka.csv,LostScape-PU,5,0.010025062656641605
+47,features_5km_karnataka.csv,LostScape-PU,10,0.005012531328320803
+47,features_5km_karnataka.csv,LostScape-PU,20,0.002507836990595611
+47,features_5km_karnataka.csv,major-road proximity,1,0.05
+47,features_5km_karnataka.csv,major-road proximity,2,0.025
+47,features_5km_karnataka.csv,major-road proximity,5,0.010025062656641605
+47,features_5km_karnataka.csv,major-road proximity,10,0.005012531328320803
+47,features_5km_karnataka.csv,major-road proximity,20,0.005015673981191222
+47,features_5km_karnataka.csv,settlement proximity,1,0.0
+47,features_5km_karnataka.csv,settlement proximity,2,0.0
+47,features_5km_karnataka.csv,settlement proximity,5,0.0
+47,features_5km_karnataka.csv,settlement proximity,10,0.0
+47,features_5km_karnataka.csv,settlement proximity,20,0.002507836990595611
+47,features_5km_karnataka.csv,random,1,0.0
+47,features_5km_karnataka.csv,random,2,0.0
+47,features_5km_karnataka.csv,random,5,0.010025062656641605
+47,features_5km_karnataka.csv,random,10,0.0
+47,features_5km_karnataka.csv,random,20,0.002507836990595611
+47,features_5km_kerala.csv,LostScape-PU,1,0.0
+47,features_5km_kerala.csv,LostScape-PU,2,0.0
+47,features_5km_kerala.csv,LostScape-PU,5,0.0
+47,features_5km_kerala.csv,LostScape-PU,10,0.025
+47,features_5km_kerala.csv,LostScape-PU,20,0.06269592476489029
+47,features_5km_kerala.csv,major-road proximity,1,0.0
+47,features_5km_kerala.csv,major-road proximity,2,0.0
+47,features_5km_kerala.csv,major-road proximity,5,0.05
+47,features_5km_kerala.csv,major-road proximity,10,0.025
+47,features_5km_kerala.csv,major-road proximity,20,0.012539184952978056
+47,features_5km_kerala.csv,settlement proximity,1,0.0
+47,features_5km_kerala.csv,settlement proximity,2,0.0
+47,features_5km_kerala.csv,settlement proximity,5,0.0
+47,features_5km_kerala.csv,settlement proximity,10,0.025
+47,features_5km_kerala.csv,settlement proximity,20,0.025078369905956112
+47,features_5km_kerala.csv,random,1,0.0
+47,features_5km_kerala.csv,random,2,0.0
+47,features_5km_kerala.csv,random,5,0.0
+47,features_5km_kerala.csv,random,10,0.025
+47,features_5km_kerala.csv,random,20,0.025078369905956112
+47,features_5km_tamil_nadu.csv,LostScape-PU,1,0.0
+47,features_5km_tamil_nadu.csv,LostScape-PU,2,0.0
+47,features_5km_tamil_nadu.csv,LostScape-PU,5,0.014925373134328358
+47,features_5km_tamil_nadu.csv,LostScape-PU,10,0.06728971962616823
+47,features_5km_tamil_nadu.csv,LostScape-PU,20,0.09728718428437792
+47,features_5km_tamil_nadu.csv,major-road proximity,1,0.07407407407407407
+47,features_5km_tamil_nadu.csv,major-road proximity,2,0.037383177570093455
+47,features_5km_tamil_nadu.csv,major-road proximity,5,0.08955223880597014
+47,features_5km_tamil_nadu.csv,major-road proximity,10,0.11214953271028037
+47,features_5km_tamil_nadu.csv,major-road proximity,20,0.1234798877455566
+47,features_5km_tamil_nadu.csv,settlement proximity,1,0.14814814814814814
+47,features_5km_tamil_nadu.csv,settlement proximity,2,0.1869158878504673
+47,features_5km_tamil_nadu.csv,settlement proximity,5,0.1492537313432836
+47,features_5km_tamil_nadu.csv,settlement proximity,10,0.12710280373831775
+47,features_5km_tamil_nadu.csv,settlement proximity,20,0.11973807296538821
+47,features_5km_tamil_nadu.csv,random,1,0.3703703703703704
+47,features_5km_tamil_nadu.csv,random,2,0.07476635514018691
+47,features_5km_tamil_nadu.csv,random,5,0.014925373134328358
+47,features_5km_tamil_nadu.csv,random,10,0.06728971962616823
+47,features_5km_tamil_nadu.csv,random,20,0.07109448082319926
+71,features_5km_andhra_pradesh.csv,LostScape-PU,1,0.0
+71,features_5km_andhra_pradesh.csv,LostScape-PU,2,0.0
+71,features_5km_andhra_pradesh.csv,LostScape-PU,5,0.011695906432748539
+71,features_5km_andhra_pradesh.csv,LostScape-PU,10,0.005856515373352855
+71,features_5km_andhra_pradesh.csv,LostScape-PU,20,0.005860805860805861
+71,features_5km_andhra_pradesh.csv,major-road proximity,1,0.0
+71,features_5km_andhra_pradesh.csv,major-road proximity,2,0.0
+71,features_5km_andhra_pradesh.csv,major-road proximity,5,0.011695906432748539
+71,features_5km_andhra_pradesh.csv,major-road proximity,10,0.005856515373352855
+71,features_5km_andhra_pradesh.csv,major-road proximity,20,0.005860805860805861
+71,features_5km_andhra_pradesh.csv,settlement proximity,1,0.0
+71,features_5km_andhra_pradesh.csv,settlement proximity,2,0.0
+71,features_5km_andhra_pradesh.csv,settlement proximity,5,0.011695906432748539
+71,features_5km_andhra_pradesh.csv,settlement proximity,10,0.005856515373352855
+71,features_5km_andhra_pradesh.csv,settlement proximity,20,0.008791208791208791
+71,features_5km_andhra_pradesh.csv,random,1,0.0
+71,features_5km_andhra_pradesh.csv,random,2,0.0
+71,features_5km_andhra_pradesh.csv,random,5,0.011695906432748539
+71,features_5km_andhra_pradesh.csv,random,10,0.0
+71,features_5km_andhra_pradesh.csv,random,20,0.0029304029304029304
+71,features_5km_karnataka.csv,LostScape-PU,1,0.0
+71,features_5km_karnataka.csv,LostScape-PU,2,0.0
+71,features_5km_karnataka.csv,LostScape-PU,5,0.0
+71,features_5km_karnataka.csv,LostScape-PU,10,0.005012531328320803
+71,features_5km_karnataka.csv,LostScape-PU,20,0.002507836990595611
+71,features_5km_karnataka.csv,major-road proximity,1,0.05
+71,features_5km_karnataka.csv,major-road proximity,2,0.025
+71,features_5km_karnataka.csv,major-road proximity,5,0.010025062656641605
+71,features_5km_karnataka.csv,major-road proximity,10,0.005012531328320803
+71,features_5km_karnataka.csv,major-road proximity,20,0.005015673981191222
+71,features_5km_karnataka.csv,settlement proximity,1,0.0
+71,features_5km_karnataka.csv,settlement proximity,2,0.0
+71,features_5km_karnataka.csv,settlement proximity,5,0.0
+71,features_5km_karnataka.csv,settlement proximity,10,0.0
+71,features_5km_karnataka.csv,settlement proximity,20,0.002507836990595611
+71,features_5km_karnataka.csv,random,1,0.0
+71,features_5km_karnataka.csv,random,2,0.0
+71,features_5km_karnataka.csv,random,5,0.0
+71,features_5km_karnataka.csv,random,10,0.0
+71,features_5km_karnataka.csv,random,20,0.002507836990595611
+71,features_5km_kerala.csv,LostScape-PU,1,0.0
+71,features_5km_kerala.csv,LostScape-PU,2,0.0
+71,features_5km_kerala.csv,LostScape-PU,5,0.0
+71,features_5km_kerala.csv,LostScape-PU,10,0.0
+71,features_5km_kerala.csv,LostScape-PU,20,0.0
+71,features_5km_kerala.csv,major-road proximity,1,0.0
+71,features_5km_kerala.csv,major-road proximity,2,0.0
+71,features_5km_kerala.csv,major-road proximity,5,0.05
+71,features_5km_kerala.csv,major-road proximity,10,0.025
+71,features_5km_kerala.csv,major-road proximity,20,0.012539184952978056
+71,features_5km_kerala.csv,settlement proximity,1,0.0
+71,features_5km_kerala.csv,settlement proximity,2,0.0
+71,features_5km_kerala.csv,settlement proximity,5,0.0
+71,features_5km_kerala.csv,settlement proximity,10,0.025
+71,features_5km_kerala.csv,settlement proximity,20,0.025078369905956112
+71,features_5km_kerala.csv,random,1,0.0
+71,features_5km_kerala.csv,random,2,0.0
+71,features_5km_kerala.csv,random,5,0.05
+71,features_5km_kerala.csv,random,10,0.0
+71,features_5km_kerala.csv,random,20,0.0
+71,features_5km_tamil_nadu.csv,LostScape-PU,1,0.4444444444444444
+71,features_5km_tamil_nadu.csv,LostScape-PU,2,0.4485981308411215
+71,features_5km_tamil_nadu.csv,LostScape-PU,5,0.34328358208955223
+71,features_5km_tamil_nadu.csv,LostScape-PU,10,0.23925233644859814
+71,features_5km_tamil_nadu.csv,LostScape-PU,20,0.19831618334892423
+71,features_5km_tamil_nadu.csv,major-road proximity,1,0.07407407407407407
+71,features_5km_tamil_nadu.csv,major-road proximity,2,0.037383177570093455
+71,features_5km_tamil_nadu.csv,major-road proximity,5,0.08955223880597014
+71,features_5km_tamil_nadu.csv,major-road proximity,10,0.11214953271028037
+71,features_5km_tamil_nadu.csv,major-road proximity,20,0.1234798877455566
+71,features_5km_tamil_nadu.csv,settlement proximity,1,0.14814814814814814
+71,features_5km_tamil_nadu.csv,settlement proximity,2,0.1869158878504673
+71,features_5km_tamil_nadu.csv,settlement proximity,5,0.1492537313432836
+71,features_5km_tamil_nadu.csv,settlement proximity,10,0.12710280373831775
+71,features_5km_tamil_nadu.csv,settlement proximity,20,0.11973807296538821
+71,features_5km_tamil_nadu.csv,random,1,0.14814814814814814
+71,features_5km_tamil_nadu.csv,random,2,0.037383177570093455
+71,features_5km_tamil_nadu.csv,random,5,0.04477611940298507
+71,features_5km_tamil_nadu.csv,random,10,0.08971962616822429
+71,features_5km_tamil_nadu.csv,random,20,0.10851262862488306
+101,features_5km_andhra_pradesh.csv,LostScape-PU,1,0.0
+101,features_5km_andhra_pradesh.csv,LostScape-PU,2,0.0
+101,features_5km_andhra_pradesh.csv,LostScape-PU,5,0.011695906432748539
+101,features_5km_andhra_pradesh.csv,LostScape-PU,10,0.01171303074670571
+101,features_5km_andhra_pradesh.csv,LostScape-PU,20,0.008791208791208791
+101,features_5km_andhra_pradesh.csv,major-road proximity,1,0.0
+101,features_5km_andhra_pradesh.csv,major-road proximity,2,0.0
+101,features_5km_andhra_pradesh.csv,major-road proximity,5,0.011695906432748539
+101,features_5km_andhra_pradesh.csv,major-road proximity,10,0.005856515373352855
+101,features_5km_andhra_pradesh.csv,major-road proximity,20,0.005860805860805861
+101,features_5km_andhra_pradesh.csv,settlement proximity,1,0.0
+101,features_5km_andhra_pradesh.csv,settlement proximity,2,0.0
+101,features_5km_andhra_pradesh.csv,settlement proximity,5,0.011695906432748539
+101,features_5km_andhra_pradesh.csv,settlement proximity,10,0.005856515373352855
+101,features_5km_andhra_pradesh.csv,settlement proximity,20,0.008791208791208791
+101,features_5km_andhra_pradesh.csv,random,1,0.0
+101,features_5km_andhra_pradesh.csv,random,2,0.0
+101,features_5km_andhra_pradesh.csv,random,5,0.0
+101,features_5km_andhra_pradesh.csv,random,10,0.005856515373352855
+101,features_5km_andhra_pradesh.csv,random,20,0.005860805860805861
+101,features_5km_karnataka.csv,LostScape-PU,1,0.0
+101,features_5km_karnataka.csv,LostScape-PU,2,0.0
+101,features_5km_karnataka.csv,LostScape-PU,5,0.0
+101,features_5km_karnataka.csv,LostScape-PU,10,0.0
+101,features_5km_karnataka.csv,LostScape-PU,20,0.002507836990595611
+101,features_5km_karnataka.csv,major-road proximity,1,0.05
+101,features_5km_karnataka.csv,major-road proximity,2,0.025
+101,features_5km_karnataka.csv,major-road proximity,5,0.010025062656641605
+101,features_5km_karnataka.csv,major-road proximity,10,0.005012531328320803
+101,features_5km_karnataka.csv,major-road proximity,20,0.005015673981191222
+101,features_5km_karnataka.csv,settlement proximity,1,0.0
+101,features_5km_karnataka.csv,settlement proximity,2,0.0
+101,features_5km_karnataka.csv,settlement proximity,5,0.0
+101,features_5km_karnataka.csv,settlement proximity,10,0.0
+101,features_5km_karnataka.csv,settlement proximity,20,0.002507836990595611
+101,features_5km_karnataka.csv,random,1,0.05
+101,features_5km_karnataka.csv,random,2,0.0
+101,features_5km_karnataka.csv,random,5,0.0
+101,features_5km_karnataka.csv,random,10,0.0
+101,features_5km_karnataka.csv,random,20,0.0
+101,features_5km_kerala.csv,LostScape-PU,1,0.0
+101,features_5km_kerala.csv,LostScape-PU,2,0.0
+101,features_5km_kerala.csv,LostScape-PU,5,0.0
+101,features_5km_kerala.csv,LostScape-PU,10,0.0
+101,features_5km_kerala.csv,LostScape-PU,20,0.037617554858934164
+101,features_5km_kerala.csv,major-road proximity,1,0.0
+101,features_5km_kerala.csv,major-road proximity,2,0.0
+101,features_5km_kerala.csv,major-road proximity,5,0.05
+101,features_5km_kerala.csv,major-road proximity,10,0.025
+101,features_5km_kerala.csv,major-road proximity,20,0.012539184952978056
+101,features_5km_kerala.csv,settlement proximity,1,0.0
+101,features_5km_kerala.csv,settlement proximity,2,0.0
+101,features_5km_kerala.csv,settlement proximity,5,0.0
+101,features_5km_kerala.csv,settlement proximity,10,0.025
+101,features_5km_kerala.csv,settlement proximity,20,0.025078369905956112
+101,features_5km_kerala.csv,random,1,0.25
+101,features_5km_kerala.csv,random,2,0.125
+101,features_5km_kerala.csv,random,5,0.1
+101,features_5km_kerala.csv,random,10,0.025
+101,features_5km_kerala.csv,random,20,0.050156739811912224
+101,features_5km_tamil_nadu.csv,LostScape-PU,1,0.5185185185185185
+101,features_5km_tamil_nadu.csv,LostScape-PU,2,0.5233644859813085
+101,features_5km_tamil_nadu.csv,LostScape-PU,5,0.49253731343283585
+101,features_5km_tamil_nadu.csv,LostScape-PU,10,0.40373831775700936
+101,features_5km_tamil_nadu.csv,LostScape-PU,20,0.2507015902712816
+101,features_5km_tamil_nadu.csv,major-road proximity,1,0.07407407407407407
+101,features_5km_tamil_nadu.csv,major-road proximity,2,0.037383177570093455
+101,features_5km_tamil_nadu.csv,major-road proximity,5,0.08955223880597014
+101,features_5km_tamil_nadu.csv,major-road proximity,10,0.11214953271028037
+101,features_5km_tamil_nadu.csv,major-road proximity,20,0.1234798877455566
+101,features_5km_tamil_nadu.csv,settlement proximity,1,0.14814814814814814
+101,features_5km_tamil_nadu.csv,settlement proximity,2,0.1869158878504673
+101,features_5km_tamil_nadu.csv,settlement proximity,5,0.1492537313432836
+101,features_5km_tamil_nadu.csv,settlement proximity,10,0.12710280373831775
+101,features_5km_tamil_nadu.csv,settlement proximity,20,0.11973807296538821
+101,features_5km_tamil_nadu.csv,random,1,0.07407407407407407
+101,features_5km_tamil_nadu.csv,random,2,0.037383177570093455
+101,features_5km_tamil_nadu.csv,random,5,0.13432835820895522
+101,features_5km_tamil_nadu.csv,random,10,0.09719626168224299
+101,features_5km_tamil_nadu.csv,random,20,0.09728718428437792

@@ -1,0 +1,7 @@
+dataset,model,n,pearson_r
+synthetic,coordinates_only,1080,0.05694428860884418
+synthetic,gradient_boosting,1080,0.02777318874390161
+synthetic,logistic_regression,1080,-0.015675319315526345
+synthetic,nearest_training_positive,1080,0.058819191155524364
+synthetic,pu_bagging,1080,-0.011406119847267072
+synthetic,random_forest,1080,0.03281360318585547

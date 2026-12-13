@@ -1,0 +1,11 @@
+{
+  "equal_n": 126,
+  "draw_n": 100,
+  "models": [
+    "logistic_regression",
+    "random_forest",
+    "gradient_boosting",
+    "pu_bagging"
+  ],
+  "control_ratio": "1:3"
+}

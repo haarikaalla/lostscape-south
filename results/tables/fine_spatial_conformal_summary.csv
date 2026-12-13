@@ -1,0 +1,3 @@
+variant,blocks,weighted_coverage,mean_set_size,blocks_meeting_target,nominal_coverage
+nnpu_cnn,25,0.7911811023622047,1.456918922459238,15,0.9
+pu_bagging_patch_statistics,25,0.9445669291338583,1.8035219405957466,18,0.9

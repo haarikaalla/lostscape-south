@@ -1,0 +1,5 @@
+state,cells,cells_with_macrostrat,coverage_fraction,source_ids,reported_scale,reliability_note
+andhra_pradesh,6822,6786,0.9947229551451188,154.0,tiny,small-scale sensitivity layer; not local site geology
+karnataka,7975,7968,0.9991222570532915,154.0,tiny,small-scale sensitivity layer; not local site geology
+kerala,1594,1564,0.9811794228356336,154.0,tiny,small-scale sensitivity layer; not local site geology
+tamil_nadu,5341,5328,0.9975659988766149,154.0,tiny,small-scale sensitivity layer; not local site geology
