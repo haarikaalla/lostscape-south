@@ -1,0 +1,122 @@
+table,licence_or_terms,note
+results/tables/ablations.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/algorithm_inventory.csv,Mixed-source table; no unified relicensing,"OSM ODbL, Wikidata CC0 and source-specific government terms may apply"
+results/tables/autocorrelation_ranges.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/baseline_spatial_cv.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/candidate_claims_register.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/cnn_patch_model_comparison.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/conformal_coverage.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/converged_cnn_spatial_cv_runs.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/converged_cnn_spatial_cv_summary.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/converged_cnn_training_summary.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/convergence_zones.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/failure_diagnostics.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/feature_variograms.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/fine_pu_model_comparison.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/fine_pu_training_selections.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/fine_scale_model_comparison.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/fine_spatial_conformal_coverage.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/fine_spatial_conformal_summary.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/fine_terrain_model_comparison.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/gee_dataset_probe.csv,Upstream dataset-specific terms; no additional data licence asserted,See docs/DATA_SOURCES.md
+results/tables/gee_feature_qa_by_state.csv,Upstream dataset-specific terms; no additional data licence asserted,See docs/DATA_SOURCES.md
+results/tables/gee_observation_qa.csv,Upstream dataset-specific terms; no additional data licence asserted,See docs/DATA_SOURCES.md
+results/tables/geology_increment.csv,Upstream dataset-specific terms; no additional data licence asserted,See docs/DATA_SOURCES.md
+results/tables/geology_proxy_checks.csv,Upstream dataset-specific terms; no additional data licence asserted,See docs/DATA_SOURCES.md
+results/tables/geology_state_transfer_runs.csv,Upstream dataset-specific terms; no additional data licence asserted,See docs/DATA_SOURCES.md
+results/tables/geology_state_transfer_summary.csv,Upstream dataset-specific terms; no additional data licence asserted,See docs/DATA_SOURCES.md
+results/tables/hampi_withheld_case.csv,Mixed-source table; no unified relicensing,"OSM ODbL, Wikidata CC0 and source-specific government terms may apply"
+results/tables/headline_hotspots.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/headline_unavailable_tests.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/heritage_loss_availability.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/high_value_candidate_portfolio.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/high_value_conservation_portfolio.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/historical_context_scope.csv,Mixed-source table; no unified relicensing,"OSM ODbL, Wikidata CC0 and source-specific government terms may apply"
+results/tables/inflation_distance_relationship.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/label_counts.csv,Mixed-source table; no unified relicensing,"OSM ODbL, Wikidata CC0 and source-specific government terms may apply"
+results/tables/landcover_transfer.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/landsat_pilot_trends.csv,Upstream dataset-specific terms; no additional data licence asserted,See docs/DATA_SOURCES.md
+results/tables/lost_settlement_holdout_limitations.csv,Mixed-source table; no unified relicensing,"OSM ODbL, Wikidata CC0 and source-specific government terms may apply"
+results/tables/lost_settlement_holdouts.csv,Mixed-source table; no unified relicensing,"OSM ODbL, Wikidata CC0 and source-specific government terms may apply"
+results/tables/lostscape_pu_spatial_cv.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/macrostrat_coverage.csv,Upstream dataset-specific terms; no additional data licence asserted,See docs/DATA_SOURCES.md
+results/tables/macrostrat_polygon_resolution.csv,Upstream dataset-specific terms; no additional data licence asserted,See docs/DATA_SOURCES.md
+results/tables/megalith_source_bias.csv,Mixed-source table; no unified relicensing,"OSM ODbL, Wikidata CC0 and source-specific government terms may apply"
+results/tables/model_lift_over_random.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/negative_results_summary.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/osm_accessibility_coverage.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables/paper_buffer_sweep_runs.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/paper_buffer_sweep_summary.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/paper_control_ratio_runs.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/paper_control_ratio_summary.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/paper_number_audit.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/paper_number_audit_fold_detail.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/paper_paired_seed_tests.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/pseudo_discovery_cluster_tests.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/pseudo_discovery_scope.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/pseudo_discovery_significance.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/pseudo_discovery_summary.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/public_coarse_scores.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/q1_archaeology_fold_sizes.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/q1_archaeology_paired_tests.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/q1_archaeology_repeated_spatial_cv.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/q1_class_selection.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/q1_class_state_source_counts.csv,Mixed-source table; no unified relicensing,"OSM ODbL, Wikidata CC0 and source-specific government terms may apply"
+results/tables/q1_deduplication_review_counts.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/q1_near_duplicate_audit.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/q1_unavailable_claims.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/q1_water_independent_source_stress_test.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables/q1_water_validation_geometry.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables/real_mechanism_baselines.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/real_mechanism_summary.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/reality_check_model_summary.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/release_evidence_scorecard.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/sanity_checks.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/significance_tests.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/simulation_inflation_regression.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/simulation_inflation_runs.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/simulation_raw_runs.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/simulation_real_overlay.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/simulation_summary.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/site_damage_forecast_cells.csv,Upstream dataset-specific terms; no additional data licence asserted,See docs/DATA_SOURCES.md
+results/tables/site_damage_forecast_model_comparison.csv,Upstream dataset-specific terms; no additional data licence asserted,See docs/DATA_SOURCES.md
+results/tables/site_damage_forecast_scope.csv,Upstream dataset-specific terms; no additional data licence asserted,See docs/DATA_SOURCES.md
+results/tables/site_damage_forecast_selection.csv,Upstream dataset-specific terms; no additional data licence asserted,See docs/DATA_SOURCES.md
+results/tables/source_bias_counts.csv,Mixed-source table; no unified relicensing,"OSM ODbL, Wikidata CC0 and source-specific government terms may apply"
+results/tables/source_bias_transfer_runs.csv,Mixed-source table; no unified relicensing,"OSM ODbL, Wikidata CC0 and source-specific government terms may apply"
+results/tables/source_bias_transfer_summary.csv,Mixed-source table; no unified relicensing,"OSM ODbL, Wikidata CC0 and source-specific government terms may apply"
+results/tables/split_inflation.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/survey_blind_spot_limitations.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/survey_blind_spot_stability.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/survey_blind_spots.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/survey_efficiency.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/survey_efficiency_accessibility.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/survey_efficiency_accessibility_summary.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/survey_effort_model_cv.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/tank_cascade_assumptions.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables/tank_cascade_nodes_generalized.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables/tank_cascade_robustness.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables/tank_detector_spatial_cv_runs.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables/tank_detector_spatial_cv_summary.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables/tank_feature_export_qa.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables/tank_multisource_agreement.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables/tank_pilot_candidates_generalized.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables/tank_reference_coverage.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables/tank_reference_coverage_unique.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables/tank_sample_counts.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables/top_risk_cells_per_state.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/unavailable_experiments.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables/water_segmentation_readiness.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables_v3/phase1_dedup_summary.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v3/phase1_duplicate_pairs.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v3/phase1_inflation_attribution.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v3/phase1_model_runs.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v3/phase1_removed_counts.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v3/phase2_assignment_counts.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v3/phase2_model_runs.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v3/phase3_blocked_tasks.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v3/phase3_matched_contrast_runs.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v3/phase3_matched_contrast_summary.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v3/phase4_dl_feasibility.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v3/phase4_phase3_draw_intervals.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v3/phase4_spatial_block_bootstrap_cis.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted

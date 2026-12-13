@@ -233,3 +233,9 @@
 **Decision:** Publish a coordinate-free four-state environmental feature table and retain raw exports, geometry and all site-linked rows privately.
 **Reason:** This supports reproducibility and feature-distribution analysis while preventing reconstruction of sensitive archaeological locations. Upstream licences remain attached to each source dataset.
 
+## D024 — Public benchmark uses opaque fixed split IDs
+
+**Date:** 2026-12-13
+**Decision:** Release environmental features and the observed primary presence/unlabelled indicator with opaque fixed split IDs, but no coordinates, geometry, names or source-record identifiers.
+**Reason:** This permits exact split reuse and model benchmarking without publishing reconstructable archaeological locations. The random fold remains diagnostic; spatial/state splits remain the evidentiary standard.
+

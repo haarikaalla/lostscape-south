@@ -7,7 +7,7 @@
     "Kerala",
     "Tamil Nadu"
   ],
-  "file_n": 247,
+  "file_n": 249,
   "files": [
     {
       "path": "data/processed/.gitkeep",
@@ -23,6 +23,16 @@
       "path": "data/processed/gee_features_four_states_public.csv.gz",
       "bytes": 1774590,
       "sha256": "03fbf979a58115c3327b9683cd5f4cedb49b282ef1d41a69016b2c346034b8b7"
+    },
+    {
+      "path": "data/processed/generalized_5km_benchmark.csv.gz",
+      "bytes": 1989629,
+      "sha256": "d3645570091a7ac1b181a32dbcd6b6336df73d1990640c3a7931f0147c8cfa53"
+    },
+    {
+      "path": "data/processed/generalized_5km_benchmark_metadata.json",
+      "bytes": 1483,
+      "sha256": "4d4f9b54fc08c95fd7bab0aef35a88560c2af990579f136433d9fad60fddd6f7"
     },
     {
       "path": "data/processed/inventory_coarse_10km.csv",

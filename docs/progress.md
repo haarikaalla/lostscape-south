@@ -250,3 +250,9 @@
 - Included 24 derived optical, SAR, terrain, rainfall, built-context and land-cover attributes per row with source identifiers and regeneration code.
 - Excluded coordinates, geometries, archaeological labels, source records and predictions. Added automated state/count/privacy tests.
 
+## 2026-12-13 — Compact README and public fixed-split benchmark
+
+- Reduced README duplication to one headline-results table and one claim–evidence–file table; moved limitations to the top and added four reproduction tiers.
+- Published a coordinate-free 21,732-row 5-km benchmark with fixed random, 50-km, 100-km, 225-km and state split IDs only after the privacy scan passed.
+- Added a data dictionary, complete Earth Engine asset catalogue, per-table terms register, changelog, security and contribution guidance.
+
