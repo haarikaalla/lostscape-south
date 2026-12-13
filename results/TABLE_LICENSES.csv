@@ -122,6 +122,7 @@ results/tables_v3/phase4_phase3_draw_intervals.csv,Project-produced aggregate; M
 results/tables_v3/phase4_spatial_block_bootstrap_cis.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
 results/tables_v4/alphaearth_probe_runs.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
 results/tables_v4/alphaearth_probe_summary.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/archaeology_osm_water_association.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
 results/tables_v4/item01_model_buffer_sweep.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
 results/tables_v4/item02_stratified_inflation.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
 results/tables_v4/item03_buffer_control_sweeps.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
@@ -137,6 +138,8 @@ results/tables_v4/item12_inflation_regression.csv,Project-produced aggregate; MI
 results/tables_v4/item13_adversarial_area_applicability.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
 results/tables_v4/item14_weighted_conformal.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
 results/tables_v4/item15_budgeted_survey_selection.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/water_cross_sensor_correlations.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
+results/tables_v4/water_cross_sensor_disagreement.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
 results/tables_v4/water_segmentation_geometry_audit.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
 results/tables_v4/water_segmentation_loso.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content
 results/tables_v4/water_segmentation_loso_summary.csv,OSM ODbL 1.0 plus applicable Earth Engine upstream terms,Attribution and share-alike may apply to OSM-derived database content

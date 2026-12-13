@@ -1,0 +1,65 @@
+state,layer_a,layer_b,spearman_r,sample_n
+Andhra Pradesh,JRC occurrence,JRC occurrence,1.0000000000000002,603
+Andhra Pradesh,JRC occurrence,S2 water frequency,0.5855511205887726,603
+Andhra Pradesh,JRC occurrence,Post MNDWI,0.3420245674486669,603
+Andhra Pradesh,JRC occurrence,SAR water proxy,0.6203556354449415,603
+Andhra Pradesh,S2 water frequency,JRC occurrence,0.5855511205887726,603
+Andhra Pradesh,S2 water frequency,S2 water frequency,1.0,603
+Andhra Pradesh,S2 water frequency,Post MNDWI,0.7200985879090762,603
+Andhra Pradesh,S2 water frequency,SAR water proxy,0.6529340036346793,603
+Andhra Pradesh,Post MNDWI,JRC occurrence,0.3420245674486669,603
+Andhra Pradesh,Post MNDWI,S2 water frequency,0.7200985879090762,603
+Andhra Pradesh,Post MNDWI,Post MNDWI,1.0,603
+Andhra Pradesh,Post MNDWI,SAR water proxy,0.5342658667674587,603
+Andhra Pradesh,SAR water proxy,JRC occurrence,0.6203556354449415,603
+Andhra Pradesh,SAR water proxy,S2 water frequency,0.6529340036346795,603
+Andhra Pradesh,SAR water proxy,Post MNDWI,0.5342658667674587,603
+Andhra Pradesh,SAR water proxy,SAR water proxy,1.0,603
+Karnataka,JRC occurrence,JRC occurrence,1.0,609
+Karnataka,JRC occurrence,S2 water frequency,0.7708404623150625,609
+Karnataka,JRC occurrence,Post MNDWI,0.055288840877811087,609
+Karnataka,JRC occurrence,SAR water proxy,0.707651987878371,609
+Karnataka,S2 water frequency,JRC occurrence,0.7708404623150625,609
+Karnataka,S2 water frequency,S2 water frequency,0.9999999999999999,609
+Karnataka,S2 water frequency,Post MNDWI,0.7476839703943565,609
+Karnataka,S2 water frequency,SAR water proxy,0.6766979900679645,609
+Karnataka,Post MNDWI,JRC occurrence,0.055288840877811087,609
+Karnataka,Post MNDWI,S2 water frequency,0.7476839703943564,609
+Karnataka,Post MNDWI,Post MNDWI,0.9999999999999999,609
+Karnataka,Post MNDWI,SAR water proxy,0.6506045002273915,609
+Karnataka,SAR water proxy,JRC occurrence,0.707651987878371,609
+Karnataka,SAR water proxy,S2 water frequency,0.6766979900679645,609
+Karnataka,SAR water proxy,Post MNDWI,0.6506045002273915,609
+Karnataka,SAR water proxy,SAR water proxy,0.9999999999999999,609
+Kerala,JRC occurrence,JRC occurrence,0.9999999999999999,601
+Kerala,JRC occurrence,S2 water frequency,0.8009852187046935,601
+Kerala,JRC occurrence,Post MNDWI,-0.0515972073398729,601
+Kerala,JRC occurrence,SAR water proxy,0.7985282088313663,601
+Kerala,S2 water frequency,JRC occurrence,0.8009852187046935,601
+Kerala,S2 water frequency,S2 water frequency,1.0,601
+Kerala,S2 water frequency,Post MNDWI,0.321618161322553,601
+Kerala,S2 water frequency,SAR water proxy,0.2811687458625269,601
+Kerala,Post MNDWI,JRC occurrence,-0.0515972073398729,601
+Kerala,Post MNDWI,S2 water frequency,0.321618161322553,601
+Kerala,Post MNDWI,Post MNDWI,1.0,601
+Kerala,Post MNDWI,SAR water proxy,0.24595839713434425,601
+Kerala,SAR water proxy,JRC occurrence,0.7985282088313663,601
+Kerala,SAR water proxy,S2 water frequency,0.2811687458625268,601
+Kerala,SAR water proxy,Post MNDWI,0.24595839713434425,601
+Kerala,SAR water proxy,SAR water proxy,1.0,601
+Tamil Nadu,JRC occurrence,JRC occurrence,1.0,605
+Tamil Nadu,JRC occurrence,S2 water frequency,0.7734623093623257,605
+Tamil Nadu,JRC occurrence,Post MNDWI,0.3479433328192572,605
+Tamil Nadu,JRC occurrence,SAR water proxy,0.6625855119478942,605
+Tamil Nadu,S2 water frequency,JRC occurrence,0.7734623093623257,605
+Tamil Nadu,S2 water frequency,S2 water frequency,1.0,605
+Tamil Nadu,S2 water frequency,Post MNDWI,0.7159786822025898,605
+Tamil Nadu,S2 water frequency,SAR water proxy,0.5926380936708484,605
+Tamil Nadu,Post MNDWI,JRC occurrence,0.3479433328192572,605
+Tamil Nadu,Post MNDWI,S2 water frequency,0.7159786822025898,605
+Tamil Nadu,Post MNDWI,Post MNDWI,1.0,605
+Tamil Nadu,Post MNDWI,SAR water proxy,0.4902087981224371,605
+Tamil Nadu,SAR water proxy,JRC occurrence,0.6625855119478942,605
+Tamil Nadu,SAR water proxy,S2 water frequency,0.5926380936708483,605
+Tamil Nadu,SAR water proxy,Post MNDWI,0.4902087981224371,605
+Tamil Nadu,SAR water proxy,SAR water proxy,1.0,605

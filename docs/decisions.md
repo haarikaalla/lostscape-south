@@ -257,3 +257,9 @@
 
 **Reason:** genuine polygon masks make pixel IoU measurable, but OSM-derived labels remain source-dependent and cannot date water structures. The single-seed run is a limited-budget pilot; Kerala's 14 patches are explicitly unreliable.
 
+## 2026-12-13 — Treat water proximity and sensor disagreement as diagnostics
+
+**Decision:** publish matched, coordinate-free water-context associations and cross-sensor rank disagreement. Apply the existing `n<20` state reliability rule.
+
+**Reason:** these analyses provide practical survey and QA information from approved data, but OSM water can be modern and none of the sensor layers is independent archaeological truth. They cannot establish antiquity, function or causal settlement choice.
+

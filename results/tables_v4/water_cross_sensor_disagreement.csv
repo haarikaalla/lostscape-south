@@ -1,0 +1,9 @@
+state,label,sample_n,disagreement_mean,disagreement_median,label_type
+Andhra Pradesh,0,300,0.17435458307222018,0.17120221525006551,sampled control
+Andhra Pradesh,1,303,0.1652379305866723,0.1482027984313851,OSM/documentary water reference
+Karnataka,0,300,0.15808877637799704,0.15912781993195044,sampled control
+Karnataka,1,309,0.18103995122319805,0.1755372864005507,OSM/documentary water reference
+Kerala,0,300,0.22650427867730186,0.21267305851299617,sampled control
+Kerala,1,301,0.2093132893636966,0.20156017094308543,OSM/documentary water reference
+Tamil Nadu,0,300,0.1736447611077041,0.16257401182259193,sampled control
+Tamil Nadu,1,305,0.17908944335667368,0.17266465180916954,OSM/documentary water reference

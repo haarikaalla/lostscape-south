@@ -7,7 +7,7 @@
     "Kerala",
     "Tamil Nadu"
   ],
-  "file_n": 321,
+  "file_n": 327,
   "files": [
     {
       "path": "data/processed/.gitkeep",
@@ -101,8 +101,8 @@
     },
     {
       "path": "results/figures/fine_scale_model_comparison.svg",
-      "bytes": 47821,
-      "sha256": "bf841001eac4f7edf47d30cadfe5e318f2c276b90eac8351a8c19d8ca79cecb3"
+      "bytes": 48687,
+      "sha256": "f9be83f723a2332f839c01bfb0350a62931b56a942707734c0d633a5ba08b537"
     },
     {
       "path": "results/figures/fine_spatial_conformal.pdf",
@@ -116,8 +116,8 @@
     },
     {
       "path": "results/figures/fine_spatial_conformal.svg",
-      "bytes": 33406,
-      "sha256": "03216a0e8bb52f585cd8914b394130908f2ff713335a95c4be43519a8f5a5575"
+      "bytes": 34126,
+      "sha256": "203f3f4e4bb72568f69c4c7c21ae32be59bfff6a0abcf553a66fb1deec6e385e"
     },
     {
       "path": "results/figures/four_state_evidence_dashboard.pdf",
@@ -131,8 +131,8 @@
     },
     {
       "path": "results/figures/four_state_evidence_dashboard.svg",
-      "bytes": 79807,
-      "sha256": "a0f2ed17bcc6e635ad1b9254686a13bb14f1892c7a41017a186f1434adbe3902"
+      "bytes": 78413,
+      "sha256": "2b9f05f7bcd31c00db72594004a1b59140654a89cb8a61fe8583033e6025831a"
     },
     {
       "path": "results/figures/geology_sensitivity.pdf",
@@ -226,8 +226,8 @@
     },
     {
       "path": "results/figures/model_stack_architecture.svg",
-      "bytes": 80682,
-      "sha256": "7619db68a00956fc5170a490e4c1edd86afa3c9646aadb20d7c7066e88902787"
+      "bytes": 79338,
+      "sha256": "1278a7345865224d62e20dd6ef72088abeccc151a9779e51694975a0b3825754"
     },
     {
       "path": "results/figures/negative_results_summary.pdf",
@@ -241,8 +241,8 @@
     },
     {
       "path": "results/figures/negative_results_summary.svg",
-      "bytes": 65038,
-      "sha256": "0c21911b8edad603d02a7604c4d469cfeeb79961aebeffa4aacfbf35067271b2"
+      "bytes": 65768,
+      "sha256": "3949d539437a1cab9ae4754fc3882339c920a7013fcb7ce3db4b48ef3535e2d0"
     },
     {
       "path": "results/figures/pseudo_discovery_tests.pdf",
@@ -311,8 +311,8 @@
     },
     {
       "path": "results/figures/reality_check_lift_forest.svg",
-      "bytes": 33385,
-      "sha256": "1ac5a7af27e9e1ee6cd1dca757069cbccafc4e82a355dfc6f60fd353fc49a893"
+      "bytes": 34043,
+      "sha256": "d45bbc469c85752cab42f358cee2bf4901615fed78d564eb5b7155cb9c03987f"
     },
     {
       "path": "results/figures/release_evidence_scorecard.pdf",
@@ -396,8 +396,8 @@
     },
     {
       "path": "results/figures/source_bias.svg",
-      "bytes": 35888,
-      "sha256": "fc7952acca301a4b0735e1ef4de6d3afe81cbea03b15f725ffa74604a40b1f8a"
+      "bytes": 36658,
+      "sha256": "b2e833e370f9a9e056c2a6ca1cd7fb9362e2da7a54758ff88c83a04e3188e8ff"
     },
     {
       "path": "results/figures/split_inflation.pdf",
@@ -411,8 +411,8 @@
     },
     {
       "path": "results/figures/split_inflation.svg",
-      "bytes": 34542,
-      "sha256": "0e53fe4867b08019c25007df8ffbf791f493c8f3353faf4286ca48d88d6270a1"
+      "bytes": 35201,
+      "sha256": "f36778aab484e9c7bc00a5d9288ea81812b919d988e00ccc13a74a6e6b68b8bd"
     },
     {
       "path": "results/figures/survey_blind_spots.pdf",
@@ -446,8 +446,8 @@
     },
     {
       "path": "results/figures/survey_efficiency_accessibility.svg",
-      "bytes": 45862,
-      "sha256": "6c74644384cd44c8667fc7978abd8c848eb37613c3fa16b19964db4600b78a2a"
+      "bytes": 46737,
+      "sha256": "e3a3fc3296d57817cee362255d094e8a0babc8069da1fcc9996c0f741fbf1bcd"
     },
     {
       "path": "results/figures/survey_effort_model_transfer.pdf",
@@ -780,6 +780,21 @@
       "sha256": "997f7bbbce9b6800cecef24c31dd841c82c99fb6d5d7d2774b6029ad5daf4894"
     },
     {
+      "path": "results/figures/v4_water_archaeology_landscape.pdf",
+      "bytes": 25964,
+      "sha256": "212b2beb6e8e03fd9e0354020914a90b86607fe71bae35a0c1a50b6a1bba371f"
+    },
+    {
+      "path": "results/figures/v4_water_archaeology_landscape.png",
+      "bytes": 227149,
+      "sha256": "aaa60b436a212f2eaca3254e734705025ea1a720b13cc7e330f6d8add856da11"
+    },
+    {
+      "path": "results/figures/v4_water_archaeology_landscape.svg",
+      "bytes": 76136,
+      "sha256": "e08e4c0b0cda378fcd74c13036883426656c5d42063fdcf45d465335d0501087"
+    },
+    {
       "path": "results/figures/v4_water_segmentation.pdf",
       "bytes": 38800,
       "sha256": "3e3e447c6f4e7621b311c26df22abc2dc98412c3d95c46947336f5787bf22fce"
@@ -806,8 +821,8 @@
     },
     {
       "path": "results/figures/validation_scheme.svg",
-      "bytes": 27600,
-      "sha256": "a6dedd748a598475ce9730829ec26752bcac7b0379e4725c38cee0cd1400a7db"
+      "bytes": 28209,
+      "sha256": "048207e56751ab639e10a3d1dbf40057b46a2c5286dce9a9f03b3121b58e6f8f"
     },
     {
       "path": "results/figures/water_segmentation_readiness.pdf",
@@ -1231,8 +1246,8 @@
     },
     {
       "path": "results/tables/release_evidence_scorecard.csv",
-      "bytes": 1526,
-      "sha256": "0344d834c6bf70f88fa22bc2568bd4aabb8f631af527153607cde4b0e2a165e6"
+      "bytes": 1835,
+      "sha256": "148199b131701e2366b4565d99239a9dc3290c77f5601430e1f00169e2aa41cf"
     },
     {
       "path": "results/tables/sanity_checks.csv",
@@ -1511,8 +1526,8 @@
     },
     {
       "path": "results/tables_v4/PHASE_LOG.md",
-      "bytes": 2780,
-      "sha256": "3a741a0bf0c61a5e62eb623f9b05bbf3f15c9900b1c23219e65ba7adf4f57ac9"
+      "bytes": 3271,
+      "sha256": "cf1e1a9ccb898ee0ce9e576109035f6a2aee260e28ab7b31a353bac8e652c257"
     },
     {
       "path": "results/tables_v4/alphaearth_probe_runs.csv",
@@ -1523,6 +1538,11 @@
       "path": "results/tables_v4/alphaearth_probe_summary.csv",
       "bytes": 541,
       "sha256": "d368304498e10b9b51b6f3407df7d273a96b4e290ea256b6c4c26998a2772afd"
+    },
+    {
+      "path": "results/tables_v4/archaeology_osm_water_association.csv",
+      "bytes": 867,
+      "sha256": "59cd723b4d964f7a9a2035da5c76900a809674d71946b66362893dc88464d5a8"
     },
     {
       "path": "results/tables_v4/item01_model_buffer_sweep.csv",
@@ -1598,6 +1618,16 @@
       "path": "results/tables_v4/item15_budgeted_survey_selection.csv",
       "bytes": 10708,
       "sha256": "bf8ee1cc3956a8a9a45bbd480a11403044de1886ac34c7876047b64fa0202c66"
+    },
+    {
+      "path": "results/tables_v4/water_cross_sensor_correlations.csv",
+      "bytes": 3993,
+      "sha256": "bcdedb661859a80fa17beda1d50e99a00411451e44402f30e31d64a909b3050f"
+    },
+    {
+      "path": "results/tables_v4/water_cross_sensor_disagreement.csv",
+      "bytes": 711,
+      "sha256": "d10782dc518da2a1490b969cc54cae729593ec17dd3895a8d30dc9d568fd2213"
     },
     {
       "path": "results/tables_v4/water_segmentation_geometry_audit.csv",

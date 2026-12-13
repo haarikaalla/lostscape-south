@@ -1,0 +1,5 @@
+state,positive_cells,median_matched_pairs,median_distance_difference_km,ci_low,ci_high,probability_no_closer,reliable_n20,interpretation
+Andhra Pradesh,6,6,6.59895986833952,-1.624090514641222,11.70359824496166,0.09369063093690631,False,negative means documented-site cells are closer to OSM water than matched controls
+Karnataka,6,6,-0.03115036122665371,-6.42724022520501,8.888123665961814,0.503949605039496,False,negative means documented-site cells are closer to OSM water than matched controls
+Kerala,8,8,-0.34216044115038136,-0.723259129753673,-0.07924469129238478,0.032396760323967606,False,negative means documented-site cells are closer to OSM water than matched controls
+Tamil Nadu,120,120,-2.9035874847045413,-3.796324947687495,-2.0829236014430865,9.999000099990002e-05,True,negative means documented-site cells are closer to OSM water than matched controls

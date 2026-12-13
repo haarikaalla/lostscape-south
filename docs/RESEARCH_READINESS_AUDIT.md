@@ -39,6 +39,8 @@ This audit evaluates whether the repository supports a strong remote-sensing/ML 
 | Basin/ecoregion holdouts | Still unavailable | No approved assignment layers (`item04_basin_ecoregion_holdouts.csv`) |
 | Ranking stability | Partially solved | Top-50 seed stability exists; cross-model/buffer archive absent (`item05_ranking_stability.csv`) |
 | Water segmentation | Limited pilot complete | 302 verified OSM-derived masks; single-seed LOSO U-Net mostly did not beat NDWI; Kerala n=14 unreliable (`water_segmentation_loso_summary.csv`) |
+| Archaeology–water landscape association | Complete with state reliability limits | Matched analysis is reliable only for Tamil Nadu; it cannot date mapped water or establish causal settlement choice |
+| Multi-sensor water disagreement | Complete as diagnostic | State-stratified JRC/Sentinel/SAR agreement; no layer is treated as independent ground truth |
 | Broad patches/embeddings | Partially solved | Narrow AlphaEarth probe executed; broad matched experiment remains unavailable (`alphaearth_probe_summary.csv`) |
 | Temporal holdout | Still unavailable | Zero verified years (`item08_temporal_holdout.csv`) |
 | Burial cluster size | Solved as derived sensitivity | DBSCAN at 5/10/25 km, explicitly not recorded size (`item09_derived_burial_cluster_size.csv`) |

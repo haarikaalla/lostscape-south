@@ -276,3 +276,10 @@
 - Evaluated a small early-stopped U-Net against a validation-tuned NDWI baseline using leave-one-state-out tests. The U-Net generally did not beat NDWI; Kerala is unreliable at n=14.
 - Public results contain aggregate metrics and a non-geolocated example only. They establish mapped-water boundary screening, not antiquity or archaeological identity.
 
+## 2026-12-13 — Water landscape association and disagreement
+
+- Added matched documented-site versus control distances to mapped OSM water, controlling within state, land cover and elevation strata and matching built context.
+- Only Tamil Nadu meets the ≥20-positive reliability gate; AP, Karnataka and Kerala remain explicitly unreliable.
+- Added four-layer, state-stratified rank disagreement for JRC occurrence, Sentinel-2 water frequency, post-monsoon MNDWI and Sentinel-1 backscatter.
+- Interpreted both as landscape/data-quality diagnostics, never as antiquity, discovery or causation.
+
