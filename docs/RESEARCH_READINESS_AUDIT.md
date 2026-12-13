@@ -20,7 +20,7 @@ This audit evaluates whether the repository supports a strong remote-sensing/ML 
 
 | Gap | Why it matters | Minimum completion standard |
 |---|---|---|
-| Broad-task 10-m patches and pretrained embeddings | Narrow megalith patches exist, but no broad-task export or Satellite Embedding export exists | Matched broad labels/patches and licensed weights or approved Earth Engine embedding export |
+| Broad-task 10-m patches and pretrained embeddings | Real AlphaEarth embeddings now exist for the narrow megalith benchmark only | Matched broad labels/patches and licensed Prithvi/Clay weights remain unavailable |
 | Independent expert review | Model rank is not archaeological identification | Blinded review of real chips, controls, inter-rater agreement and precision at k |
 | Prospective field validation | Retrospective recovery can overestimate operational value | Freeze candidates before permitted survey; report every visited cell and outcome |
 | Validated quarry-change labels | Bare ground is not equivalent to quarrying or damage | At least 100 independently checked cells and temporal backtest |
@@ -39,7 +39,7 @@ This audit evaluates whether the repository supports a strong remote-sensing/ML 
 | Basin/ecoregion holdouts | Still unavailable | No approved assignment layers (`item04_basin_ecoregion_holdouts.csv`) |
 | Ranking stability | Partially solved | Top-50 seed stability exists; cross-model/buffer archive absent (`item05_ranking_stability.csv`) |
 | Water segmentation | Still unavailable | Zero verified masks (`item06_water_segmentation.csv`) |
-| Broad patches/embeddings | Still unavailable | No broad patch/embedding export (`item07_broad_patches_embeddings.csv`) |
+| Broad patches/embeddings | Partially solved | Narrow AlphaEarth probe executed; broad matched experiment remains unavailable (`alphaearth_probe_summary.csv`) |
 | Temporal holdout | Still unavailable | Zero verified years (`item08_temporal_holdout.csv`) |
 | Burial cluster size | Solved as derived sensitivity | DBSCAN at 5/10/25 km, explicitly not recorded size (`item09_derived_burial_cluster_size.csv`) |
 | Local geology | Partially solved/null retained | Macrostrat null; no approved finer layer (`item10_local_geology.csv`) |

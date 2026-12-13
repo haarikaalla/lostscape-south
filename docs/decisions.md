@@ -245,3 +245,9 @@
 **Decision:** Generate a traceable artifact for every requested V4 item, but mark analyses partial or unavailable when approved inputs do not support the requested comparison.
 **Reason:** Reusing non-comparable predictions or inventing basin, mask, year, route, embedding or subtype labels would violate the project’s evidence and privacy rules.
 
+## 2026-12-13 — Use analysis-ready AlphaEarth embeddings without model weights
+
+**Decision:** use Earth Engine asset `GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL` (2024, CC BY 4.0) at the already approved private sample locations. Release only aggregate evaluation.
+
+**Reason:** this adds a real modern remote-sensing representation without downloading third-party model weights or manufacturing patch labels. The experiment is explicitly narrow and unbuffered within existing 225-km groups; it does not close the broad-task or segmentation gaps.
+

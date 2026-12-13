@@ -33,6 +33,7 @@ Access date for Phase 1 sources: **2026-11-10**.
 | JRC Global Surface Water v1.4 | Earth Engine `JRC/GSW1_4/GlobalSurfaceWater` | 1984–2021 occurrence, seasonality, recurrence and maximum extent | Copernicus/JRC open data; attribution required | Independent water reference/comparison features for the tank pilot |
 | Sentinel-2 SR Harmonized — tank pilot | Earth Engine `COPERNICUS/S2_SR_HARMONIZED` | 2019-01-01 to 2026-11-10; dry and post-monsoon statistics at 30 m sample scale | Copernicus Sentinel data terms | Seasonal NDWI/MNDWI/NDVI and water-frequency features |
 | Sentinel-1 GRD — tank pilot | Earth Engine `COPERNICUS/S1_GRD` | 2019-01-01 to 2026-11-10; VV/VH median and variability | Copernicus Sentinel data terms | Radar water/context features |
+| AlphaEarth Foundations Satellite Embedding | Earth Engine `GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL` | 2024 annual 64-dimensional embedding at 10 m; accessed 2026-12-13 | CC BY 4.0; produced by Google and Google DeepMind | Narrow megalith linear-probe and gradient-boosting comparison; embeddings are features, not labels |
 
 ## Public derived four-state feature table
 

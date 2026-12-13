@@ -1,2 +1,2 @@
-item,status,reason
-7,unavailable,No broad-site patch export or Satellite Embedding export exists; pretrained weights were not approved/downloaded.
+item,status,reason,evidence
+7,partially solved,"A real 2024 AlphaEarth Satellite Embedding probe was run on the narrow megalith sample with existing 225-km spatial groups. Broad-site matched patches and buffered foundation-encoder comparisons remain unavailable.",alphaearth_probe_summary.csv

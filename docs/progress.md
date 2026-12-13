@@ -263,3 +263,9 @@
 - Added DBSCAN burial/megalith cluster-size sensitivity at 5, 10 and 25 km. Values are explicitly derived and highly radius-dependent, not recorded archaeological cluster sizes.
 - Retained existing buffer, control-ratio, source, stability, geology, inflation-regression and survey-budget evidence. Missing common predictions, masks, years, layers, embedding exports and weighted-conformal design are marked partial or unavailable.
 
+## 2026-12-13 — AlphaEarth embedding comparison
+
+- Exported the 2024 64-band AlphaEarth Satellite Embedding for 696 existing private sample locations; coordinates remain gitignored.
+- Ran five-seed linear and gradient-boosting probes with the existing 225-km spatial groups and produced public aggregate tables and a three-format figure.
+- Marked the result partial: the broad-site patch task and genuinely buffered foundation-encoder comparison remain unavailable.
+

@@ -1,0 +1,3 @@
+model,pr_auc_mean,pr_auc_sd,roc_auc_mean,positive_n_min,prevalence_mean,pr_auc_ci_low,pr_auc_ci_high,scope
+alphaearth_gradient_boosting,0.31475329090522736,0.26427116215652036,0.5791003625292463,23,0.25502037609859085,0.19039455801191518,0.4500683974020447,narrow megalith benchmark; unbuffered 225-km groups; 2024 embeddings
+alphaearth_linear_probe,0.28876312275871974,0.22957257934382838,0.46599374936878246,23,0.25502037609859085,0.18041798223745964,0.4060656965835372,narrow megalith benchmark; unbuffered 225-km groups; 2024 embeddings

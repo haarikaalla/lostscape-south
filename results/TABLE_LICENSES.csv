@@ -120,6 +120,8 @@ results/tables_v3/phase3_matched_contrast_summary.csv,Project-produced aggregate
 results/tables_v3/phase4_dl_feasibility.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
 results/tables_v3/phase4_phase3_draw_intervals.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
 results/tables_v3/phase4_spatial_block_bootstrap_cis.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/alphaearth_probe_runs.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
+results/tables_v4/alphaearth_probe_summary.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
 results/tables_v4/item01_model_buffer_sweep.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
 results/tables_v4/item02_stratified_inflation.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted
 results/tables_v4/item03_buffer_control_sweeps.csv,Project-produced aggregate; MIT covers code only,No additional dataset licence asserted

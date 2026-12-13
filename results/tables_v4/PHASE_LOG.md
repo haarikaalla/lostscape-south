@@ -8,7 +8,8 @@
 | 4 | unavailable | `item04_basin_ecoregion_holdouts.csv` | No approved basin or ecoregion assignment exists in the current inputs. |
 | 5 | partially solved | `item05_ranking_stability.csv` | Top-50 seed stability exists; common cross-model/buffer cell predictions do not. |
 | 6 | unavailable | `item06_water_segmentation.csv` | 28,019 ways/relations are candidates, but zero verified closed geometries or raster masks exist; Overpass pilot timed out. |
-| 7 | unavailable | `item07_broad_patches_embeddings.csv` | No broad-site patch export or Satellite Embedding export exists; pretrained weights were not approved/downloaded. |
+| 7 | partially solved | `item07_broad_patches_embeddings.csv`, `alphaearth_probe_summary.csv` | Real 2024 AlphaEarth embeddings evaluated on the narrow sample. Broad-site patches and licensed Prithvi/Clay comparisons remain unavailable. |
+| 7a | completed with weak result | `alphaearth_probe_runs.csv` | AlphaEarth probes used five seeds and existing 225-km groups; large variability and unbuffered folds limit inference. |
 | 8 | unavailable | `item08_temporal_holdout.csv` | Zero primary labels have a verified discovery/documentation year; OSM edit time is not discovery time. |
 | 9 | solved as derived sensitivity | `item09_derived_burial_cluster_size.csv` | Cluster size is algorithmically derived, not a recorded archaeological attribute. |
 | 10 | partially solved | `item10_local_geology.csv` | Macrostrat coarse-layer null result retained; no finer approved lithology is locally available. |
