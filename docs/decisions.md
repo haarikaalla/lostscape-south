@@ -215,3 +215,9 @@
 **Decision:** Display broad archaeology, mapped-water screening and narrow-patch CNN evidence for all four states in one dashboard, but never combine their scores or imply that they share labels. Treat the early-stopped CNN as a negative/underpowered experiment.
 **Reason:** The tasks have different observability and reference construction. Combining them would create a misleading four-state headline. The strict spatial CNN result is below prevalence and the state-transfer patch tests do not meet adequate positive-count support.
 
+## D021 — Require verified boundaries before water-segmentation claims
+
+**Date:** 2026-12-13
+**Decision:** Treat OSM ways and relations only as candidates for boundary retrieval. Do not infer polygon masks from centroids or report U-Net/SegFormer/IoU results before geometry validation and spatially disjoint mask construction.
+**Reason:** Centroid classification measures reference-level discrimination, not boundary delineation. Converting it into a segmentation claim would fabricate pixel labels and overstate the evidence.
+

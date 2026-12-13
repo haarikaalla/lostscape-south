@@ -1,4 +1,4 @@
-.PHONY: inventory gee-submit gee-status simulation cnn-converged release-assets test privacy all
+.PHONY: inventory gee-submit gee-status simulation cnn-converged water-segmentation-readiness release-assets test privacy all
 
 inventory:
 	python -m src.data.build_inventory
@@ -17,6 +17,9 @@ simulation:
 
 cnn-converged:
 	python -m src.models.converged_cnn_experiment
+
+water-segmentation-readiness:
+	python -m src.eval.water_segmentation_readiness
 
 release-assets:
 	python -m src.viz.public_release_assets

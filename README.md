@@ -67,6 +67,7 @@ The public-safe four-state pilot, fine-resolution benchmark and synthetic valida
 | Water-reference detector and DEM cascade proxy | Pilot complete, Evidence Level 1 | No antiquity or engineered-connectivity claim |
 | Fine broad-task foundation-model comparison | Not completed | Matched broad-site 10-m patches and approved pretrained stack are unavailable |
 | Water segmentation | Not completed | Available labels are centroids, not polygon masks suitable for IoU training |
+| Water-segmentation readiness | Audited | 28,019 of 28,156 OSM reference objects are ways/relations potentially eligible for boundary retrieval, but zero closed geometries or raster masks are verified; no IoU is claimed |
 | Temporal discovery holdout, field/expert validation and protected-site gap | Unavailable | Required dates, completed human review, field outcomes or approved polygons are absent |
 
 All requested V3 phases that could be executed from the approved local evidence are complete. Blocked items are retained as explicit unavailable results rather than replaced with synthetic labels or unsupported claims. The detailed phase-by-phase record is [`results/tables_v3/PHASE_LOG.md`](results/tables_v3/PHASE_LOG.md).
@@ -207,6 +208,7 @@ Set `gee.project` in `config.yaml` to a registered noncommercial Earth Engine pr
 - Complete public artifact catalogue: `results/RESULTS_INDEX.md`
 - Implemented-model and evidence-flow diagrams: `results/figures/model_stack_architecture.*`, `docs/ALGORITHM_FLOW.md`
 - Four-state archaeology, water and CNN dashboard: `results/figures/four_state_evidence_dashboard.*`
+- Water-segmentation geometry audit: `results/figures/water_segmentation_readiness.*`, `docs/WATER_SEGMENTATION_PROTOCOL.md`
 - Five-seed spatial/state evaluation tables: `results/tables/`
 - Result-led state profiles and negative findings: `results/state_profiles/HEADLINE_FINDINGS_ATLAS.md`
 - Generalized candidate and conservation portfolios: `results/tables/high_value_candidate_portfolio.csv`, `results/tables/high_value_conservation_portfolio.csv`

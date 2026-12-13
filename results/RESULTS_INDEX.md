@@ -21,7 +21,7 @@ Generated from tracked public-safe artifacts. Exact archaeological coordinates a
 - [`risk_priority_map.png`](maps/risk_priority_map.png)
 - [`uncertainty_map.png`](maps/uncertainty_map.png)
 
-## Aggregate tables (118 CSV files)
+## Aggregate tables (119 CSV files)
 
 ### V3 preregistered tables
 
@@ -146,8 +146,9 @@ Generated from tracked public-safe artifacts. Exact archaeological coordinates a
 - [`tank_sample_counts.csv`](tables/tank_sample_counts.csv)
 - [`top_risk_cells_per_state.csv`](tables/top_risk_cells_per_state.csv)
 - [`unavailable_experiments.csv`](tables/unavailable_experiments.csv)
+- [`water_segmentation_readiness.csv`](tables/water_segmentation_readiness.csv)
 
-## Figure inventory (39 PNG previews)
+## Figure inventory (40 PNG previews)
 
 - [`ablations.png`](figures/ablations.png)
 - [`buffer_distance_sweep.png`](figures/buffer_distance_sweep.png)
@@ -188,3 +189,4 @@ Generated from tracked public-safe artifacts. Exact archaeological coordinates a
 - [`v3_split_inflation.png`](figures/v3_split_inflation.png)
 - [`v3_state_transfer.png`](figures/v3_state_transfer.png)
 - [`validation_scheme.png`](figures/validation_scheme.png)
+- [`water_segmentation_readiness.png`](figures/water_segmentation_readiness.png)

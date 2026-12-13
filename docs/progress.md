@@ -232,3 +232,9 @@
 - The strict Tamil Nadu spatial result was negative (mean PR-AUC 0.21592 versus 0.25 prevalence). Andhra Pradesh, Karnataka and Kerala state holdouts contain only 4, 5 and 6 positive patches; the Tamil Nadu holdout trains on only 15 positives. These results do not establish deep-learning transfer.
 - Added a complete public results index, executable architecture/algorithm diagrams and explicit unavailable status for foundation encoders and water segmentation.
 
+## 2026-12-13 — Water-segmentation evidence gate
+
+- Audited the existing 28,156-object OSM water-reference archive without downloading new data.
+- Found 28,019 way/relation objects potentially eligible for boundary retrieval across all four states, but the stored archive contains centroids only.
+- Added a coordinate-free readiness table, publication-quality figure and a leakage-safe polygon-to-mask/U-Net protocol. Pixel-level IoU remains unavailable until real closed geometries and matched raster masks exist.
+
