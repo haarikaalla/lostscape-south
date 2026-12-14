@@ -11,6 +11,17 @@ This file separates documented historical places from LostScape-South model outp
 | Tamil Nadu | The Great Living Chola Temples document major royal centres and architectural achievements of the Chola empire. | UNESCO World Heritage Centre, *Great Living Chola Temples*, https://whc.unesco.org/en/list/250/ (accessed 2026-11-10) | Historical context only. These known monuments are not new model discoveries and do not label nearby candidates as Chola. |
 | Kerala | The Government of Kerala's Muziris Heritage Project documents the North Paravur–Kodungallur heritage landscape and its association with long-distance trade and Chera history. | Kerala Tourism, *Muziris Heritage Conservation Project*, https://www.keralatourism.org/muziris/muziris-project (accessed 2026-11-10) | Historical context only. The project has not localized ancient Muziris, reconstructed its extent, or assigned candidate cells to the Chera polity. |
 
+## Present-status terminology
+
+| State | Reference landscape | Permitted description in this project | Description not supported |
+|---|---|---|---|
+| Karnataka | Hampi/Vijayanagara | Known and protected archaeological remains of a former capital; used as a withheld validation case | Newly discovered or vanished city |
+| Andhra Pradesh | Amaravati | Known, officially managed archaeological landscape | Lost city localized by the model |
+| Tamil Nadu | Great Living Chola Temples | Known surviving monumental centres used as historical context | Lost Chola city or empire discovered |
+| Kerala | Muziris heritage landscape | Historically documented trade landscape whose ancient localization is not resolved by this project | Model-confirmed location or vanished city |
+
+No approved result table demonstrates that a city disappeared between historical and current imagery. Such a statement requires a dated historical feature, reproducible georeferencing, current-image verification and preferably field evidence. Consequently, the repository reports known ruins and unresolved historical landscapes separately from model candidates.
+
 ## What remote sensing and machine learning identify here
 
 The system ranks coarse cells by similarity to the environmental and Earth-observation contexts of open-inventory records. Inputs include seasonal Sentinel-2 vegetation and water indices, Sentinel-1 backscatter, terrain, rainfall, land cover, built probability, and Landsat change summaries. Logistic regression, random forest, histogram gradient boosting, positive–unlabeled bagging, calibration, conformal diagnostics, and ensemble uncertainty are evaluated with spatial/state holdouts.

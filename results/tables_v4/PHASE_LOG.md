@@ -18,5 +18,5 @@
 | 13 | solved | `item13_adversarial_area_applicability.csv` | State-transfer covariate shift measured without coordinates in public outputs. |
 | 14 | unavailable | `item14_weighted_conformal.csv` | Existing conformal results are unweighted; no validated covariate-shift weighting scheme was preregistered for these folds. |
 | 15 | partially solved | `item15_budgeted_survey_selection.csv` | Random, road, settlement and LostScape strategies exist; common nearest-site row unavailable. |
-| 16 | solved with state reliability limits | `archaeology_osm_water_association.csv` | Matched state/land-cover/elevation analysis; only Tamil Nadu has ≥20 positive cells. Association does not establish antiquity or causation. |
+| 16 | solved for broad four-state class | `archaeology_osm_water_association.csv` | Broad AP/KA/KL/TN counts are 139/326/126/338; all pass n≥20. Karnataka and Tamil Nadu show closer mapped-water context, AP/Kerala null. Narrow megalith remains unreliable in three states. |
 | 17 | solved as data-quality diagnostic | `water_cross_sensor_disagreement.csv`, `water_cross_sensor_correlations.csv` | JRC, Sentinel-2, MNDWI and SAR rank agreement quantified by state; disagreement is not classification error without independent truth. |

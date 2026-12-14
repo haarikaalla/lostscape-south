@@ -41,6 +41,8 @@ LostScape-South is a public-safe GeoAI benchmark for ranking generalized archaeo
 
 Full results, including negative findings and reliability flags, are in [`results/RESULTS_SUMMARY.md`](results/RESULTS_SUMMARY.md).
 
+Known historical reference landscapes—Hampi/Vijayanagara, Amaravati, the Chola monumental centres and Muziris—are documented separately in [`docs/HISTORICAL_CONTEXT.md`](docs/HISTORICAL_CONTEXT.md). None is presented as a new discovery or as a city proven to have vanished from imagery.
+
 | Architecture | Four-state evidence |
 |---|---|
 | ![Model architecture](results/figures/model_stack_architecture.png) | ![Four-state dashboard](results/figures/four_state_evidence_dashboard.png) |
@@ -59,7 +61,7 @@ Full results, including negative findings and reliability flags, are in [`result
 | Derived burial/megalith cluster sizes are strongly radius-sensitive | Supported sensitivity finding | DBSCAN clusters are derived analytical units, not recorded archaeological cluster-size attributes | [`item09_derived_burial_cluster_size.csv`](results/tables_v4/item09_derived_burial_cluster_size.csv) |
 | AlphaEarth embeddings did not demonstrate a clear narrow-benchmark gain | Supported negative finding | Gradient boosting mean PR-AUC was 0.3148, but the interval overlaps prevalence; unbuffered groups prevent a broad or buffered claim | [`alphaearth_probe_summary.csv`](results/tables_v4/alphaearth_probe_summary.csv), [`v4_alphaearth_probe.png`](results/figures/v4_alphaearth_probe.png) |
 | A verified OSM-derived water-segmentation pilot is feasible | Supported limited pilot | 798/800 sampled ways closed and 302 masks passed gates. U-Net usually did not beat NDWI; Kerala has only 14 test patches. Water presence is not antiquity. | [`water_segmentation_loso_summary.csv`](results/tables_v4/water_segmentation_loso_summary.csv), [`v4_water_segmentation.png`](results/figures/v4_water_segmentation.png) |
-| Documented-site cells show a water-context association in Tamil Nadu | Supported for TN only | Matched median distance difference −2.90 km (95% bootstrap CI −3.80 to −2.08; n=120). AP/KA/KL have 6–8 positives and are unreliable. OSM water may be modern. | [`archaeology_osm_water_association.csv`](results/tables_v4/archaeology_osm_water_association.csv), [`v4_water_archaeology_landscape.png`](results/figures/v4_water_archaeology_landscape.png) |
+| Broad documented-site water context is testable in all four states | Supported four-state analysis | AP/KA/KL/TN have 139/326/126/338 positive cells. Karnataka and Tamil Nadu are closer to mapped water; AP and Kerala intervals include zero. Narrow megalith results remain unreliable in three states. | [`archaeology_osm_water_association.csv`](results/tables_v4/archaeology_osm_water_association.csv), [`v4_water_archaeology_landscape.png`](results/figures/v4_water_archaeology_landscape.png) |
 | Imagery-derived water and DEM connectivity cannot establish tank antiquity | Supported evidence boundary | The implemented outputs screen water presence and topographic connectivity only | [`candidate_claims_register.csv`](results/tables/candidate_claims_register.csv) |
 | Model outputs are field-verification candidates, not archaeological discoveries | Supported release conclusion | No prospective candidate has independent review or field verification | [`candidate_claims_register.csv`](results/tables/candidate_claims_register.csv) |
 

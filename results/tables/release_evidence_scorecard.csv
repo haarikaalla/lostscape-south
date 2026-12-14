@@ -1,14 +1,14 @@
 module,status,evidence_strength_0_to_3,evidence_boundary,audit_date
-Four-state archaeological ranking,implemented,3,"Equal-n, macro/state transfer and buffered spatial validation; ranks documented-site susceptibility, not archaeological identity.",2026-12-13
-Spatial-validation reality check,implemented,3,"Random, blocks, buffers, states, clusters, proximity controls and synthetic mechanism tests.",2026-12-13
-Survey blind spots,provisional,2,Documentation propensity is a proxy; measured survey coverage is unavailable.,2026-12-13
-2025–2030 pressure ranking,provisional,2,Ranking is backtested; magnitude does not beat persistence and is not actual damage probability.,2026-12-13
-Water-reference screening,implemented,2,Detects mapped/image-visible water references; does not date tanks.,2026-12-13
-DEM cascade proxy,evidence_level_1,1,Flow-direction connectivity proxy without gauge or field validation.,2026-12-13
-Water segmentation,limited_pilot,1,302 OSM-derived Sentinel-2 masks; single-seed LOSO U-Net generally did not beat NDWI; Kerala unreliable.,2026-12-13
-Archaeology-water association,state_limited,1,Matched water proximity is reliable only for Tamil Nadu; association is not antiquity or causation.,2026-12-13
-Cross-sensor water disagreement,implemented_diagnostic,2,"JRC, Sentinel-2, MNDWI and SAR agreement by state; no layer is independent truth.",2026-12-13
-Retrospective cluster recovery,implemented,2,Twelve known dense clusters withheld; not prospective discovery.,2026-12-13
-Trade/paleo-river reconstruction,unavailable,0,No independent verified route or paleo-channel layer ingested.,2026-12-13
-Burial cluster-size modelling,unavailable,0,No reliable cluster-size labels.,2026-12-13
-Prospective discovery verification,unavailable,0,"No field, expert or independent high-resolution confirmation.",2026-12-13
+Four-state archaeological ranking,implemented,3,"Equal-n, macro/state transfer and buffered spatial validation; ranks documented-site susceptibility, not archaeological identity.",2026-12-14
+Spatial-validation reality check,implemented,3,"Random, blocks, buffers, states, clusters, proximity controls and synthetic mechanism tests.",2026-12-14
+Survey blind spots,provisional,2,Documentation propensity is a proxy; measured survey coverage is unavailable.,2026-12-14
+2025–2030 pressure ranking,provisional,2,Ranking is backtested; magnitude does not beat persistence and is not actual damage probability.,2026-12-14
+Water-reference screening,implemented,2,Detects mapped/image-visible water references; does not date tanks.,2026-12-14
+DEM cascade proxy,evidence_level_1,1,Flow-direction connectivity proxy without gauge or field validation.,2026-12-14
+Water segmentation,limited_pilot,1,302 OSM-derived Sentinel-2 masks; single-seed LOSO U-Net generally did not beat NDWI; Kerala unreliable.,2026-12-14
+Archaeology-water association,four_state_broad,2,Broad class passes n>=20 in all states; KA/TN associations and AP/KL nulls. Narrow class remains sparse.,2026-12-14
+Cross-sensor water disagreement,implemented_diagnostic,2,"JRC, Sentinel-2, MNDWI and SAR agreement by state; no layer is independent truth.",2026-12-14
+Retrospective cluster recovery,implemented,2,Twelve known dense clusters withheld; not prospective discovery.,2026-12-14
+Trade/paleo-river reconstruction,unavailable,0,No independent verified route or paleo-channel layer ingested.,2026-12-14
+Burial cluster-size modelling,unavailable,0,No reliable cluster-size labels.,2026-12-14
+Prospective discovery verification,unavailable,0,"No field, expert or independent high-resolution confirmation.",2026-12-14

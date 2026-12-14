@@ -263,3 +263,9 @@
 
 **Reason:** these analyses provide practical survey and QA information from approved data, but OSM water can be modern and none of the sensor layers is independent archaeological truth. They cannot establish antiquity, function or causal settlement choice.
 
+## 2026-12-14 — Use the preregistered broad class for four-state water association
+
+**Decision:** report both scopes: narrow megalith and broad documented archaeological site. Use the broad class for equal four-state inference because every state exceeds 20 independent positive grid cells.
+
+**Reason:** this resolves sample-size inequality using real deduplicated records already approved in Phase V3, without oversampling or manufacturing labels. Class breadth is explicit, and state null results are retained.
+

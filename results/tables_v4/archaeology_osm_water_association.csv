@@ -1,5 +1,9 @@
-state,positive_cells,median_matched_pairs,median_distance_difference_km,ci_low,ci_high,probability_no_closer,reliable_n20,interpretation
-Andhra Pradesh,6,6,6.59895986833952,-1.624090514641222,11.70359824496166,0.09369063093690631,False,negative means documented-site cells are closer to OSM water than matched controls
-Karnataka,6,6,-0.03115036122665371,-6.42724022520501,8.888123665961814,0.503949605039496,False,negative means documented-site cells are closer to OSM water than matched controls
-Kerala,8,8,-0.34216044115038136,-0.723259129753673,-0.07924469129238478,0.032396760323967606,False,negative means documented-site cells are closer to OSM water than matched controls
-Tamil Nadu,120,120,-2.9035874847045413,-3.796324947687495,-2.0829236014430865,9.999000099990002e-05,True,negative means documented-site cells are closer to OSM water than matched controls
+class_scope,state,positive_cells,median_matched_pairs,median_distance_difference_km,ci_low,ci_high,probability_no_closer,reliable_n20,interpretation
+narrow_megalith,Andhra Pradesh,6,6,6.59895986833952,-1.624090514641222,11.70359824496166,0.09369063093690631,False,negative means documented-site cells are closer to OSM water than matched controls
+narrow_megalith,Karnataka,6,6,-0.03115036122665371,-6.42724022520501,8.888123665961814,0.503949605039496,False,negative means documented-site cells are closer to OSM water than matched controls
+narrow_megalith,Kerala,8,8,-0.34216044115038136,-0.723259129753673,-0.07924469129238478,0.032396760323967606,False,negative means documented-site cells are closer to OSM water than matched controls
+narrow_megalith,Tamil Nadu,120,120,-2.9035874847045413,-3.796324947687495,-2.0829236014430865,9.999000099990002e-05,True,negative means documented-site cells are closer to OSM water than matched controls
+broad_documented_site,Andhra Pradesh,139,139,-0.799971210375217,-1.6801823238464855,1.4301352498207183,0.2712728727127287,True,negative means documented-site cells are closer to OSM water than matched controls
+broad_documented_site,Karnataka,326,325,-0.6457318805013587,-0.9886692989206014,-0.20714973617871135,0.00029997000299970003,True,negative means documented-site cells are closer to OSM water than matched controls
+broad_documented_site,Kerala,126,124,-0.020751973559345965,-0.24958962021106626,0.2082908888749418,0.39746025397460255,True,negative means documented-site cells are closer to OSM water than matched controls
+broad_documented_site,Tamil Nadu,338,338,-1.4513123980279414,-2.3452731193868055,-0.8227469698690429,9.999000099990002e-05,True,negative means documented-site cells are closer to OSM water than matched controls

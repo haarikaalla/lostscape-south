@@ -26,35 +26,47 @@ def nearest_water_association() -> pd.DataFrame:
     grid=pd.read_csv(ROOT/"data/private/model_table.csv")
     grid["state"]=state_name(grid.feature_file)
     water=pd.read_csv(ROOT/"data/private/tanks/osm_tank_references_state_assigned_private.csv")
+    inventory=pd.read_csv(ROOT/"data/private/v3/master_inventory_precise_dedup_v3.csv")
+    grid["broad_documented_site_positive"]=0
+    for state in STATES:
+        grid_index=grid.index[grid.state.eq(state)].to_numpy();sites=inventory[inventory.state.eq(state)]
+        latitude0=np.deg2rad(grid.loc[grid_index,"latitude"].mean())
+        grid_xy=np.c_[grid.loc[grid_index,"longitude"]*111.32*np.cos(latitude0),grid.loc[grid_index,"latitude"]*110.57]
+        site_xy=np.c_[sites.lon*111.32*np.cos(latitude0),sites.lat*110.57]
+        distance,nearest=cKDTree(grid_xy).query(site_xy)
+        cells=np.unique(grid_index[nearest[distance<=5]])
+        grid.loc[cells,"broad_documented_site_positive"]=1
     grid["elevation_bin"]=grid.groupby("state").elevation_m.transform(
         lambda values: pd.qcut(values,5,labels=False,duplicates="drop"))
     rows=[];rng=np.random.default_rng(SEED)
-    for state in STATES:
-        subset=grid[grid.state.eq(state)].copy();points=water[water.state.eq(state)]
-        if points.empty: continue
-        # Equirectangular kilometres are adequate for within-state nearest-neighbour matching.
-        latitude0=np.deg2rad(subset.latitude.mean())
-        tree=cKDTree(np.c_[points.lon*111.32*np.cos(latitude0),points.lat*110.57])
-        subset["nearest_osm_water_km"]=tree.query(np.c_[subset.longitude*111.32*np.cos(latitude0),subset.latitude*110.57])[0]
-        positives=subset[subset.label_positive.eq(1)]
-        controls=subset[subset.label_positive.eq(0)]
-        available=set(controls.index);pairs=[]
-        for _,positive in positives.sample(frac=1,random_state=SEED).iterrows():
-            candidates=controls.loc[list(available)]
-            candidates=candidates[(candidates.worldcover.eq(positive.worldcover)) & (candidates.elevation_bin.eq(positive.elevation_bin))]
-            if candidates.empty: continue
-            # Match built context as an accessibility/development proxy.
-            chosen=(candidates.built_probability-positive.built_probability).abs().idxmin()
-            available.remove(chosen);pairs.append(positive.nearest_osm_water_km-controls.loc[chosen,"nearest_osm_water_km"])
-        differences=np.asarray(pairs);observed=float(np.median(differences))
-        bootstrap=np.array([np.median(rng.choice(differences,len(differences),replace=True)) for _ in range(5000)])
-        ci=np.quantile(bootstrap,[.025,.975])
-        null=np.array([np.median(differences*rng.choice([-1,1],len(differences))) for _ in range(10000)])
-        p=float((np.sum(null<=observed)+1)/(len(null)+1)) if observed<0 else float((np.sum(null>=observed)+1)/(len(null)+1))
-        rows.append(dict(state=state,positive_cells=len(positives),median_matched_pairs=len(pairs),
-            median_distance_difference_km=observed,ci_low=ci[0],ci_high=ci[1],
-            probability_no_closer=p,reliable_n20=bool(len(positives)>=20),
-            interpretation="negative means documented-site cells are closer to OSM water than matched controls"))
+    scopes={"narrow_megalith":"label_positive","broad_documented_site":"broad_documented_site_positive"}
+    for scope,label_column in scopes.items():
+        for state in STATES:
+            subset=grid[grid.state.eq(state)].copy();points=water[water.state.eq(state)]
+            if points.empty: continue
+            # Equirectangular kilometres are adequate for within-state nearest-neighbour matching.
+            latitude0=np.deg2rad(subset.latitude.mean())
+            tree=cKDTree(np.c_[points.lon*111.32*np.cos(latitude0),points.lat*110.57])
+            subset["nearest_osm_water_km"]=tree.query(np.c_[subset.longitude*111.32*np.cos(latitude0),subset.latitude*110.57])[0]
+            positives=subset[subset[label_column].eq(1)]
+            controls=subset[subset[label_column].eq(0)]
+            available=set(controls.index);pairs=[]
+            for _,positive in positives.sample(frac=1,random_state=SEED).iterrows():
+                candidates=controls.loc[list(available)]
+                candidates=candidates[(candidates.worldcover.eq(positive.worldcover)) & (candidates.elevation_bin.eq(positive.elevation_bin))]
+                if candidates.empty: continue
+                # Match built context as an accessibility/development proxy.
+                chosen=(candidates.built_probability-positive.built_probability).abs().idxmin()
+                available.remove(chosen);pairs.append(positive.nearest_osm_water_km-controls.loc[chosen,"nearest_osm_water_km"])
+            differences=np.asarray(pairs);observed=float(np.median(differences))
+            bootstrap=np.array([np.median(rng.choice(differences,len(differences),replace=True)) for _ in range(5000)])
+            ci=np.quantile(bootstrap,[.025,.975])
+            null=np.array([np.median(differences*rng.choice([-1,1],len(differences))) for _ in range(10000)])
+            p=float((np.sum(null<=observed)+1)/(len(null)+1)) if observed<0 else float((np.sum(null>=observed)+1)/(len(null)+1))
+            rows.append(dict(class_scope=scope,state=state,positive_cells=len(positives),median_matched_pairs=len(pairs),
+                median_distance_difference_km=observed,ci_low=ci[0],ci_high=ci[1],
+                probability_no_closer=p,reliable_n20=bool(len(positives)>=20),
+                interpretation="negative means documented-site cells are closer to OSM water than matched controls"))
     result=pd.DataFrame(rows);result.to_csv(OUT/"archaeology_osm_water_association.csv",index=False);return result
 
 
@@ -86,13 +98,14 @@ def disagreement() -> tuple[pd.DataFrame,pd.DataFrame]:
 def main()->None:
     OUT.mkdir(parents=True,exist_ok=True);association=nearest_water_association();summary,correlation=disagreement()
     fig,axes=plt.subplots(1,2,figsize=(11,4.6))
-    colors=np.where(association.reliable_n20,"#0f766e","#9ca3af")
-    for index,row in association.iterrows():
+    plot_association=association[association.class_scope.eq("broad_documented_site")].reset_index(drop=True)
+    colors=np.where(plot_association.reliable_n20,"#0f766e","#9ca3af")
+    for index,row in plot_association.iterrows():
         axes[0].errorbar(index,row.median_distance_difference_km,
             yerr=[[row.median_distance_difference_km-row.ci_low],[row.ci_high-row.median_distance_difference_km]],
             fmt="none",ecolor=colors[index],capsize=4)
-    axes[0].scatter(range(len(association)),association.median_distance_difference_km,c=colors);axes[0].axhline(0,color="black",lw=1)
-    axes[0].set_xticks(range(len(association)),association.state,rotation=25,ha="right");axes[0].set_ylabel("Matched median distance difference (km)");axes[0].set_title("Documented sites vs matched controls\n(distance to mapped OSM water)")
+    axes[0].scatter(range(len(plot_association)),plot_association.median_distance_difference_km,c=colors);axes[0].axhline(0,color="black",lw=1)
+    axes[0].set_xticks(range(len(plot_association)),plot_association.state,rotation=25,ha="right");axes[0].set_ylabel("Matched median distance difference (km)");axes[0].set_title("Broad documented-site cells vs matched controls\n(distance to mapped OSM water)")
     pivot=summary.pivot(index="state",columns="label_type",values="disagreement_mean")
     pivot.plot.bar(ax=axes[1],color=["#60a5fa","#f59e0b"]);axes[1].set_ylabel("Mean cross-sensor rank disagreement (SD)");axes[1].set_title("JRC · Sentinel-2 · MNDWI · SAR disagreement");axes[1].tick_params(axis="x",rotation=25);axes[1].legend(frameon=False,fontsize=8)
     fig.suptitle("Water context is measurable, but source agreement and archaeological meaning differ",weight="bold");fig.tight_layout()

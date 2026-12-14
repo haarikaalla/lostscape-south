@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "four_state_gate": "passed",
   "state_names": [
     "Andhra Pradesh",
@@ -316,18 +316,18 @@
     },
     {
       "path": "results/figures/release_evidence_scorecard.pdf",
-      "bytes": 17170,
-      "sha256": "92ec40b044a707592905ef1017dc89b7463655f5b71d28d358a789e41868e5c8"
+      "bytes": 18041,
+      "sha256": "31972f224798a8420ea79c8d9155fd836700b248a538c7101a4550db138932c0"
     },
     {
       "path": "results/figures/release_evidence_scorecard.png",
-      "bytes": 187941,
-      "sha256": "357b00fac878730779b8439f368477912e7a797ac64765fb963857115ad8ff36"
+      "bytes": 213067,
+      "sha256": "7bc2e169047b4a41d37e2be896db2f665cfbef5602fa1dad36b055e54200373b"
     },
     {
       "path": "results/figures/release_evidence_scorecard.svg",
-      "bytes": 61860,
-      "sha256": "df25c1810b187473295a2705da27539fe0cd72179fb06e2243b995401b03eccd"
+      "bytes": 68504,
+      "sha256": "25ef8f9f0d385a65b4886514d98f5cff269748fb876324ab48abe3779cd65157"
     },
     {
       "path": "results/figures/simulation_inflation_by_positive_n.pdf",
@@ -781,18 +781,18 @@
     },
     {
       "path": "results/figures/v4_water_archaeology_landscape.pdf",
-      "bytes": 25964,
-      "sha256": "212b2beb6e8e03fd9e0354020914a90b86607fe71bae35a0c1a50b6a1bba371f"
+      "bytes": 26129,
+      "sha256": "41de1614b52a1cc83b4b717de7ed321cc23657291495ae147a53a33c414e52e4"
     },
     {
       "path": "results/figures/v4_water_archaeology_landscape.png",
-      "bytes": 227149,
-      "sha256": "aaa60b436a212f2eaca3254e734705025ea1a720b13cc7e330f6d8add856da11"
+      "bytes": 230283,
+      "sha256": "cf5f70541615fe4cdbe6b51e56578d626f8e32cfc46ee233ae1e76806dcba58f"
     },
     {
       "path": "results/figures/v4_water_archaeology_landscape.svg",
-      "bytes": 76136,
-      "sha256": "e08e4c0b0cda378fcd74c13036883426656c5d42063fdcf45d465335d0501087"
+      "bytes": 77897,
+      "sha256": "ea7b3834db71e3b64714c16fea2a64095dce3e159a146af8e237660515b292e6"
     },
     {
       "path": "results/figures/v4_water_segmentation.pdf",
@@ -1246,8 +1246,8 @@
     },
     {
       "path": "results/tables/release_evidence_scorecard.csv",
-      "bytes": 1835,
-      "sha256": "148199b131701e2366b4565d99239a9dc3290c77f5601430e1f00169e2aa41cf"
+      "bytes": 1843,
+      "sha256": "794aae6d331fc7ea9dc6fd71190fc36afa1c19f3086d5427ddc0d6ef2cf3a152"
     },
     {
       "path": "results/tables/sanity_checks.csv",
@@ -1526,8 +1526,8 @@
     },
     {
       "path": "results/tables_v4/PHASE_LOG.md",
-      "bytes": 3271,
-      "sha256": "cf1e1a9ccb898ee0ce9e576109035f6a2aee260e28ab7b31a353bac8e652c257"
+      "bytes": 3316,
+      "sha256": "7c05dc92ef70a98c973f3d4045c1e178791eb33a2642e42ca405159ffe42e835"
     },
     {
       "path": "results/tables_v4/alphaearth_probe_runs.csv",
@@ -1541,8 +1541,8 @@
     },
     {
       "path": "results/tables_v4/archaeology_osm_water_association.csv",
-      "bytes": 867,
-      "sha256": "59cd723b4d964f7a9a2035da5c76900a809674d71946b66362893dc88464d5a8"
+      "bytes": 1783,
+      "sha256": "4d6975c0f7eeb9a5a82e42ad049dd4ef4a820051910faa95de310516194840cc"
     },
     {
       "path": "results/tables_v4/item01_model_buffer_sweep.csv",

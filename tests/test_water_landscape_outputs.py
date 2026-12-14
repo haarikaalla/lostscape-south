@@ -11,6 +11,9 @@ def test_water_association_reliability_gate_and_privacy() -> None:
     assert set(table.state) == STATES
     assert (table.reliable_n20 == (table.positive_cells >= 20)).all()
     assert not {"latitude", "longitude", "lat", "lon", "geometry"}.intersection(table.columns)
+    broad = table[table.class_scope.eq("broad_documented_site")]
+    assert set(broad.state) == STATES
+    assert broad.reliable_n20.all()
 
 
 def test_cross_sensor_diagnostic_has_all_states() -> None:

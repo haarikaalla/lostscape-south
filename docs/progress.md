@@ -283,3 +283,10 @@
 - Added four-layer, state-stratified rank disagreement for JRC occurrence, Sentinel-2 water frequency, post-monsoon MNDWI and Sentinel-1 backscatter.
 - Interpreted both as landscape/data-quality diagnostics, never as antiquity, discovery or causation.
 
+## 2026-12-14 — Four-state broad water-context analysis
+
+- Reused the preregistered broad documented-site assignment to avoid the narrow megalith sample-size failure.
+- All four states exceed the reliability gate (AP 139, KA 326, KL 126, TN 338 positive cells).
+- Karnataka and Tamil Nadu show closer mapped-water context after matching; Andhra Pradesh and Kerala are null results.
+- Preserved the narrow-class results separately and did not reinterpret modern OSM water as ancient infrastructure.
+
