@@ -14,6 +14,7 @@ LostScape-South is a public-safe GeoAI benchmark for ranking generalized archaeo
 - [Headline results](#headline-results)
 - [Claim–evidence register](#claimevidence-register)
 - [Data and methods](#data-and-methods)
+- [Technical contribution](#technical-contribution)
 - [Four reproduction tiers](#four-reproduction-tiers)
 - [Outputs, governance and citation](#outputs-governance-and-citation)
 
@@ -76,6 +77,12 @@ Labels and features are deliberately separated:
 
 Every Earth Engine asset’s ID, dates, scale, CRS, mask, reducer, bands, licence, consumers and limitations are listed in [`docs/EE_ASSET_CATALOG.md`](docs/EE_ASSET_CATALOG.md). Field definitions are in [`DATA_DICTIONARY.md`](DATA_DICTIONARY.md); provenance is in [`docs/DATA_SOURCES.md`](docs/DATA_SOURCES.md).
 
+## Technical contribution
+
+The repository's contribution is an integrated, public-safe validation system rather than a new universal classifier. It combines incomplete-label learning, buffered spatial evaluation, state and cluster transfer, calibration and conformal diagnostics, AlphaEarth embedding probes, PyTorch patch models, OSM-derived water segmentation, sensor-disagreement analysis and generalized survey/risk decision layers. Every public claim links to a result table, and privacy tests prevent precise archaeological coordinates from entering a release.
+
+Originality and third-party boundaries are documented in [`docs/IP_AND_ORIGINALITY.md`](docs/IP_AND_ORIGINALITY.md) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+
 Public datasets:
 
 - [`generalized_5km_benchmark.csv.gz`](data/processed/generalized_5km_benchmark.csv.gz): 21,732 coordinate-free cells, primary presence/unlabelled indicator and fixed random/spatial/state split IDs.
@@ -120,5 +127,6 @@ Exports are resumable and remain private until generalized. Raw imagery, precise
 - Integrity manifest: [`results/RESULT_INTEGRITY_MANIFEST.json`](results/RESULT_INTEGRITY_MANIFEST.json)
 - Ethics/model documentation: [`docs/ETHICS.md`](docs/ETHICS.md), [`MODEL_CARD.md`](MODEL_CARD.md), [`DATASHEET.md`](DATASHEET.md)
 - Contribution/security/history: [`CONTRIBUTING.md`](CONTRIBUTING.md), [`SECURITY.md`](SECURITY.md), [`CHANGELOG.md`](CHANGELOG.md)
+- IP/originality and upstream notices: [`docs/IP_AND_ORIGINALITY.md`](docs/IP_AND_ORIGINALITY.md), [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)
 
 Code is MIT licensed. Data retain upstream terms; `results/TABLE_LICENSES.csv` records the applicable terms or absence of an additional data licence for every result CSV. Cite the software using [`CITATION.cff`](CITATION.cff). Precise archaeological coordinates remain private.

@@ -5,7 +5,7 @@
 1. Select generalized cells for archaeologist-led desk review while balancing archaeological score, uncertainty and modeled documentation propensity.
 2. Compare survey strategies at fixed area budgets instead of relying on accuracy in a rare-positive setting.
 3. Prioritize known-site regions for construction-pressure inspection, while showing backtest weakness and intervals.
-4. Identify where new systematic surveys would most improve cross-state evidence, especially outside Tamil Nadu.
+4. Identify where new systematic surveys would most improve narrow-class cross-state evidence, especially outside Tamil Nadu; the broader documented-site benchmark is reliable in all four states.
 5. Share reproducible maps without publicly releasing precise vulnerable coordinates.
 
 ## Claims supported now
@@ -16,6 +16,8 @@
 - The current PU implementation does not beat the strongest baseline.
 - Exact five-year construction-change magnitude has no demonstrated skill beyond persistence.
 - Documentation-propensity correction is weak but produces seed-stable top-50 lists.
+- Broad documented-site water-context comparisons meet the sample-size gate in all four states; Karnataka and Tamil Nadu show closer mapped-water context, while Andhra Pradesh and Kerala are null results.
+- Verified OSM polygons support a limited water-segmentation benchmark, but a simple NDWI baseline remains competitive or better in most state holdouts.
 
 ## Claims requiring additional evidence
 
